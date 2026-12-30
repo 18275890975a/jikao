@@ -1,0 +1,1532 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<script>
+    _HOST_ = "//mooc1-1.chaoxing.com";
+    _CP_ = "/mooc-ans";
+    _HOST_CP1_ = "//mooc1-1.chaoxing.com/mooc-ans";
+    // _HOST_CP2_ = _HOST_ + _CP_;
+    _HOST_CP2_ = _CP_;
+</script><head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程门户-章节详情</title>
+  <link rel="stylesheet" type="text/css" href="/ananas/ueditor/themes/iframe.css?v=">
+  <link rel="stylesheet" href="//mooc1-1.chaoxing.com/mooc-ans/css/course/common.css?v=2025-0424-1038">
+  <link rel="stylesheet" href="//mooc1-1.chaoxing.com/mooc-ans/css/course/style.css">
+  <link rel="stylesheet" href="//mooc1-1.chaoxing.com/mooc-ans/css/course/coursePortal.css?v=2026-0820-1637">
+  <link rel="stylesheet" href="//mooc1-1.chaoxing.com/mooc-ans/css/course/q_preview.css?v=2025-0107">
+    <script src="//mooc1-1.chaoxing.com/mooc-ans/js/clamp.js" type="text/javascript" charset="utf-8"></script>
+  <link rel="stylesheet" type="text/css" href="//mooc1-1.chaoxing.com/mooc-ans/mooc2/css/selectclass.css"/>
+  <script src="//mooc1-1.chaoxing.com/mooc-ans/static/js/domain.js"></script>
+  <script src="//mooc1-1.chaoxing.com/mooc-ans/js/ServerHost.js?v=2026-1217-2142"></script>
+  <script src="//mooc1-1.chaoxing.com/mooc-ans/space/new/js/jquery.min.js"></script>
+      <script type="text/javascript" src="/ananas/ext/import-all-classes.js?v=2023-0731-1400"></script>
+    <script type="text/javascript" charset="utf-8" src="/ananas/ueditor/ueditor.parse.js?v="></script>
+    <script type="text/javascript">
+    window.ImageTopicRelationMessages = {
+      title: '知识点',
+      loading: '数据加载中',
+      empty: '暂无知识点',
+      close: '关闭',
+      view: '知识点'
+    };
+  </script>
+  <script type="text/javascript" src="//mooc1-1.chaoxing.com/mooc-ans/js/jquery.nicescroll.min.js"></script>
+  <link type="text/css" href="//mooc1-1.chaoxing.com/mooc-ans/space/new/moocIndex/css/viewImg.css" rel="stylesheet" />
+  <script type="text/javascript" src="//mooc1-1.chaoxing.com/mooc-ans/js/min/mootools.1.4.0.js"></script>
+  <script type="text/javascript" src="//mooc1-1.chaoxing.com/mooc-ans/js/min/overlay.js"></script>
+  <script type="text/javascript" src="//mooc1-1.chaoxing.com/mooc-ans/js/audiojs/audio.min.js"></script>
+      <script>
+    window['courseid'] =  232620788;
+    window['app'] =  "${course.app}";
+    var videoTrialDuration = '-1';
+    window.isVideoVisibleName = 'false';
+    window.cxktDomain = "";
+    window.cxkdEditorUrl = "";
+
+    try {
+              window.previewAttachments = [];
+          }catch (ex) {
+      console.log(ex);
+    }
+  </script>
+  <style>
+    .ovxh{overflow:scroll;}.ans-job-icon{display:none !important}
+    body,input,textarea,select{font-size:12px; color:#555; font-family:none;}
+    .tabtags{text-align:center;border-bottom:1px solid #c9c9c9;margin-bottom:50px;height: 37px;padding-top: 45px;}
+    .tabtags span{height:36px;line-height:36px;border-radius:10px 10px 0px 0px;display:inline-block;width:118px;border:1px solid #c2c2c2;border-bottom:0px;background:#e8e8e8;text-align:center;cursor:pointer;position:relative;left:0px;top:0px;overflow: hidden;}
+    .tabtags b{width:19px;height:19px;margin-right:5px;margin-top:10px;line-height:19px;display:inline-block;text-align:center;color:#fff;border-radius:19px;background:#999}
+    .tabtags span.currents{background:#fff;top:1px;}
+    .tabtags span.currents b{background:#7B9E31}
+    .hiddenConfigClass{display: none}
+    /*章节 进入课程 样式*/
+    .intoclass{padding-right: 20px;}
+    .intoclass i{display:inline-block;width:12px;height:12px;vertical-align:middle;margin:-2px 0 0 2px;background:#ccc}
+    .intoclass i img{display:block;width:100%;height:100%;}
+  </style>
+  <style>
+    .maskDiv{width:100%;height:100%;position:fixed;top:0;left:0;background: rgba(16,26,41,0.76);z-index:1000}
+
+    .popDiv {
+      min-height: 100px;
+      background: #FFFFFF;
+      border-radius: 10px;
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      overflow: hidden
+    }
+    .pop_wid470{width:470px;/*margin-left:-235px;margin-top:-241px;*/}
+    .popClose{display:inline-block;width:18px;height:18px;margin-top:19px}
+    .popHead{line-height:60px;height:60px;background: #FFFFFF;position:absolute;left:0;top:0;width:100%;padding:0 30px;box-sizing: border-box;background:#fff}
+    .padTm90{padding:90px 0;text-align:center;}
+    .dl_con{text-align:center;margin-bottom:50px;}
+    .dl_con dt{width:100px;height:100px;margin:0 auto;margin=bottom:36px;}
+    .dl_con dd{font-size:18px;color:#475466;}
+    .open_btn{display:block;width:224px;height:53px;text-align:center;line-height:53px;color:#fff;font-size:20px;
+      border-radius:35px;background:#3A8BFF;margin:0 auto;}
+    .xz_info{font-size:16px;color:#8A9099;margin-top:16px;}
+    .xz_info a{color:#5990FF;}
+    .dataSearch_chapter{ width:calc(100% - 40px); height:36px; border-radius:40px;position:relative;}
+    .dataSearch_input_chapter{ width:calc(100% - 76px); height:34px;font-size:14px; color:#131B26;  border:1px solid #D5D7D9;background:none;position:absolute;left:0;top:0;z-index:2;padding:0 62px 0 14px; border-radius:40px;font-family:microsoft Yahei;}
+    .dataSearch_input_chapter:hover,.dataSearch_chapter:hover .dataSearch_input_chapter{border:1px solid #3a8bff;}
+    .dataSearch_input_chapter:focus{outline:none;border:1px solid #3a8bff;}
+    .dataSearch_bnt_chapter{ width:16px; height:16px;background:url(//mooc1-1.chaoxing.com/mooc-ans/mooc2/images/ico-search.png) no-repeat 0 0; background-size:16px auto; border:0 none; cursor:pointer;position:absolute;right:14px;top:50%;margin-top:-8px;z-index:3;outline:none; overflow:hidden;}
+    .dataSearch_input_chapter:hover+.dataSearch_bnt_chapter,.dataSearch_input_chapter:focus+.dataSearch_bnt_chapter,.dataSearch_chapter:hover .dataSearch_bnt_chapter{background-position:0 -20px; background-size:16px auto;}
+    .dataSearch_dele_chapter {
+      width: 14px;
+      height: 14px;
+      margin-right: 20px;
+      background: url(//mooc1-1.chaoxing.com/mooc-ans/mooc2/images/search_dele.png) no-repeat center/14px;
+      display: block;
+      position: absolute;
+      right: 40px;
+      top: 50%;
+      margin-top: -7px;
+      z-index: 3;
+    }
+    @supports (caret-color:#3a8bff) {
+      .dataSearch_input_chapter{
+        color:#131B26;
+        caret-color:#3a8bff;
+      }
+    }
+    .NoResult{
+      padding: 325px 0 0;
+      line-height: 20px;
+      font-size: 14px;
+      color: #8A8B99;
+      text-align: center;
+    }
+    .dataSearch_chapter_searchName{color: #3A8BFF;}
+    .wrap {padding: 30px 200px;background: #fff;box-shadow: none;-webkit-box-shadow: none;width:auto!important;margin:0!important;}
+    /*章节 进入课程 样式*/
+    .intoclass{padding-right: 20px;}
+    .intoclass i{display:inline-block;width:12px;height:12px;vertical-align:middle;margin:-2px 0 0 2px;background:#ccc}
+    .intoclass i img{display:block;width:100%;height:100%;}
+    .dataSearch_chapter_searchName{color: #3A8BFF;}
+                      #ChapterDetails .left-nav, #ChapterDetails .right-nav {
+          height: calc(100% - 44px) !important;
+        }
+              .posLeft {
+      position: fixed;
+      bottom: 0px;
+      right: 0px;
+      z-index: 10;
+      background: #fff;
+      padding: 10px 100px;
+      text-align: right;
+      width: 100%
+    }
+
+    .posRight {
+      position: fixed;
+      bottom: 0px;
+      right: 0px;
+      z-index: 13;
+      background: #fff;
+      padding: 10px 402px 10px 0;
+      text-align: right;
+      width: 100%
+    }
+    #ChapterDetails .fanyaPreview ol.list-paddingleft-2 li{
+      list-style-type: decimal;
+    }
+    #ChapterDetails .fanyaPreview ul.list-paddingleft-2 li{
+      list-style-type: disc;
+    }
+
+    
+  </style>
+</head>
+<body  >
+
+              <div class="mb10">
+            <script type="text/javascript" src="/head/passport/allHead.shtml?schoolid=9136"  charset="utf-8"></script>
+   </div>
+
+	
+
+
+            <div id="ChapterDetails" class="ChapterDetailsNewDiv" style="overflow:auto;box-sizing:border-box;    padding-right:320px ;">
+        <div   class="right-nav" >
+      <div class="chapterInfo">
+        <img src="https://p.ananas.chaoxing.com/star4/38e6bd86ad16eb707185644bc10a49b2/279_160c.jpg" alt="">
+        <div class="chapterName">
+          <p>
+                                          <a style="color:white" class="f16 g0 b" href="/mooc-ans/course/portal/iaHXsBl7TUBsk8LJx_vMjQ==">接触网结构与检修实训-2022-2023学年第二学期</a>
+                                    </p>
+          <span>龙剑</span>
+        </div>
+      </div>
+
+      <div class="floatIcon"><i></i></div>
+                                    <div class="chapterCatalogue">
+                    <i class="hideCatalogue"></i>
+                    <p>目录<i></i></p>
+                </div>
+            
+                        <div class="chapterList" id="noDataTips" style="display: none;">
+                暂无搜索结果            </div>
+            <div class="chapterList" >
+                <ul id="chapterListUl">
+                                            <li  class="active">
+                            <div style="padding: 0 20px;"  >
+                                                                    <i onclick="expand(this)"></i>
+                                                                <span>1 课程标准</span>
+                            </div>
+
+                            <ul style="display:block;">
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827411&enc=','708827411')">
+                        1.1 《接触网结构与检修实训》课程标准</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                            </ul>
+                        </li>
+                                            <li  class="active">
+                            <div style="padding: 0 20px;"  >
+                                                                    <i onclick="expand(this)"></i>
+                                                                <span>2 实训指导书</span>
+                            </div>
+
+                            <ul style="display:block;">
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827412&enc=','708827412')">
+                        2.1 2022-2023学年第二学期《接触网结构与检修实训》指导书</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                            </ul>
+                        </li>
+                                            <li  class="active">
+                            <div style="padding: 0 20px;"  >
+                                                                    <i onclick="expand(this)"></i>
+                                                                <span>3 实践教学</span>
+                            </div>
+
+                            <ul style="display:block;">
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827399&enc=','708827399')">
+                        3.1 工作任务一 接触网全参数激光测量仪使用</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827400&enc=','708827400')">
+                        3.2 工作任务二 接触网巡视作业</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827401&enc=','708827401')">
+                        3.3 工作任务三 腕臂预配及吊装</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827402&enc=','708827402')">
+                        3.4 工作任务四 接触网断线抢修</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827403&enc=','708827403')">
+                        3.5 工作任务五 分段绝缘器的安装</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827405&enc=','708827405')">
+                        3.6 工作任务六 攀登支柱作业</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827406&enc=','708827406')">
+                        3.7 工作任务七 接地封线作业</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827407&enc=','708827407')">
+                        3.8 工作任务八 登车梯作业</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827418&enc=','708827418')">
+                        3.9 2022-2023学年第二学期接触网结构与检修实习计划</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                            </ul>
+                        </li>
+                                            <li  class="active">
+                            <div style="padding: 0 20px;"  >
+                                                                    <i onclick="expand(this)"></i>
+                                                                <span>4 接触网作业规程</span>
+                            </div>
+
+                            <ul style="display:block;">
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827404&enc=','708827404')">
+                        4.1 高速铁路接触网安全工作规则</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827408&enc=','708827408')">
+                        4.2 高速铁路接触网运行维修规则</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827409&enc=','708827409')">
+                        4.3 电气化铁路接触网故障抢修规则</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" class="show">
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827413&enc=','708827413')">
+                        4.4 《普速铁路接触网安全工作规则》(TG/GD115-2017)</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827416&enc=','708827416')">
+                        4.5 《普速铁路接触网运行维修规则》（铁总运[2017]9号）</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=708827417&enc=','708827417')">
+                        4.6 《电气化铁路有关人员电气安全规则》TG/GD105-2013</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                            </ul>
+                        </li>
+                                            <li  class="active">
+                            <div style="padding: 0 20px;"  >
+                                                                    <i onclick="expand(this)"></i>
+                                                                <span>5 实训作业情况</span>
+                            </div>
+
+                            <ul style="display:block;">
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=727471353&enc=','727471353')">
+                        5.1 铁道供电2101班</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=727471642&enc=','727471642')">
+                        5.2 铁道供电2102班</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=727471644&enc=','727471644')">
+                        5.3 铁道供电2103班</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                                    <li class="firstLi" >
+                                        <div style="padding: 0 20px 0 40px;" >
+                                                                                        <span class="cursorC" onclick=" linkUrl('courseId=232620788&knowledgeId=727471645&enc=','727471645')">
+                        5.4 铁道供电2104班</span>
+                                        </div>
+
+                                        <ul style="display: none;">
+                                                                                    </ul>
+                                    </li>
+                                                            </ul>
+                        </li>
+                                    </ul>
+
+                <ul id="searchChapterListUl" style="display: none">
+
+                </ul>
+            </div>
+            </div>
+    
+    <div class="container"   style="padding: 30px 80px;" >
+                                        
+      <style>
+    /*空页*/
+    .nullpage {
+        height: 80%;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        margin-top:10%;
+    }
+    .nullpage dl {
+        width: 260px;
+        margin: 0 auto;
+    }
+    .nullpage dl dt {
+        width: 240px;
+        height: 200px;
+        margin: 0 auto;
+    }
+    .nullpage dl dt img {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+    .nullpage dl dd {
+        font-size: 16px;
+        color: #8A8B99;
+        text-align: center;
+        margin-top: 10px;
+        line-height: 22px;
+    }
+        </style>
+
+<div class="fanyaPreview newNode" id="fanyaPreview">
+    <div style="margin: 0">
+        <div class="prev_box" id="mainid" style="margin-bottom:86px">
+            <div class="prev_title_pos">
+                            <div class="prev_title" title="《普速铁路接触网安全工作规则》(TG/GD115-2017)">《普速铁路接触网安全工作规则》(TG/GD115-2017)</div>
+            </div>
+
+            <div class="prev_list" id="prev_tab">
+                <ul class="prev_ul clearfix">
+                                    </ul>
+            </div>
+
+                       <div class=" posRight  " >
+                            <div style="position:static" class="btnBlue btn_92 fs14 prev_next marginRight30 prev" id="left"
+                     onclick="linkUrl('knowledgeId=708827409&courseId=232620788&enc=&previewEnc=&markEntry=0', '708827409', '1', -1)">
+                    上一节                </div>
+            
+                            <div style="position:static" class="jb_btn jb_btn_92 fs14 prev_next next" id="right"
+                     onclick="linkUrl('knowledgeId=708827416&courseId=232620788&enc=&previewEnc=&markEntry=0', '708827416', '1', 1)">
+                    下一节</div>
+                                              </div>
+            <div class="prev_main" id="qqqq" style="margin-bottom:56px">
+                <div class="wrap" style="padding: 30px 0px; background: rgb(255, 255, 255); box-shadow: none; width: auto; margin: 0px;">
+                                            <div class="cardContent  active" id="cardContent_662622138" cardid="662622138" >
+                            <div class="ans-cc" id="pageDiv_662622138" sequence-id="1" data-pid="1">
+                                                                    <p><span style="font-family: 宋体; font-size: 22px;">《普速铁路接触网安全工作规则》</span><span style="font-family: Calibri, sans-serif; font-size: 22px;">(TG/GD115-2017)</span></p><p><span style="font-family: Calibri, sans-serif; font-size: 22px;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style="text-align: center; font-size: 21px; line-height: 240%; font-family: 宋体;">第一章</span><span style="text-align: center; font-size: 21px; line-height: 240%;">&nbsp; </span><span style="text-align: center; font-size: 21px; line-height: 240%; font-family: 宋体;">总</span><span style="text-align: center; font-size: 21px; line-height: 240%;">&nbsp; </span><span style="text-align: center; font-size: 21px; line-height: 240%; font-family: 宋体;">则</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一条</span></strong><span style="font-family:宋体">在普速铁路接触网运行和检修工作中，为确保人身、行车和设备安全，制定本规则。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二条</span></strong><span style="font-family:宋体">从事普速铁路接触网工作各单位</span>(<span style="font-family:宋体">包括普速铁路接触网设备管理维修和从事普速铁路接触网施工的单位，下同</span>)<span style="font-family:宋体">应经常进行安全技术教育，组织有关人员认真培训和学习本规则，切实贯彻执行本规则的各项规定。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三条</span></strong><span style="font-family:宋体">各级管理部门应建立健全各岗位责任制，抓好各管理岗位、作业岗位基础工作，依靠科技进步，积极采用新技术、新工艺、新材料，不断提高和改善普速铁路接触网的安全工作和装备水平，确保人身和设备安全。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四条</span></strong><span style="font-family:宋体">本规则适用于工频、单相、</span>25kV<span style="font-family:宋体">交流，列车运行速度</span>200km/h<span style="font-family:宋体">以下铁路</span>(<span style="font-family:宋体">仅运行动车组的线路除外</span>)<span style="font-family:宋体">接触网的安全运行和检修工作。</span><br/>&nbsp;&nbsp;&nbsp; <span style="font-family:宋体">各铁路局</span>(<span style="font-family:宋体">公司</span>)<span style="font-family:宋体">应根据本规则规定的内容，结合具体情况制定细则，并报铁路总公司运输局核备。</span></p><p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;<span style="text-align: center; font-size: 21px; line-height: 240%; font-family: 宋体;">第二章</span><span style="text-align: center; font-size: 21px; line-height: 240%; font-family: 宋体;">一般规定</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五条</span></strong><span style="font-family:宋体">普速铁路所有接触网设备，自第一次受电开始即认定为带电设备。之后，接触网上的一切作业，必须按本规则的规定严格执行。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六条</span></strong><span style="font-family:宋体">从事普速铁路接触网运行和检修工作的人员，实行安全等级制度经过考试评定安全等级，取得《普速铁路供电安全合格证》之后</span>(<span style="font-family:宋体">安全合格证格式和安全等级的规定，分别见附件</span>1<span style="font-family:宋体">、附件</span>2)<span style="font-family:宋体">，方准参加与所取得的安全等级相适应的工作。每年定期按<span style="text-indent: 28px;  font-family: 宋体;">表</span><span style="text-indent: 28px; ">1</span></span><span style="font-family:宋体">要求进行一次安全考试并签发《普速铁路供电安全合格证》。</span></p><p style="text-indent:28px"><span style="font-family:宋体"><span style="text-indent: 28px;  font-family: 宋体;">表</span><span style="text-indent: 28px; ">1</span></span></p><p style="text-indent:28px"><span style="font-family:宋体"></span></p><table width="631"><tbody><tr><td width="189" valign="middle" align="center"><span style="font-size: 16px; color: rgb(0, 0, 0);">应试人员</span></td><td width="218" valign="middle" align="center"><span style="font-size: 16px; color: rgb(0, 0, 0);">主持考试单位和签发安全合格证部门</span></td><td width="160" valign="middle" align="center" style="word-break: break-all;"><span style="font-size: 16px; color: rgb(0, 0, 0);">安全合格证签发人</span></td></tr><tr><td width="189" valign="middle" align="center"><span style="font-size: 16px; color: rgb(0, 0, 0);">单位的主管负责人和专业负责人</span></td><td width="218" valign="middle" align="center"><span style="font-size: 16px; color: rgb(0, 0, 0);">贵单位上级业务主管部门</span></td><td width="160" valign="middle" align="center" style="word-break: break-all;"><span style="font-size: 16px; color: rgb(0, 0, 0);">上级主管负责人</span></td></tr><tr><td width="189" valign="middle" align="center"><span style="font-size: 16px; color: rgb(0, 0, 0);">其他从事接触网工作人员</span></td><td width="218" valign="middle" align="center"><span style="font-size: 16px; color: rgb(0, 0, 0);">各单位</span></td><td width="160" valign="middle" align="center" style="word-break: break-all;"><span style="font-size: 16px; color: rgb(0, 0, 0);">单位的主管负责人</span></td></tr></tbody></table><p style="text-indent:28px"><strong><span style="font-family:宋体">第七条</span></strong><span style="font-family: 宋体;">各单位除按第六条规定组织从事普速铁路接触网运行和检修工作的有关现职人员每年进行一次安全等级考试外，对属于下列情形的人员，还应在上岗前进行安全等级考试：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">开始参加普速铁路接触网工作的人员。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">安全等级变更，仍从事普速铁路接触网运行和检修工作的人员。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">接触网供电方式改变时的检修工作人员。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">接触网停电检修方式改变时的检修工作人员。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">五</span>)<span style="font-family:宋体">中断工作连续</span>6<span style="font-family:宋体">个月以上仍继续担任普速铁路接触网运行和检修工作的人员。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八条</span></strong><span style="font-family:宋体">参加接触网作业人员应符合下列条件</span>:</p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">作业人员符合岗位标准要求，</span>1<span style="font-family:宋体">～</span>2<span style="font-family:宋体">年进行一次身体检查，符合作业所要求的身体条件。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">经过普速铁路接触网作业安全培训，考试合格并取得相应的安全等级。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">熟悉触电急救方法。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">职业健康体检合格。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九条</span></strong><span style="font-family:宋体">遇有雷电时</span>(<span style="font-family:宋体">在作业地点可见闪电或可闻雷声</span>)<span style="font-family:宋体">禁止在接触网上作业。</span></p><p style="text-indent:28px"><span style="font-family:宋体">普速铁路在</span>160km/h<span style="font-family:宋体">以上区段且线间距小于</span>6.5m<span style="font-family:宋体">的线路上进行作业时，应办理邻线列车限速</span>160km/h<span style="font-family:宋体">及以下申请，得到车站值班员同意作业的签认后，方可作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十条</span></strong><span style="font-family:宋体">下列维修作业可在天窗点外进行，但严禁利用速度</span>160km/h<span style="font-family:宋体">及以上的列车与前一趟列车之间的间隔时间作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">对接触网步行巡视、静态测量、测温等设备检作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">接触网打冰，处理鸟窝、异物。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">在道床坡脚以外栅栏以内的标志安装及整修、基础整修、接地装置整修、支柱基坑开挖等不影响设备正常运行的作业。</span></p><p style="text-indent:28px"><span style="font-family:宋体">上述作业必须制定天窗点外维修作业计划，天窗点外维修作业计划由车间或段一级批准，具体审批程序由铁路局规定。上线作业时必须按规定登记，设置驻站联络员</span>(<span style="font-family:宋体">以下简称联络员</span>)<span style="font-family:宋体">、现场防护员，联系中断时必须停止作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十ー条</span></strong><span style="font-family:宋体">在普速铁路接触网上进行作业时，除按规定开具工作票外，还必须有列车调度员准许停电的调度命令和供电调度员批准的作业命令。</span></p><p style="text-indent:28px"><span style="font-family:宋体">除遇有危及人身或设备安全的紧急情况，供电调度员发布的倒命令可以没有命令编号和批准时间外，接触网所有的作业命令，均必须有命令编号和批准时间。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十二条</span></strong><span style="font-family:宋体">在进行接触网作业时，作业组全体成员须穿戴有反光标识的防护服、安全帽。作业组有关人员应携带通信工具并确保联系畅通。在夜间、隧道内或光线不足处所进行接触网作业时，必须有足够的照明灯具。</span></p><p style="text-indent:28px"><span style="font-family:宋体">所有的工具和安全用具，在使用前均须进行检查，符合要求方准使用。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十三条</span></strong><span style="font-family:宋体">接触网步行巡视工作要求：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">巡视不少于两人，其中一人的安全等级不低于三级。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">巡视人员应携带望远镜和通信工具，一般情况下应面向来车方向。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">任何情况下巡视，对接触网都必须以有电对待，巡视人员不得攀登支柱并时刻注意避让列车。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">必须上道查看设备时，两人必须一人防护，一人上道检查。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十四条</span></strong><span style="font-family:宋体">新研制及经过重大改进的作业工具应由铁路局及以上单位鉴定通过，批准后方准使用。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十五条</span></strong><span style="font-family:宋体">在有轨道电路的区段作业时，不得使长大金属物体</span>(<span style="font-family:宋体">长度大于或等于轨距</span>)<span style="font-family:宋体">将线路两根钢轨短接。</span></p><h1 style="text-align:center"><a name="_Toc89153195"></a><span style="font-size:21px;line-height:240%;font-family:宋体">第三章</span><span style="font-size:21px;line-height:240%;font-family:宋体">作业制度</span></h1><h2 style="text-align:center"><a name="_Toc89153196"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第一节</span><span style="font-size:14px;line-height:173%;font-family:宋体">作业分类</span></h2><p style="text-indent:28px"><strong><span style="font-family:宋体">第十六条</span></strong><span style="font-family:宋体">接触网的检修作业分为三种：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">停电作业一一在接触网停电设备上进行的作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">间接带电作业——借助绝缘工具间接在接触网带电设备上进行的作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">远离作业——在距接触网带电部分</span>1m<span style="font-family:宋体">及其以外的处所进行的作业。</span></p><h2 style="text-align:center"><a name="_Toc89153197"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第二节</span><span style="font-size:14px;line-height:173%;font-family:宋体">工作票</span></h2><p style="text-indent:28px"><strong><span style="font-family:宋体">第十七条</span></strong><span style="font-family:宋体">工作票是进行接触网作业的书面依据，填写时要字清楚、正确，需填写的内容不得涂改和用铅笔书写。打印方式填写的工作票，工作票签发人和工作领导人必须签字确认。</span></p><p style="text-indent:28px"><span style="font-family:宋体">工作票填写一式两份，一份由发票人保管，一份交给工作领导人。</span></p><p style="text-indent:28px"><span style="font-family:宋体">事故抢修和遇有危及人身或设备安全的紧急情况，作业时可以不签发工作票，但必须有供电调度批准的作业命令</span>,<span style="font-family:宋体">并由抢修负责人布置安全、防护措施。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十八条</span></strong>&nbsp;<span style="font-family:宋体">根据作业性质的不同，工作票分为三种：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">接触网第一种工作票</span>(<span style="font-family:宋体">格式见附件</span>3)<span style="font-family:宋体">，用于停电作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">接触网第二种工作票</span>(<span style="font-family:宋体">格式见附件</span>4)<span style="font-family:宋体">，用于间接带电作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">接触网第三种工作票</span>(<span style="font-family:宋体">格式见附件</span>5)<span style="font-family:宋体">，用于远离作业即距带电部分</span>1m<span style="font-family:宋体">及其以外的高空作业、较复杂的地面作业</span>(<span style="font-family:宋体">如安装或更换火花间隙和地线、开挖支柱基坑</span>)<span style="font-family:宋体">未接触带电设备的测量等。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第十九条</span></strong><span style="font-family:宋体">工作票有效期不得超过</span>3<span style="font-family:宋体">个工作日。</span></p><p style="text-indent:28px"><span style="font-family:宋体">作业结束后，工作领导人要将工作票和相应命令票</span>(<span style="font-family:宋体">格式见附件</span>6<span style="font-family:宋体">、附件</span>7)<span style="font-family:宋体">交工区统一保管。在工作票有效期内没有执行的工作票，须在右上角盖</span>“<span style="font-family:宋体">作废</span>”<span style="font-family:宋体">印记交回工区保管。所有工作票保存时间不少于</span>12<span style="font-family:宋体">个月。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十条</span></strong><span style="font-family:宋体">工作票签发人和工作领导人安全等级不低于四级。同一张工作票的签发人和工作领导人必须由两人分别担当。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十一条</span></strong><span style="font-family:宋体">发票人一般应在作业</span>6<span style="font-family:宋体">小时之前将工作票交给工作领导人，使之有足够的时间熟悉工作票中的内容并做好准备工作。工作领导人对工作票内容有不同意见时，应向发票人提出，经认真分析，确认无误后，签字确认。</span></p><p style="text-indent:28px"><span style="font-family:宋体">每次作业，一名工作领导人同时只能接受一张工作票。一张工作票只能发给一名工作领导人。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">二十二条</span></strong><span style="font-family:宋体">工作票中规定的作业组成员一般不应更换，若必须更换时，应由发票人签认，若发票人不在可由工作领导人签认。工作领导人更換时，必须由发票人签认。</span></p><p style="text-indent:28px"><span style="font-family:宋体">当需变更作业种类、作业地点、作业内容、需停电的设备、封锁或限行条件等要素之一时，必须废除原工作票，签发新的工作票。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十三条</span></strong><span style="font-family:宋体">工作领导人应提前组织作业组成员</span>(<span style="font-family:宋体">含作业车司机</span>)<span style="font-family:宋体">召开工前预备会，宣讲工作票并进行作业分工、安全预想，将本次作业任务和安全措施逐项分解落实到人，并进行针对性安全提示。作业组成员有疑问时应及时提出，工作领导人组织答疑并确认无误。</span></p><p style="text-indent:28px"><span style="font-family:宋体">作业前，工作领导人应组织作业组成员列队点名，并确认作业安全用具准备充分、作业组人员身体及精神状态良好后，方准作业。</span></p><p style="text-indent:28px"><span style="font-family:宋体">作业完毕，工作领导人应组织召开收工会，对当日工作完成情况、存在的问题进行总结。</span><br/><strong><span style="font-family:宋体">第二十四条</span></strong> <span style="font-family:宋体">更换火花间隙、检修支柱下部地线和避雷引下线等开路作业时，应使用短接线先行短接，设置短接线时不得影响轨道电路。</span></p><p style="text-indent:28px"><span style="font-family:宋体">雷、雨、雪、雾天气时，不得进行更换火花间隙、检修支柱下部地线和避雷引下线等作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十五条</span></strong><span style="font-family:宋体">对接触网巡视、较简单的地面作业</span>(<span style="font-family:宋体">如支柱培土、清扫基础帽等</span>)<span style="font-family:宋体">可以不开工作票，由工区负责人向工作领导人布置任务和安全防护措施，说明作业的时间、地点、内容，并记入值班日志中。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十六条</span></strong>V<span style="font-family:宋体">形停电接触网检修作业使用的工作票右上角应加盖</span>“<span style="font-family:宋体">上行</span>”<span style="font-family:宋体">或</span>“<span style="font-family:宋体">下行</span>”<span style="font-family:宋体">印记。工作票中要有针对</span>V<span style="font-family:宋体">形停电接触网检修作业的特殊性提出的安全措施。主要是</span>:</p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">写明上行</span>(<span style="font-family:宋体">下行</span>)<span style="font-family:宋体">封锁及停电，下行</span>(<span style="font-family:宋体">上行</span>)<span style="font-family:宋体">未封锁及有电，人员机具和作业车平台旋转不得侵人下行</span>(<span style="font-family:宋体">上行</span>)<span style="font-family:宋体">限界的范围。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">防止误触有电设备的安全措施。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">防止感应电伤害的安全措施。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">防止穿越电流伤害的安全措施。</span></p><p style="text-indent:28px"><span style="font-family:宋体">在设备较复杂的区段作业时，应附页画出作业区段简图，标明停电作业范围、接地线位置，并用红色标记带电设备。</span></p><p style="text-align:center"><br/><a name="_Toc89153198"></a><span style="font-size:21px;font-family:宋体">第三节</span><span style="font-size:21px;font-family:宋体">作业人员的职责</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十七条</span></strong><span style="font-family:宋体">工作票签发人在安排工作时，要做好下列事项：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">所安排的作业项目是必要和可能的。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">所采取的安全措施是正确和完备的。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">所配备的工作领导人和作业组成员的人数和条件符合规定。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十八条</span></strong><span style="font-family:宋体">工作领导人在组织作业时，要做好下列事项</span>:</p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">确认作业内容、地点、时间、作业组成员等均符合工作票提出的要求。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">确认作业采取的安全措施正确而完备。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">检査落实工具、材料准备，与安全员</span>(<span style="font-family:宋体">安全监护人</span>)<span style="font-family:宋体">共同检查作业组成员着装、工具、劳保用品齐全合格。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">监督作业组成员的作业安全。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">五</span>)<span style="font-family:宋体">检査确认接触网设备送电及线路开通条件。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第二十九条</span></strong><span style="font-family:宋体">作业组成员要服从工作领导人的指挥、调动，遵章守纪。对不安全和有疑问的命令，要及时果断地提出，坚持安全作业。</span></p><p>&nbsp;</p><p style="text-align:center"><a name="_Toc89153199"></a><span style="font-size:21px;font-family:宋体">第四章</span><span style="font-size:21px;font-family:宋体">受力工具和绝缘工具</span></p><p style="text-indent:28px"><br/><br/></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十条</span></strong><span style="font-family:宋体">各种受力工具和绝缘工具应有合格证并定期进行试验，做好记录，禁止使用试验不合格或超过试验周期的工具。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十一条</span></strong><span style="font-family:宋体">各单位应制定受力工具和绝缘工具管理办法，专人负责进行编号、登记、整理，并监督按规定试验和正确使用。</span></p><p style="text-indent:28px"><span style="font-family:宋体">与试验记录对应的受力工具和绝缘用具上应有统一制定的编号标记</span>(<span style="font-family:宋体">试验标准见附件</span>10<span style="font-family:宋体">、附件</span>11)<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十二条</span></strong><span style="font-family:宋体">绝缘工具应具有良好的绝缘性、绝缘稳定性和足够的机械强度，轻便灵活，便于搬运。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十三条</span></strong><span style="font-family:宋体">绝缘工具应按下列要求进行试验：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">新购、制作</span>(<span style="font-family:宋体">或大修</span>)<span style="font-family:宋体">后，在第一次投入使用前进行机械和电气强度试验。绝缘工具的电气强度试验一般在机械强度试验合格后进行。机械强度试验应在组装状态下进行。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">使用中的绝缘工具要定期进行试验。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">绝缘工具的机、电性能发生损伤或对其怀疑时，应中断使用并及时进行相应的试验。</span><br/><strong><span style="font-family:宋体">第三十四条</span></strong> <span style="font-family:宋体">绝缘工具材质的电气强度不得小于</span>3kV/cm<span style="font-family:宋体">，间接带电作业的绝缘杆等其有效长度大于</span>1000mm<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十五条</span></strong><span style="font-family:宋体">绝缘工具每次使用前，须认真检有无损坏，并用清洁干燥的抹布擦拭有效绝缘部分后，再用</span>2500V<span style="font-family:宋体">兆欧表分段测量</span>(<span style="font-family:宋体">电极宽</span>50px<span style="font-family:宋体">，极间距</span>50px)<span style="font-family:宋体">有效绝缘部分的绝缘电阻，不得低于</span>100M<span style="font-family:宋体">Ω，或测量整个有效绝缘部分的绝缘电阻不低于</span>10000M<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十六条</span></strong><span style="font-family:宋体">绝缘工具应存放在室内，室内要保持清洁、干燥、通风良好，并采取防潮措施。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十七条</span></strong><span style="font-family:宋体">绝缘工具在运输和使用中要经常保持清洁干燥，切勿损伤使用管材制作的绝缘工具，其管口要密封。</span><a name="_Toc89153200"></a><a name="_GoBack"></a></p><p style="text-align:center;text-indent:43px"><span style="font-size:21px;font-family:宋体">第五章</span><span style="font-size:21px;font-family:宋体">高空作业</span><br/><a name="_Toc89153201"></a><span style=";font-family:宋体">第一节</span><span style=";font-family:宋体">一般规定</span></p><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十八条</span></strong><span style="font-family:宋体">凡在距离地</span>(<span style="font-family:宋体">桥</span>)<span style="font-family:宋体">面</span>2m<span style="font-family:宋体">及以上的处所进行的作业均称为高空作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第三十九条</span></strong><span style="font-family:宋体">高空作业监护要求如下：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">间接带电作业时，每个作业地点均要设有专人监护，其安全等级不低于四级。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">停电作业时，每个监护人的监护范围不超过</span>2<span style="font-family:宋体">个跨距，在同一组软</span>(<span style="font-family:宋体">便</span>)<span style="font-family:宋体">横跨上作业时不超过</span>4<span style="font-family:宋体">条股道，在相邻线路同时作业时，要分别派监护人各自监护</span>;<span style="font-family:宋体">当停电成批清扫绝缘子时，可视具体情况设置监护人员。监护人员的安全等级不低于三级。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">作业人员及所携带的物件、作业工器具等与接触网带电部分距离小于</span>3m<span style="font-family:宋体">的远离作业，每个作业地点均要设有专人监护，其安全等级不低于四级。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十条</span></strong><span style="font-family:宋体">高空作业使用的小型工具、材料应放置在工具材料袋</span>(<span style="font-family:宋体">箱</span>)<span style="font-family:宋体">内。作业中应使用专门的用具传递工具、零部件和材料，不得抛掷传递。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十一条</span></strong><span style="font-family:宋体">高空作业人员作业时必须将安全带系在安全牢靠的地方。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十二条</span></strong><span style="font-family:宋体">进行高空作业时，人员不宜位于线索受力方向的反侧，并采取防止线索滑脱的措施。在曲线区段调整接触网悬挂时，要有防止线索滑移的后备保护措施。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十三条</span></strong><span style="font-family:宋体">冰、雪、霜、雨等天气条件下，接触网作业用的车梯、梯子、接触网作业车的爬梯和平台应有防滑措施。</span></p><h2 style="text-align:center"><br/><a name="_Toc89153202"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第二节</span><span style="font-size:14px;line-height:173%;font-family:宋体">攀杆作业</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十四条</span></strong><span style="font-family:宋体">攀登工具应在出库前检状态良好，安全用具完好合格。攀登支柱前要核对支柱号，检查支柱状态，观察支柱上有无其他设备，选好攀登方向和条件。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十五条</span></strong><span style="font-family:宋体">攀登支柱时要手把牢靠，脚踏稳准，尽量避开设备并与带电设备保持规定的安全距离。用脚扣攀登时，要卡牢系紧，严防滑落。</span></p><p>&nbsp;</p><h2 style="text-align:center"><a name="_Toc89153203"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第三节</span><span style="font-size:14px;line-height:173%;font-family:宋体">登梯作业</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十六条</span></strong><span style="font-family:宋体">接触网作业用的车梯和梯子必须符合下列要求：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">结实、轻便、稳固。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">车梯的三个车轮采取可靠的绝缘措施。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">按附件</span>10<span style="font-family:宋体">的规定进行试验。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十七条</span></strong><span style="font-family:宋体">使用车梯进行作业时，应指定车梯负责人，工作台上的人员不得超过两名。所有的零件、工具等均不得放置在工作台的台面上。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十八条</span></strong><span style="font-family:宋体">作业中推动车梯应服从工作台上人员的指挥。当车梯工作台面上有人时，推动车梯的速度不得超过</span>5km/h<span style="font-family:宋体">，并不得发生冲击和急剧起、停。工作台上人员和车梯负责人应呼唤应答，配合妥当。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第四十九条</span></strong><span style="font-family:宋体">车梯负责人和推车梯人员，应时刻注意和保持车梯的稳定状态。当车梯在曲线上或遇大风时，对车梯要采取防止倾倒的措施</span>;<span style="font-family:宋体">当外轨超高</span>≥125mm<span style="font-family:宋体">或风力五级以上时，未采取固定措施禁止登车梯作业</span>;<span style="font-family:宋体">当车梯在大坡道上时，应采取防止滑移的措施</span>;<span style="font-family:宋体">当车梯放在道床、路肩上或作业人员的重心超出工作台范围作业时，作业人员应将安全带系在接触网上</span>;<span style="font-family:宋体">车梯在地面上推动时，工作台上不得有人停留。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十条</span></strong><span style="font-family:宋体">为避让列车需将车梯暂时移至建筑限界以外时，要采取防止车梯倾倒的措施。当作业结束，车梯需要就地存放时，须稳固在建筑限界以外不影响暸望信号的地方，并加锁或派人看守。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十一条</span></strong><span style="font-family:宋体">当用梯子作业时，作业人员应先检查梯子是否牢靠</span>;<span style="font-family:宋体">要有专人扶梯，梯子支挂点稳固，严防滑移</span>;<span style="font-family:宋体">梯子上只准有</span>1<span style="font-family:宋体">人作业。</span></p><h2 style="text-align:center"><br/><a name="_Toc89153204"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第四节</span><span style="font-size:14px;line-height:173%;font-family:宋体">接触网作业车作业</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十二条</span></strong><span style="font-family:宋体">接触网作业车出车前，司机应认真检车辆和行车安全装备、防护备品齐全良好，并与作业人员检查通讯工具，确保联络畅通。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十三条</span></strong><span style="font-family:宋体">作业前接触网作业车司机应掌握作业范围和内容并进行安全预想，作业和运行过程中应注意力集中。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十四条</span></strong><span style="font-family:宋体">接触网作业车分解作业，须提前明确每台车的作业范围，以及作业完毕后停留车列和运行连挂车辆的位置，工作领导人和司机应熟悉和掌握。接触网作业车进人封锁区间前及作业完毕返回车站时，司机应认真核对调度命令，确认信号，按规定联控。司机和工作领导人要根据调度命令及作业地点，拟定区间返回的时刻，并严格执行。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十五条</span></strong><span style="font-family:宋体">使用接触网作业车作业时，应指定作业平台操作负责人，作业平台不得超载。工作领导人必须确认地线接好后，方可允许作业人员登上接触网作业车的作业平台。作业车平台应设置随车等位线，在完成作业平台和工作对象设备等位措施后，方可触及和进行作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十六条</span></strong><span style="font-family:宋体">人员上、下作业平台应征得作业平台操作负责人的同意。接触网作业车移动或作业平台升降、转向时，严禁人员上、下。</span></p><p style="text-indent:28px">V<span style="font-family:宋体">形停电作业时，所有人员禁止从未封锁线路侧上、下作业车辆。作业平台应具有平台转向限位装置，作业前应将限位装置打至正确位置，作业平台严禁向未封锁的线路侧旋转。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十七条</span></strong><span style="font-family:宋体">接触网作业车作业平台防护门关闭时应有闭锁装置。作业中须锁闭好作业平台的防护门，作业完毕后及时放下防护栏杆。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十八条</span></strong><span style="font-family:宋体">外轨超高</span>≥125mm<span style="font-family:宋体">区段人员需在作业平台上作业时，作业平台应具有自动调平装置并开启调平功能。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第五十九条</span></strong><span style="font-family:宋体">作业人员的重心超出作业平台防护栏范围作业时，须将安全带系在牢固可靠的部位。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十条</span></strong><span style="font-family:宋体">司机</span>(<span style="font-family:宋体">或在平台上操纵车辆移动的人员</span>)<span style="font-family:宋体">须精力集中，密切配合，在移动车辆前应注意作业车及作业平台周围的环境、设备、人员和机具等情况，与附近的设备保持规定的安全距离。</span></p><p style="text-indent:28px"><span style="font-family:宋体">作业平台上的所有人员在车辆移动中应注意防止接触网设备碰刮伤人。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十一条</span></strong><span style="font-family:宋体">作业平台上有人作业时，作业车移动的速度不得超过</span>10km/h<span style="font-family:宋体">且不得急剧起、停车。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十二条</span></strong><span style="font-family:宋体">作业中作业车的移动应听从作业平台操作负责人的指挥。平台操作负责人与司机之间的信息传递应及时、准确、清楚，并呼唤应答。</span><br/><br/></p><h1 style="text-align:center"><a name="_Toc89153205"></a><span style="font-size:19px;line-height:240%;font-family:宋体">第六章</span><span style="font-size:19px;line-height:240%;font-family:宋体">停电作业</span></h1><h2 style="text-align:center"><br/><a name="_Toc89153206"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第一节</span><span style="font-size:14px;line-height:173%;font-family:宋体">一般规定</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十三条</span></strong><span style="font-family:宋体">双线电化区段，接触网停电作业按停电方式分为垂直作业和</span>V<span style="font-family:宋体">形作业。</span></p><p style="text-indent:28px"><span style="font-family:宋体">垂直作业——双线电化区段，上、下行接触网同时停电进行的接触网作业。</span></p><p style="text-indent:28px">V<span style="font-family:宋体">形作业一一双线电化区段，上、下行接触网一行停电进行的接触网作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十四条</span></strong><span style="font-family:宋体">停电作业时，作业人员</span>(<span style="font-family:宋体">包括所持的机具、材料、零部件等</span>)<span style="font-family:宋体">与周围带电设备的距离不得小于下列规定</span>:500kV<span style="font-family:宋体">为</span>6000mm;330kV<span style="font-family:宋体">为</span>5000mm;220kV<span style="font-family:宋体">为</span>3000mm;110kV<span style="font-family:宋体">为</span>1500mm;25kV<span style="font-family:宋体">和</span>35kV<span style="font-family:宋体">为</span>1000m;10kV<span style="font-family:宋体">及以下为</span>700mm<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十五条</span></strong><span style="font-family:宋体">检修各种电缆及附件前应对电缆导体、铠装层及屏蔽层两端进行安全接地，并充分放电。当断开电缆导体、铠装层、屏蔽层以及检修隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关、绝缘锚段关节、关节式分相、分段绝缘器、分相绝缘器时，应采取防止感应电及穿越电流人身伤害措施。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十六条</span></strong><span style="font-family:宋体">不能采用</span>V<span style="font-family:宋体">形作业进行的停电检修作业，须利用垂直作业方式，其地点应在接触网平面图上用红线框出，并注明禁止</span>V<span style="font-family:宋体">形作业字样。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十七条</span></strong><span style="font-family:宋体">各铁路局应制定接触网停电作业行车限制办法，防止电力机车</span>(<span style="font-family:宋体">动车组</span>)<span style="font-family:宋体">将电带入停电区段。</span></p><p>&nbsp;</p><h2 style="text-align:center"><a name="_Toc89153207"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第二节</span><span style="font-size:14px;line-height:173%"> V</span><span style="font-size:14px;line-height:173%;font-family:宋体">形停电作业</span></h2><p style="text-indent:28px"><br/><strong><span style="font-family:宋体">第六十八条</span></strong> <span style="font-family:宋体">进行</span>V<span style="font-family:宋体">形停电作业应具备的条件</span>:</p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">一行接触网设备距离另一行接触网带电设备间的距离大于</span>2m<span style="font-family:宋体">，困难时不小于</span>1.6m<span style="font-family:宋体">。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">一行接触网设备距离另一行通过的电力机车</span>(<span style="font-family:宋体">动车</span>)<span style="font-family:宋体">受电弓瞬时距离大于</span>2m<span style="font-family:宋体">，困难时不小于</span>1.6m<span style="font-family:宋体">。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">上、下行或由不同馈线供电的设备间的分段绝缘器其主绝缘爬电距离不小于</span>1.6m;<span style="font-family:宋体">分段绝缘器的空气绝缘间隙不应小于</span>300mm<span style="font-family:宋体">。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">上、下行或由不同馈线供电的横向分段绝缘子串，爬电距离不小于</span>1.6m<span style="font-family:宋体">。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">五</span>)<span style="font-family:宋体">同一支柱</span>(<span style="font-family:宋体">吊柱</span>)<span style="font-family:宋体">上的设备由同馈线供电。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第六十九条</span></strong><span style="font-family:宋体">利用</span>V<span style="font-family:宋体">形停电作业时，应遵守下列要求：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">接触网停电作业前，须撤除向相邻线供电的馈线开关保护重合闸，断开相应可能向作业线路送电的所、亭开关。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">作业人员作业前，工作领导人</span>(<span style="font-family:宋体">监护人员</span>)<span style="font-family:宋体">应向作业人员指明停、带电设备的范围，加强监护，并提醒作业人员保持与带电部分的安全距离。任何情况下作业人员及所持的机具和材料不得侵人邻线建筑限界。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">在断开导电线索前，应事先采取旁路措施。更换长度超过</span>5m<span style="font-family:宋体">的长大导体时，应先等电位后接触，拆除时应先脱离接触再除等电位。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">检修吸上线、</span>PW<span style="font-family:宋体">线、回流线</span>(<span style="font-family:宋体">含架空地线与回流线并用区段</span>)<span style="font-family:宋体">、避雷线等附加导线时不得开路，如必须进行断开回路的作业，则须在断开前使用不小于</span>25mm<span style="font-family:宋体">²铜质短接线先行短接后，方可进行作业。</span></p><p style="text-indent:28px"><span style="font-family:宋体">在变电所、分区所、</span>AT<span style="font-family:宋体">所处进行断开吸上线、电缆及其屏蔽层的检修时应采用垂直作业。</span></p><p style="text-indent:28px"><span style="font-family:宋体">吸上线与扼流变中性点连接点的检修，不得进行拆卸，防止造成回流回路开路。确需拆卸处理时，须采取旁路措施，必要时请电务部门配合。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">五</span>)<span style="font-family:宋体">遇有雨、雪、大雾、重度霾、强风及以上恶劣天气时，一般不进行</span>V<span style="font-family:宋体">形停电作业。遇有特殊情况需停电作业时，应增设接地线，并在加强监护的情况下方准作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">六</span>)<span style="font-family:宋体">检修隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关、绝缘段关节、关节式分相和分段绝缘器等作业时，应用不小于</span>25mm<span style="font-family:宋体">²的等位线先连接等位后再进行作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十条</span></strong>120km/h<span style="font-family:宋体">以上区段且线间距小于</span>6.5m<span style="font-family:宋体">时，</span>V<span style="font-family:宋体">形停电作业一般不使用车梯和梯子。特殊情况下必须使用车梯或梯子作业时，应办理邻线列车限速</span>120km/h<span style="font-family:宋体">及以下限制条件后，方可上道作业。当列车通过时，应停止操作。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十一条</span></strong>V<span style="font-family:宋体">形停电作业接地线设置还应执行以下要求：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">两接地线间距大于</span>1000m<span style="font-family:宋体">时，需增设接地线。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">一般情况下，接触悬挂和附加导线及同杆架设的其他供电线路均需停电并接地。但若只在接触悬挂部分作业，不侵入附加导线及同杆架设的其他供电线路的安全距离时，附加悬挂及同杆架设的其他供电线路可不接地，但须按有电对待并保持足够的安全距离。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">在电分段、软横跨等处作业，中性区及一旦断开开关有可能成为中性区的停电设备上均应接地线，但当中性区长度小于</span>10m<span style="font-family:宋体">时，在与接地设备等电位后可不接地线。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">接地线应可靠安装，不得侵入邻线限界，并有防风摆措施。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十二条</span></strong>2<span style="font-family:宋体">条及以上并行股道本线作业时相邻股道</span>(<span style="font-family:宋体">线间距小于</span>6.5m)<span style="font-family:宋体">接触网未停电，比照</span>V<span style="font-family:宋体">形作业办法办理。</span></p><p>&nbsp;</p><h2 style="text-align:center"><a name="_Toc89153208"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第三节</span><span style="font-size:14px;line-height:173%;font-family:宋体">命令程序</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十三条</span></strong><span style="font-family:宋体">每个作业组停电作业前，由工作领导人指定一名安全等级不低于三级的作业组成员作为要令人员，向供电调度员申请停电命令，并说明停电作业的范围、内容、时间、安全和防措施等。</span></p><p style="text-indent:28px"><span style="font-family:宋体">几个作业组同时作业时，每一个作业组必须分别设置安全防护措施，分别向供电调度申请停电命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十四条</span></strong><span style="font-family:宋体">供电调度员在发布停电作业命令前，要做好下列工作</span>:</p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">将所有的停电作业申请进行综合安排，审查作业内容和安全防护措施，确定停电的区段。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">通过列车调度员办理停电作业的手续，对可能通过受电弓导通电流的部位采取行车封锁或限制措施，防止来电的可能。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">确认有关馈电线断路器、开关均已断开。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">进行接触网上网电缆、上网隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关停电作业时，确认上网电缆在牵引变电所亭侧已接地。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十五条</span></strong><span style="font-family:宋体">供电调度员发布停电作业命令时，受令人应认真复诵，经确认无误后，方可给命令编号和批准时间。在发、受停电命令时，发令人将命令内容进行记录，受令人要填写</span>“<span style="font-family:宋体">接触网停电作业命令票</span>”(<span style="font-family:宋体">格式见附件</span>6)<span style="font-family:宋体">。</span><br/><br/></p><h2 style="text-align:center"><a name="_Toc89153209"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第四节</span><span style="font-size:14px;line-height:173%;font-family:宋体">验电接地</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十六条</span></strong><span style="font-family:宋体">作业组在接到停电作业命令后须先验电接地，然后方可进行作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十七条</span></strong><span style="font-family:宋体">使用抛线法验电时按下列顺序进行：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">检查所用抛线的技术状态，抛线须用截面积</span>6<span style="font-family:宋体">～</span>8mm<span style="font-family:宋体">²的裸铜软绞线做成。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">接好接地端。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">抛线时要使之不可能触及其他带电设备，抛线抛出后人体随即离开抛线，抛出的抛线不得短接钢轨。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">抛线的位置应在作业区两端接地线的范围内。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">五</span>)<span style="font-family:宋体">接地线装设完毕后，方准拆除抛线。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十八条</span></strong><span style="font-family:宋体">使用验电器验电的有关规定</span>:</p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">必须使用同等电压等级的验电器验电，验电器的电压等级为</span>25kV<span style="font-family:宋体">。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">验电器具有自检和抗干扰功能，自检时具有声、光等信号显示。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">验电前自检良好后，现场检査确认声、光信号显示正常</span>(<span style="font-family:宋体">有条件的，可在同等电压等级有电设备检查其性能</span>)<span style="font-family:宋体">，然后再在停电设备上验电。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">在运输和使用过程中，应确保验电器状态良好。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第七十九条</span></strong><span style="font-family:宋体">接地线应使用截面积不小于</span>25mm<span style="font-family:宋体">²的裸铜绞线制成并有透明护套保护。接地线不得有断股、散股和接头。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十条</span></strong><span style="font-family:宋体">接地线应可靠接在同一侧钢轨上，且不应跨接在钢轨绝缘两侧、道岔尖轨处。必须跨接在钢轨绝缘两侧时，应封锁线路。地线穿越或跨越股道时，必须采取绝缘防护措施。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十一条</span></strong><span style="font-family:宋体">当验明确已停电后，须立即在作业地点的两端和与作业地点相连、可能来电的停电设备上装设接地线。如作业区段附近有其他带电设备时，按本规则第六十四条规定，并在需要停电的设备上也装设接地线。</span></p><p style="text-indent:28px"><span style="font-family:宋体">在装设接地线时，先将接地线的端接地</span>;<span style="font-family:宋体">再将另一端与被停电的导体相连。拆除接地线时，其顺序相反。接地线要连接牢固，接触良好。</span></p><p style="text-indent:28px"><span style="font-family:宋体">装设接地线时，人体不得触及接地线，接好的接地线不得侵人未封锁线路的限界。作业范围内加挂的接地线不得影响正常作业。装设或拆除接地线时，操作人要借助于绝缘杆进行。绝缘杆要保持清洁、干燥。</span></p><p style="text-indent:28px"><span style="font-family:宋体">当作业内容不涉及正馈线、回流线</span>(<span style="font-family:宋体">保护线</span>)<span style="font-family:宋体">，及其他停电线路及设备时，对这些不涉及的线路和设备可不装设接线，但要按照有电对待保持规定的安全距离。</span></p><p style="text-indent:28px"><span style="font-family:宋体">停电天窗时间内，使用接触网作业车或专用车辆进行接触网巡视或检测作业，可不装设接地线。未装设接地线时，禁止攀登平台、车顶和支柱。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十二条</span></strong><span style="font-family:宋体">验电和装设、拆除接地线必须由两人进行，一人操作，一人监护。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十三条</span></strong><span style="font-family:宋体">接地线位置应处在停电范围之内，作业地点范围之外。在停电作业的接触网附近有平行带电的高压电力线路或接触网时，为防止感应电压，除按规定裝设接地线外，还应增设接地线。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十四条</span></strong><span style="font-family:宋体">关节式分相检修时，除在作业区两端装设接地线外，还应在中性区上增设地线，并将断口进行可靠等位短接。</span></p><h2 style="text-align:center"><br/><a name="_Toc89153210"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第五节</span><span style="font-size:14px;line-height:173%;font-family:宋体">作业结束</span></h2><p style="text-indent:28px"><br/><br/></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十五条</span></strong><span style="font-family:宋体">工作票中规定的作业任务完成后，由工作领导人确认具备送电、行车条件，清点全部作业人员、机具、材料撤至安全地带，拆除接地线，宣布作业结束，通知要令人请求消除停电作业命令。</span></p><p style="text-indent:28px"><span style="font-family:宋体">接地线拆除后，人员、机具必须与接触网设备保持规定的安全距离。作业车辆驶出封锁区间</span>(<span style="font-family:宋体">站场进人指定位置后</span>) <span style="font-family:宋体">或人员及机具撤离至铁路建筑限界以外后，方可申请取消行车封锁。</span></p><p style="text-indent:28px"><span style="font-family:宋体">几个作业组同时作业，当作业结束时，每个作业组须分别向供电调度申请消除停电作业命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十六条</span></strong><span style="font-family:宋体">供电调度送电时按下列顺序进行：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">确认整个供电臂所有作业组均已消除停电作业命令。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">按照规定进行倒闻作业。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">通知列车调度员接触网已送电。</span></p><p>&nbsp;</p><h1 style="text-align:center"><a name="_Toc89153211"></a><span style="font-size:19px;line-height:240%;font-family:宋体">第七章</span><span style="font-size:19px;line-height:240%;font-family:宋体">间接带电作业</span></h1><h2 style="text-align:center"><br/><a name="_Toc89153212"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第一节</span><span style="font-size:14px;line-height:173%;font-family:宋体">一般规定</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十七条</span></strong> <span style="font-family:宋体">遇有雨、雪、重雾、霾等恶劣天气，或空气相对湿度大于</span>85<span style="font-family:宋体">％时，一般不进行间接带电作业。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十八条</span></strong> <span style="font-family:宋体">间接带电作业人员在接触工具的绝缘部分时应戴干净的手套，不得赤手接触或使用脏污手套。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第八十九条</span></strong><span style="font-family:宋体">间接带电作业时，作业人员</span>(<span style="font-family:宋体">包括其所携带的非绝缘工具、材料</span>)<span style="font-family:宋体">与带电体之间须保持的最小距离不得小于</span>1000mm<span style="font-family:宋体">，当受限制时不得小于</span>600mm<span style="font-family:宋体">。</span></p><p>&nbsp;</p><h2 style="text-align:center"><a name="_Toc89153213"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第二节</span><span style="font-size:14px;line-height:173%;font-family:宋体">命令程序</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十条</span></strong><span style="font-family:宋体">每次作业前，由工作领导人指定安全等级不低于三级的作业组成员作为要令人员向供电调度员申请作业命令。在申请作业命令时，要说明间接带电作业的范围、内容、时间和安全防护措施等。</span></p><p style="text-indent:28px"><span style="font-family:宋体">几个作业组同时作业时，每一个作业组须分别设置安全防护措施，分别向供电调度申请作业命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十一条</span></strong><span style="font-family:宋体">供电调度在发布间接带电作业命令前，要做好下列工作：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">将所有的间接带电作业申请进行综合安排，审查作业内容和安全防护措施，确定作业地点、范围和安全防护措施。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">根据作业需求，撤除有关馈线断路器的重合闸。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">在发布间接带电作业命令时，经受令人认真复并确认无误后，方可发布命令编号和批准时间。每次进行间接带电作业时，发令人将命令内容进行记录，受令人要填写</span>“<span style="font-family:宋体">接触网间接带电作业命令票</span>”(<span style="font-family:宋体">格式见附件</span>7)<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十二条</span></strong><span style="font-family:宋体">在作业过程中如果发现馈电线的断路器跳闸，供电调度员在未查清作业组情况前不得送电。作业组如果发现接触网无电时，要立即向供电调度报告。</span><br/><br/></p><h2 style="text-align:center"><a name="_Toc89153214"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第三节</span><span style="font-size:14px;line-height:173%;font-family:宋体">作业结束</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十三条</span></strong><span style="font-family:宋体">作业任务完成，清点全部作业人员、机具、材料并撤至安全地带后，由工作领导人宣布结束作业，通知要令人向供电调度员申请消除间接带电作业命令。</span></p><p style="text-indent:28px"><span style="font-family:宋体">几个作业组同时作业时，要分别向供电调度申请消除间接带电作业命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十四条</span></strong><span style="font-family:宋体">供电调度员确认作业组已经结束作业，不妨碍正常供电和行车后，给予消除作业命令时间，双方均记入记录中，整个间接带电作业方告结束。供电调度员确认供电臂内所有的作业组均已消除间接带电作业命令，方能恢复有关馈线断路器的重合。</span><br/><br/></p><h2 style="text-align:center"><a name="_Toc89153215"></a><span style="font-size:14px;line-height:173%;font-family:宋体">第四节</span><span style="font-size:14px;line-height:173%;font-family:宋体">安全技术措施</span></h2><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十五条</span></strong><span style="font-family:宋体">间接带电作业工作领导人不得直接参加操作，必须在现场不间断地进行监护。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十六条</span></strong><span style="font-family:宋体">工作领导人在作业前检工具良好，确认联络员和行车防护人员已全部就位，通信联络工具状态良好，间接带电作业命令程序办理完毕，所采取的安全及防护措施全部落实后，方能向作业组下达作业开始的命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十七条</span></strong><span style="font-family:宋体">间接带电作业的项目及具体要求由各铁路局制定。</span></p><p>&nbsp;</p><h1 style="text-align:center"><a name="_Toc89153216"></a><span style="font-size:19px;line-height:240%;font-family:宋体">第八章</span><span style="font-size:19px;line-height:240%;font-family:宋体">倒闸作业</span></h1><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十八条</span></strong><span style="font-family:宋体">接触网倒作业执行人操作、一人监护制度。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第九十九条</span></strong><span style="font-family:宋体">接触网隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关的倒闸作业，具备远动功能的由供电调度员远动操作。不具备远动功能或远动功能失效时，由供电调度员发布倒闻命令，作业人员当地操作</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百条</span></strong><span style="font-family:宋体">远动操作时，供电调度员应通过调度端显示的遥信信号或视频监控对开关位置进行确认。现场有作业人员时，还应进行现场确认。</span></p><p style="text-indent:28px"><span style="font-family:宋体">远动系统异常时，禁止远动倒闸操作。遇开关位置信号异常时，应立即安排人员现场确认。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零一条</span></strong><span style="font-family:宋体">从事隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关现场倒闸作业人员应由安全等级不低于三级人员担任。对车站、机务</span>(<span style="font-family:宋体">折返</span>)<span style="font-family:宋体">段、车辆段或路外厂矿等单位有权操作的隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关的人员应经供电段培训、考试合格，签发合格证后方可担任此项工作。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零二条</span></strong><span style="font-family:宋体">接触网作业人员进行隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关倒时，必须有供电调度的命令</span>;<span style="font-family:宋体">对车站、机务</span>(<span style="font-family:宋体">折返</span>)<span style="font-family:宋体">段、车辆段或路外厂矿等单位有权操作的隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关，接触网作业人员在向供电调度申请倒命令之前，须向该站、段、厂、矿等单位主管负责人办理倒闸手续，并共同确认做好相应措施</span>;<span style="font-family:宋体">对从接触网上引接的越级变压器的隔离开关，接触网作业人员在向供电调度申请倒命令之前，应确认二次侧不具备反送电条件</span>(<span style="font-family:宋体">明显断开点或二次侧已接地</span>)<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零三条</span></strong><span style="font-family:宋体">在申请倒闸命令时，先由安全等级不低于三级的要令人向供电调度提出申请，供电调度员审查无误后发布倒命令</span>;<span style="font-family:宋体">要令人受令复诵，供电调度员确认无误后，方可给命令编号和批准时间</span>;<span style="font-family:宋体">每次倒作业，发令人将命令内容进行记录，受令人要填写</span>“<span style="font-family:宋体">隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关倒命令票</span>”(<span style="font-family:宋体">格式见附件</span>8)<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><span style="font-family:宋体">当倒闸作业造成供电范围及行车限制条件发生变化时，应提前办理相关手续后，方可发布倒命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零四条</span></strong><span style="font-family:宋体">操作人员接到倒命令后，必须先确认开关位置和开合状态无误，再进行倒。倒闸时操作人必须戴好安全帽和绝缘手套，穿绝缘靴，操作准确迅速，一次开闭到位，中途不得停留和发生冲击。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零五条</span></strong><span style="font-family:宋体">倒闸作业完成，确认开关开合状态无误后，向要令人报告倒结束，由要令人向供电调度员申请消除倒闸作业命令。供电调度员要及时发布完成时间和编号并进行记录，要令人填写</span>“<span style="font-family:宋体">隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关倒完成报告单</span>”(<span style="font-family:宋体">格式见附件</span>9)<span style="font-family:宋体">。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零六条</span></strong><span style="font-family:宋体">遇有危及人身或设备安全的紧急情况，可以不经供电调度批准，先行断开断路器或有条件断开的负荷开关、隔离开关，并立即报告供电调度。但再闭合时必须有供电调度员的命令。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零七条</span></strong><span style="font-family:宋体">严禁带负荷进行离开关倒闸作业。严禁利用隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关对故障线路进行试送电。</span></p><p style="text-indent:28px"><span style="font-family:宋体">隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关可以开、合不超过</span>10km(<span style="font-family:宋体">接触网延展公里</span>)<span style="font-family:宋体">线路的空载电流，超过时，应经过试验，并经铁路局批准。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零八条</span></strong><span style="font-family:宋体">要加强对带接地闸刀的隔离开关使用管理的检査，其主闸刀应经常处于闭合状态</span>;<span style="font-family:宋体">对车站、机务</span>(<span style="font-family:宋体">折返</span>)<span style="font-family:宋体">段、车辆段或路外厂矿等单位有权操作的隔离开关，使用单位因工作需要断开时，当工作完毕须及时闭合。主闸刀和接地闸刀分别操作的隔离开关，其断开、闭合必须按下列顺序进行：</span></p><p style="text-indent:28px">(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">闭合时要先断开接地闸刀，后闭合主闸刀。</span></p><p style="text-indent:28px">(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">断开时要先断开主闸刀，后闭合接地闸刀。</span></p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百零九条</span></strong><span style="font-family:宋体">隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关的机构箱或传动机构须加锁，钥匙不得相互通用并有标签注明开关号码，存放于固定地点并由专人保管。</span></p><p>&nbsp;</p><h1 style="text-align:center"><a name="_Toc89153217"></a><span style="font-size:19px;line-height:240%;font-family:宋体">第九章</span><span style="font-size:19px;line-height:240%;font-family:宋体">作业区防护</span></h1><p>&nbsp;</p><p style="text-indent:28px"><strong><span style="font-family:宋体">第一百一十条</span></strong><span style="font-family:宋体">进行接触网施工或维修作业时，应在车站</span>(<span style="font-family:宋体">机务段、机务折返段、机车检修段、车辆段等</span>)<span style="font-family:宋体">行车室设联络员，施工及维修地点设现场防护人员。要求如下：</span><br/>(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">联络员和现场防护人员应由指定的、安全等级不低于三级人员担任。</span></p><p>(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">在车站行车室设联络员时，区间作业，联络员设在该区间相邻车站的行车室</span>;<span style="font-family:宋体">车站作业，联络员设在本站行车室。在机务</span>(<span style="font-family:宋体">折返</span>)<span style="font-family:宋体">段、机车检修段、车辆段内进行作业时，应根据现场情况，联络员可设在机务</span>(<span style="font-family:宋体">折返</span>)<span style="font-family:宋体">段、机车检修段、车辆段行车室或车站行车室。</span></p><p>(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">作业区段按照规定距离设置现场防护人员，防护人员担当行车防护同时可负责监护接触网停电接地线状态防护人员不得侵人机车车辆限界。</span></p><p><strong><span style="font-family:宋体">第一百ー十条</span></strong> <span style="font-family:宋体">接触网施工维修作业防护按照《铁路技术管理规程》相关规定执行。接触网维修作业，现场防护人员应站在维修地点附近、且暸望条件较好的地点进行防护，显示停车信号。</span></p><p><strong><span style="font-family:宋体">第一百ー十二条</span></strong> <span style="font-family:宋体">在双线区段、枢纽站场进行作业时，现场防护员除按规定做好本线防护外，还应监视邻线列车运行情况并及时报告工作领导人。</span></p><p><strong><span style="font-family:宋体">第一百一十三条</span></strong> <span style="font-family:宋体">作业过程中，联络员、现场防护人员与工作领导人之间必须保持通信畅通并定时联系，确认通信良好。一旦联控通信中断，工作领导人应立即命令所有作业人员下道，撤安全地带。</span><br/><span style="font-family:宋体">不同作业组分别作业时，不准共用现场防护人员。在未设好防护前不得开始作业，在人员、机具未撒至安全地点前不准撤除防护。</span><br/><strong><span style="font-family:宋体">第一百一十四条</span></strong> <span style="font-family:宋体">联络员、现场防护人员须做到：</span><br/>(<span style="font-family:宋体">一</span>)<span style="font-family:宋体">具备基本的行车知识，熟悉有关行车防护知识，联络员还应熟悉行车室有关设备显示。</span><br/>(<span style="font-family:宋体">二</span>)<span style="font-family:宋体">熟悉有关防护工具、通信工具的使用方法及各种防护信号的显示方法，每次出工前应检查通信工具状态良好，行车防护用品携带齐全、有效。</span></p><p>(<span style="font-family:宋体">三</span>)<span style="font-family:宋体">作业期间坚守岗位，精力集中，及时、准确、清晰地传递行车信息和信号，作业未销记前，不得擅离工作岗位。</span></p><p>(<span style="font-family:宋体">四</span>)<span style="font-family:宋体">不得影响其他线路上列车正常运行。</span></p><p>&nbsp;</p><h1 style="text-align:center"><a name="_Toc89153218"></a><span style="font-size:19px;line-height:240%;font-family:宋体">第十章</span><span style="font-size:19px;line-height:240%;font-family:宋体">附则</span></h1><p><br/><strong><span style="font-family:宋体">第一百一十五条</span></strong> <span style="font-family:宋体">本规则由中国铁路总公司运输局负责解释。</span><br/><strong><span style="font-family:宋体">第一百ー十六条</span></strong> <span style="font-family:宋体">本规则自</span>2017<span style="font-family:宋体">年</span>4<span style="font-family:宋体">月</span>1<span style="font-family:宋体">日起施行。原铁道部印发的《接触网安全工作规程》</span>(<span style="font-family:宋体">铁运【</span>2009<span style="font-family:宋体">】</span>69<span style="font-family:宋体">号</span>)<span style="font-family:宋体">同时停止执行。</span><br/><span style="font-family:宋体">附件</span>:1.<span style="font-family:宋体">普速铁路供电安全合格证</span><br/>2.<span style="font-family:宋体">普速铁路接触网工作人员安全等级</span><br/>3.<span style="font-family:宋体">接触网第一种工作票</span><br/>4.<span style="font-family:宋体">接触网第二种工作票</span><br/>5.<span style="font-family:宋体">接触网第三种工作票</span><br/>6.<span style="font-family:宋体">接触网停电作业命令票</span></p><p><span style="text-indent: 2em;">7.</span><span style="text-indent: 2em; font-family: 宋体;">接触网间接带电作业命令票</span></p><p>8.<span style="font-family:宋体">隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关倒命令票</span><br/>9.<span style="font-family:宋体">隔离</span>(<span style="font-family:宋体">负荷</span>)<span style="font-family:宋体">开关倒闸完成报告单</span><br/>10.<span style="font-family:宋体">常用工具机械试验标准</span><br/>11.<span style="font-family:宋体">常用绝缘工具电气试验标准</span></p><p><span style="font-family: Calibri, sans-serif; font-size: 22px;"><br/></span><br/></p>
+                                                                                            </div>
+                        </div>
+                                    </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<script>
+    function showHistoryList() {
+        var cardId = $(".cardContent.active").attr("cardid");
+        var url = _HOST_CP2_ + "/edit/toCardEditLog?chapterId=708827413&courseId=232620788&clazzId=&cardId=" + cardId +"&pageNum=1&mooc2=1&previewEnc=&fromPortal=1";
+        window.open(url, '_blank');
+    }
+</script>
+    </div>
+  </div>
+  <div class="maskDiv" id="chooseClassPop" style="display:none;">
+    <input type="hidden" id="sureSelectUrl" name="sureSelectUrl" value=""/>
+    <input type="hidden" id="notOpenClass" value=""/>
+    <div class="checkClassPop">
+      <div class="popHead2">
+        <a href="javascript:void(0);" class="popClose fr" onclick="closeChooseClassPop()"><img src="//mooc1-1.chaoxing.com/mooc-ans/images/popClose.png"/></a>
+        <p class="fl fs18 color1">选择班级</p>
+      </div>
+      <div class="het62"></div>
+      <div class="checkClassBody" tabindex="1" style="overflow: hidden; outline: none;">
+        <ul>
+          <li>
+            <span class="check_class"></span>
+            <div class="checek_info">
+              <p class="clamp2" style="overflow: hidden; text-overflow: ellipsis; -webkit-box-orient: vertical; display: -webkit-box; -webkit-line-clamp: 2;">
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="popBottom shadowBox">
+        <a href="javascript:void(0);" class="jb_btn fr fs14 jb_btn_92_disable" id="sureSelectBtn" onclick="sureSelectBtn()">确定</a>
+        <a href="javascript:void(0);" class="btnBlue btn_92_cancel fr fs14" onclick="closeChooseClassPop()">取消</a>
+      </div>
+    </div>
+  </div>
+        <script>
+    function studentApply() {
+      var studentId = $("#snPersonId").val();
+      var courseId = $("#snCourseId").val();
+      var belongSchoolId = $("#belongSchoolId").val();
+      if (belongSchoolId && belongSchoolId == '179952') {
+          window.open(decodeURIComponent(''))
+          return;
+      }
+
+      $.ajax({
+        type : "post",
+        url : _HOST_CP2_ + "/GroupController/studentApply2",
+        dataType: "json",
+        data : {
+          studentId : studentId,
+          courseId: courseId,
+          enc: "",
+          version: 1
+        },
+        success : function(data) {
+            if(!data.succ){
+              alert(data.msg);
+            } else {
+              alert("报名成功!");
+              window.location.reload();
+          }
+        }
+      });
+    }
+
+    function popClose() {
+      $('#signPop').hide();
+      $('.maskDiv').hide();
+    }
+
+
+    function customSignHref() {
+      window.open(decodeURIComponent(''));
+    }
+
+    function read(){
+      // 教师身份不应走到这个方法
+      if ("9136" == "179952") {
+        // 是本班学生
+        if ("" == "true") {
+          fuDanCustomRead("");
+        } else { // 非本班学生/未登录
+          $('#signPop').show();
+        }
+        return;
+      }
+  
+      var tip='该章节不能试读，若要继续学习，请登录或在课程门户点击“课程报名”。';
+      alert(tip);
+    }
+
+    function fuDanCustomRead(toUrl) {
+      $('#fuDanAlertPopOk').attr("onclick", "fuDanEnterToUrl('" + toUrl + "')");
+      $('#fuDanAlertPop').show();
+    }
+
+    function fuDanEnterToUrl(toUrl) {
+      window.location.href = toUrl;
+    }
+
+    function linkUrl(url,nodeId,count, offset){
+      if (typeof count != "undefined" && parseInt(count) > 1 && typeof offset != "undefined") {
+        // 点击上一节下一节时传当前章节的卡片个数，如果当前卡片不是此章节的最后一个卡片，就模拟点击卡片列表，切换当前章节的下一个卡片
+        var index = $(".prev_list li.active.cardButton").index();
+        if (offset == -1) {
+          // 上一节
+          if (index + offset > -1) {
+            $(".prev_list li.cardButton").eq(index + offset).click();
+            return;
+          }
+        }
+        if (offset == 1) {
+          // 下一节
+          if (index + offset < count) {
+            $(".prev_list li.cardButton").eq(index + offset).click();
+            return;
+          }
+        }
+
+      }
+              linkUrlFunc(url);
+          }
+
+    function linkUrlFunc(url) {
+      window.open("?"+url+"&mooc2=1","_self");
+    }
+
+    function initNodeList() {
+      $("li").each(function (){
+        if($(this).hasClass("active")) {
+          var li = $(this).parents(".firstLi");
+          if (!li.hasClass('active')) {
+            li.children('ul').show();
+            li.children('ul').parent('li').addClass('active')
+          }
+        }
+      });
+    }
+
+    function changeDisplayContent(id) {
+      var divId = "cardContent_" + id;
+      var buttonId = "cardButton_" + id;
+      $(".cardContent").hide();
+      $(".cardButton").removeClass("active");
+      $(".cardContent").removeClass("active");
+
+      $("#" + divId).show();
+      $("#" + buttonId).addClass("active");
+      $("#" + divId).addClass("active");
+      try {
+        var count = $(".prev_list li.cardButton").length;
+        if (count > 1) {
+          var index = $(".prev_list li.active.cardButton").index();
+          // 卡片大于一个  第一章
+          if ($(".cardPrev").length > 0) {
+            if (index > 0) {
+              $(".cardPrev").css("display", "inline-block");
+            } else {
+              $(".cardPrev").css("display", "none");
+            }
+          }
+          // 最后一章
+          if ($(".cardNext").length > 0) {
+            if (index + 1 < count) {
+              $(".cardNext").css("display", "inline-block");
+            } else {
+              $(".cardNext").css("display", "none");
+            }
+          }
+        }
+        resetBookIframeSrc();
+      } catch (e){}
+            }
+    function changeChapterCard(offset) {
+      var count = $(".prev_list li.cardButton").length;
+      var index = $(".prev_list li.active.cardButton").index();
+      if (offset == -1) {
+        // 上一节
+        if (index + offset > -1) {
+          $(".prev_list li.cardButton").eq(index + offset).click();
+        }
+      }
+      if (offset == 1) {
+        // 下一节
+        if (index + offset < count) {
+          $(".prev_list li.cardButton").eq(index + offset).click();
+        }
+      }
+    }
+
+    function expand(thisDiv) {
+      var li = $(thisDiv).parent().parent('li');
+      if (li.hasClass('active')) {
+        li.children('ul').slideUp().parent('li').removeClass('active')
+      } else {
+        li.children('ul').slideDown().parent('li').addClass('active')
+      }
+    }
+
+    function chooseClass(callback,nodeId) {
+      $.ajax({
+        type : "post",
+        url : _HOST_CP2_ + "/checkClassByCourse",
+        async: false,
+        data : {
+          courseId : "232620788",
+          courseDetail: true,
+          nodeId: nodeId
+        },
+        dataType : "json",
+        success : function(data){
+          if (data.status) {
+            if (data.classesSize == 1) {
+              if(typeof data.classes[0].notOpenClass != "undefined" && data.classes[0].notOpenClass == true) {
+                callback();
+                return;
+              }
+
+              location.href = data.classes[0].classUrl;
+            } else {
+              var contentHtml = ''
+              for (let i = 0; i < data.classes.length; i++) {
+                var notOpenClass = "";
+                if(typeof data.classes[i].notOpenClass != "undefined" && data.classes[i].notOpenClass == true) {
+                  notOpenClass = data.classes[i].notOpenClass;
+                }
+
+                contentHtml += '<li onclick="selectClass(this)">' +
+                        '<span class="check_class" notOpenClass = "'+notOpenClass+'" dataUrl="' + data.classes[i].classUrl + '"></span>' +
+                        '<div class="checek_info">' +
+                        '<p class="clamp2" style="overflow: hidden; text-overflow: ellipsis; -webkit-box-orient: vertical; display: -webkit-box; -webkit-line-clamp: 2;"> ' +
+                        data.classes[i].className +
+                        '</p></div></li>'
+              }
+
+              $(".checkClassBody ul").html(contentHtml);
+              $('#chooseClassPop').show();
+            }
+
+          } else {
+            alert(data.msg);
+          }
+        }
+      })
+    }
+
+    function selectClass(thisObj){
+      if($(thisObj).find("span").hasClass("check_classed")){
+        $(thisObj).find("span").removeClass("check_classed")
+        $(thisObj).removeClass("active_li_bg")
+        $("#sureSelectUrl").val("")
+        $("#notOpenClass").val("")
+        $("#sureSelectBtn").removeClass("jb_btn_92")
+        $("#sureSelectBtn").addClass("jb_btn_92_disable")
+      }else{
+        $(".checkClassBody ul li").find("span").removeClass("check_classed")
+        $(".checkClassBody ul li").removeClass("active_li_bg")
+        $("#sureSelectUrl").val($(thisObj).find("span").attr("dataUrl"));
+        $("#notOpenClass").val($(thisObj).find("span").attr("notOpenClass"));
+        $(thisObj).find("span").addClass("check_classed")
+        $(thisObj).addClass("active_li_bg")
+        $("#sureSelectBtn").removeClass("jb_btn_92_disable")
+        $("#sureSelectBtn").addClass("jb_btn_92")
+      }
+    };
+
+    function sureSelectBtn () {
+      if ($("#sureSelectBtn").hasClass("jb_btn_92_disable")) {
+        return;
+      }
+
+      if($("#notOpenClass").val() == "true") {
+        alert("课程未开课，暂不支持学习");
+        return;
+      }
+
+      var href = $("#sureSelectUrl").val()
+      if (href != "") {
+        location.href = href
+      } else {
+        $('#chooseClassPop').hide();
+      }
+    }
+
+    function closeChooseClassPop() {
+      $("#sureSelectUrl").val("")
+      $("#sureSelectBtn").removeClass("jb_btn_92")
+      $("#sureSelectBtn").addClass("jb_btn_92_disable")
+      $('#chooseClassPop').hide();
+    }
+    // 滚动到命中的文本
+    function getHitTypeWord(taskId) {
+        try {
+            $.ajax({
+                type : "get",
+                async : false,
+                url : _HOST_CP2_  + "/getHitType?taskId=" + taskId,
+                dataType : "json",
+                success : function(data) {
+                    if (!data) {
+                        return;
+                    }
+                    if (data.status) {
+                        var hitType = data.hitType;
+                        if ($(".scrollAttachItem").length > 0 && hitType) {
+                           setTimeout(showHighlightLabels, 300, hitType, $(".scrollAttachItem"));
+                        }
+                    } else {
+                        console.log(data.msg);
+                    }
+                }, error: function (e) {
+                    console.log(e);
+                }
+            });
+        } catch (e) {
+        }
+    }
+    function resetHighlightLabels() {
+
+        $(".labelsCon").each(function () {
+
+            var label = $(this);
+            var hitId = label.attr("labelId");
+
+            var el = $('[hitid="' + hitId + '"]');
+
+            if (el.length === 0) return;
+
+            var offset = el.offset();
+            var labelWidth = label.outerWidth();
+            var labelHeight = label.outerHeight();
+
+            var left = offset.left;
+            var top = offset.top - labelHeight - 10;
+
+            var scrollTop = $("#ChapterDetails").scrollTop();
+            top = top + scrollTop;
+
+            if ($(".zt_center").length > 0) {
+                top = top - 44;
+            }
+
+            var windowWidth = $(window).width();
+            if (left + labelWidth > windowWidth) {
+                left = windowWidth - labelWidth - 10;
+            }
+
+            label.css({
+                left: left + "px",
+                top: top + "px"
+            });
+
+        });
+    }
+    $(window).on("resize", resetHighlightLabels);
+    $("#ChapterDetails").on("scroll", resetHighlightLabels);
+    $(document).ready(function() {
+      $(".checkClassBody").niceScroll({cursorborder:"",cursorwidth:"8px", cursorcolor:"#CAD5E6",boxzoom:false});
+
+      
+      var scrollCardId = "";
+      var scrollKeyEnc = "";
+      var scrollType = "";
+      var scrollObjectId = "";
+      var videoPosition = "0";
+      var hitTaskId = "";
+      try {
+        if(scrollCardId){
+          changeDisplayContent(scrollCardId);
+        }
+
+        if (scrollKeyEnc && scrollType && scrollType == "TextAttachment") {
+          setTimeout(scrollTextFunc, 1000, scrollKeyEnc, scrollCardId);
+          if (hitTaskId) {
+              setTimeout(getHitTypeWord, 1000, hitTaskId);
+          }
+          return;
+        }
+        
+        if (scrollObjectId && scrollType && (scrollType == "ImageAttachment" || scrollType == "DocumentAttachment" || scrollType == "AudioAttachment")) {
+          setTimeout(scrollObjFunc, 1000, scrollObjectId, scrollType);
+            if (hitTaskId) {
+                setTimeout(getHitTypeWord, 1000, hitTaskId);
+            }
+          return;
+        }
+        
+        if(scrollObjectId && scrollType && scrollType == "VideoAttachment"){
+          setTimeout(scrollVideoFunc, 1000, scrollObjectId, videoPosition);
+        }
+          if (hitTaskId) {
+              setTimeout(getHitTypeWord, 1000, hitTaskId);
+          }
+      } catch (ex) {
+        console.log(ex)
+      }
+      
+    });
+    function playVideo(videoIframe, videoPosition) {
+        if (!videoIframe) {
+            return;
+        }
+        var player = videoIframe.contentWindow.videojs("video");
+        player.currentTime(parseInt(videoPosition));
+    }
+    function scrollVideoFunc(scrollObjectId, videoPosition) {
+      try {
+        $('iframe').each(function () {
+          
+          var data = $(this).attr("data");
+          var topNum = $(this).offset().top;
+          
+          if(typeof data != "undefined" && data) {
+            var dataJson = JSON.parse(data);
+            var objectid = dataJson.objectid;
+            
+            if((objectid == scrollObjectId) && topNum > 0) {
+              $(this).addClass("scrollAttachItem");
+              $("#ChapterDetails").animate({scrollTop: topNum - 50 - 44}, 500);
+              setTimeout(playVideo, 600, this, videoPosition);
+              return false;
+            }
+          }
+        })
+      } catch (ex) {
+        console.log(ex);
+      }
+    }
+
+    function scrollObjFunc(objectId, scrollType) {
+      try {
+          if (scrollType == "ImageAttachment") {
+              $('img').each(function () {
+                  var topNum = $(this).offset().top;
+                  var srcStr = $(this).attr("src");
+                  if(typeof srcStr != "undefined" && srcStr) {
+                      if(srcStr.indexOf(objectId) != -1 && topNum > 0) {
+                          $(this).addClass("scrollAttachItem");
+                          $("#ChapterDetails").animate({scrollTop: topNum - 50 - 44}, 500);
+                          return false;
+                      }
+                  }
+              })
+          } else if (scrollType == "DocumentAttachment" || scrollType == "AudioAttachment"){
+              $('iframe').each(function () {
+                  var iframeObjectId = $(this).attr("objectid");
+                  if (iframeObjectId && iframeObjectId == objectId) {
+                      $(this).addClass("scrollAttachItem");
+                      var topNum = $(this).offset().top;
+                      $("#ChapterDetails").animate({scrollTop: topNum - 50 - 44}, 500);
+                      return false;
+                  }
+              })
+          }
+      } catch (ex) {
+        console.log(ex);
+      }
+    }
+    function extractSensitiveWords(text, sensitiveWords) {
+        if (!text || !sensitiveWords || !sensitiveWords.length) {
+            return [];
+        }
+
+        var result = [];
+
+        // 转义敏感词
+        var words = sensitiveWords.map(function (item) {
+            return item.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        });
+
+        var regex = new RegExp(words.join('|'), 'gi');
+        var match;
+
+        while ((match = regex.exec(text)) !== null) {
+            var startIndex = match.index;
+            var endIndex = startIndex + match[0].length;
+
+            var prevChar = startIndex > 0 ? text.charAt(startIndex - 1) : '';
+            var nextChar = endIndex < text.length ? text.charAt(endIndex) : '';
+
+            result.push({
+                word: match[0],
+                wordAllText: prevChar + match[0] + nextChar
+            });
+        }
+
+        return result;
+    }
+    function highSensitiveWords(scrollCardId, searchText, wordAllText) {
+        try {
+
+          // 查找所有可能包含文本的元素
+          var elements = $("#cardContent_" + scrollCardId).find("p, span, h1, h2, h3, h4, h5, strong").filter(function() {
+            // 获取当前元素的直接文本内容（不包括子元素的文本）
+            var elementText = $(this).text().trim();
+            // 检查是否包含目标文本
+            if (wordAllText) {
+                // 敏感词前后1个字
+                return elementText.includes(wordAllText);
+            }
+            return elementText.includes(searchText);
+          });
+          // 前后五个都匹配不上，可能跨段，再按单个敏感词匹配一下
+          if (wordAllText && elements.length == 0) {
+              // 查找所有可能包含文本的元素
+              elements = $("#cardContent_" + scrollCardId).find("p, span, h1, h2, h3, h4, h5, strong").filter(function() {
+                  // 获取当前元素的直接文本内容（不包括子元素的文本）
+                  var elementText = $(this).text().trim();
+                  return elementText.includes(searchText);
+              });
+          }
+
+          if (elements.length > 0) {
+              for (var j = 0; j < elements.length; j++) {
+                  var ele = elements[j];
+                  var eleHtml = $(ele).html();
+                  eleHtml = eleHtml.replace(searchText, "<span class='highlight-text'>" + searchText + "</span>");
+                  $(ele).html(eleHtml);
+              }
+          }
+
+        } catch (ex) {
+          console.log(ex);
+        }
+    }
+    function showHighlightLabels(tips, eles) {
+        $(".labelsCon").remove();
+        var index = 1;
+        eles.each(function () {
+
+            var el = $(this);
+            var hitId = "hit" + index;
+            el.attr("hitid", hitId);
+            var offset = el.offset();
+            var labelText = tips;
+
+            // 创建气泡
+            var label = $('<div class="labelsCon" labelId="' + hitId + '">' + labelText + '</div>');
+
+            $(this).parents("#ChapterDetails").append(label);
+
+            var labelWidth = label.outerWidth();
+            var labelHeight = label.outerHeight();
+
+            // 默认左上方
+            var left = offset.left;
+            var top = offset.top - labelHeight - 10;
+
+            var scrollTop = $("#ChapterDetails").scrollTop();
+            top = top + scrollTop;
+            if ($(".zt_center").length > 0) {
+                top = top - 44
+            }
+            // 防止右侧溢出
+            var windowWidth = $(window).width();
+            if (left + labelWidth > windowWidth) {
+                left = windowWidth - labelWidth - 10;
+            }
+
+            label.css({
+                left: left + "px",
+                top: top + "px"
+            });
+            index++;
+        });
+    }
+    function highlightMatchingText(json) {
+        try {
+            var words = json.data.words;
+            var hitType = json.data.hitType || '敏感词';
+            var ansCcElement = document.querySelector('.cardContent.active .ans-cc');
+
+            if (!ansCcElement || !words || words.length === 0) {
+                console.log('缺少必要元素或数据');
+                return;
+            }
+
+            // 获取所有p标签
+            var paragraphs = Array.from(ansCcElement.querySelectorAll('p'));
+            var allHighlightedParagraphs = [];
+            var firstParagraphs = [];
+
+            // 遍历每个word进行匹配
+            words.forEach(function(word, wordIndex) {
+                if (!word || word.trim() === '') return;
+
+                var wordMatchedParagraphs = [];
+
+                // 遍历所有段落，检查段落文本是否是word的一部分或包含word的部分内容
+                paragraphs.forEach(function(p, pIndex) {
+                    var textContent = p.textContent || p.innerText;
+
+                    if (!textContent || textContent.trim() === '') return;
+
+                    // 检查是否有任何重叠部分
+                    var shouldHighlight = false;
+                    var matchPriority = 0;
+
+                    // 方法1: 精确匹配 - word以段落文本开头（优先级最高）
+                    if (word.indexOf(textContent.trim()) === 0 && textContent.trim().length > 0) {
+                        shouldHighlight = true;
+                        matchPriority = 3;
+                    }
+                    // 方法2: 如果段落文本在word中
+                    else if (word.indexOf(textContent) !== -1 && textContent.trim().length > 0) {
+                        shouldHighlight = true;
+                        matchPriority = 2;
+                    }
+                    // 方法3: 如果word在段落文本中
+                    else if (textContent.indexOf(word) !== -1) {
+                        shouldHighlight = true;
+                        matchPriority = 1;
+                    }
+                    // 方法4: 检查是否有较长的公共子串（至少10个字符）
+                    else {
+                        var checkLength = Math.min(word.length, textContent.length);
+                        for (var len = Math.max(10, Math.floor(checkLength * 0.5)); len >= 10; len--) {
+                            for (var i = 0; i <= word.length - len; i++) {
+                                var subStr = word.substring(i, i + len);
+                                if (textContent.indexOf(subStr) !== -1) {
+                                    shouldHighlight = true;
+                                    matchPriority = 0;
+                                    break;
+                                }
+                            }
+                            if (shouldHighlight) break;
+                        }
+                    }
+
+                    if (shouldHighlight) {
+                        wordMatchedParagraphs.push({
+                            p: p,
+                            priority: matchPriority,
+                            index: pIndex
+                        });
+                        if (allHighlightedParagraphs.indexOf(p) === -1) {
+                            allHighlightedParagraphs.push(p);
+                        }
+                    }
+                });
+
+                // 按优先级和索引排序，确保第一个匹配的段落是最佳匹配
+                wordMatchedParagraphs.sort(function(a, b) {
+                    if (b.priority !== a.priority) {
+                        return b.priority - a.priority;
+                    }
+                    return a.index - b.index;
+                });
+
+                // 记录每个word匹配到的第一个段落（优先级最高的）
+                if (wordMatchedParagraphs.length > 0) {
+                    firstParagraphs.push(wordMatchedParagraphs[0].p);
+                }
+            });
+
+            // 为所有匹配的段落的文字添加红色背景
+            allHighlightedParagraphs.forEach(function(p) {
+                // 获取p标签内的所有span元素
+                var spans = p.querySelectorAll('span');
+
+                if (spans.length > 0) {
+                    // 为每个span添加背景色
+                    spans.forEach(function(span) {
+                        var spanText = span.textContent || span.innerText;
+                        if (spanText && spanText.trim() !== '' && spanText.trim() !== '<br>') {
+                            span.style.backgroundColor = '#FFC3C3';
+                            span.style.color = '#333';
+                        }
+                    });
+                } else {
+                    // 如果没有span，直接处理文本节点
+                    var textNodes = [];
+                    p.childNodes.forEach(function(node) {
+                        if (node.nodeType === Node.TEXT_NODE && node.textContent.trim() !== '') {
+                            textNodes.push(node);
+                        }
+                    });
+
+                    textNodes.forEach(function(textNode) {
+                        var span = document.createElement('span');
+                        span.textContent = textNode.textContent;
+                        span.style.backgroundColor = '#FFC3C3';
+                        span.style.color = '#333';
+                        textNode.parentNode.replaceChild(span, textNode);
+                    });
+                }
+            });
+
+            // 只为每个word的第一个匹配段落添加标签，标签内容使用json中的hitType字段
+            firstParagraphs.forEach(function(firstP) {
+                // 创建标签容器
+                var tagContainer = document.createElement('div');
+                tagContainer.className = 'hit-type-tag';
+                tagContainer.style.cssText = 'display: inline-block; ' +
+                        'background-color: #F53F3F; ' +
+                        'color: white; ' +
+                        'padding: 8px; border-radius: 8px; font-size: 12px;' +
+                        'line-height: 20px;min-width: 40px; position: relative; top:-6px; box-sizing: border-box;';
+
+                // 标签内容使用json.data.hitType字段的值（例如："广告"）
+                tagContainer.innerHTML = hitType + '<span style="position: absolute; bottom: -5px; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 6px solid #F53F3F;"></span>';
+
+                // 在第一个段落前面插入标签
+                firstP.parentNode.insertBefore(tagContainer, firstP);
+            });
+        } catch (e) {
+        }
+    }
+    // 滚动到命中的文本
+    function scrollTextFunc(scrollKeyEnc, scrollCardId) {
+        try {
+            $.ajax({
+                type : "get",
+                async : false,
+                url : _HOST_CP2_  + "/getSensitiveInfo?params=" + scrollKeyEnc,
+                dataType : "json",
+                success : function(data) {
+                    if (!data) {
+                        return;
+                    }
+                    if (data.status) {
+                        highlightMatchingText(data);
+                    } else {
+                        console.log(data.msg);
+                    }
+                }, error: function (e) {
+                    console.log(e);
+                }
+            });
+        } catch (e) {
+        }
+    }
+
+    function searchNode() {
+      var input = $("#searchChapterListByName").val();
+      input = input.trim();
+
+      if(input != '') {
+        $.ajax({
+          type : 'get',
+          url : _HOST_CP2_ + "/mycourse/visit-node-list",
+          dataType:'html',
+          data: {courseId:'232620788',search:input,ut:"s"},
+          success : function(data) {
+            $("#chapterListUl").hide();
+            var searchDiv = $("#searchChapterListUl");
+            searchDiv.empty();
+            searchDiv.append(data);
+            searchDiv.show();
+            var showChapterNum = searchDiv.find("#showChapterNum").val();
+            if (showChapterNum > 0) {
+              $("#noDataTips").hide();
+            } else {
+              // $("#noDataTips").show();
+
+              $("#noDataTips").attr("style","display:flex;font-size:14px;align-items:center;justify-content: center;color: #999");
+            }
+          }
+        });
+      }
+    }
+
+    var topHeight = 0;
+                  topHeight = 44;
+          
+    window.onresize = function(){
+      try {
+        var het =$(window).height();
+        var height = het-topHeight;
+        if(height < 0) {
+          height = het;
+        }
+
+                  $("#ChapterDetails").css("height",height+"px");
+              }catch (ex) {
+        console.log(ex);
+      }
+    }
+
+    function resetBookIframeSrc() {
+      try {
+        $('iframe').each(function () {
+          var src = $(this).attr("src");
+          if (src && src.indexOf("/ananas/modules/innerbook/index.html") > -1) {
+            $(this).attr('src', src)
+          } else if (src && (src.indexOf("/ananas/modules/live/index-new.html") > -1 || src.indexOf("/ananas/modules/live/index.html") > -1)) {
+            $(this).attr('src', src)
+          }
+        });
+      } catch (e) {
+      }
+    }
+
+  $(function() {
+    try {
+      var het =$(window).height();
+      var height = het-topHeight;
+      if(height < 0) {
+        height = het;
+      }
+
+              $("#ChapterDetails").css("height",height+"px");
+      
+          }catch (ex) {
+      console.log(ex);
+    }
+
+    var editorMediaArgs = "";
+    try {
+      editorMediaArgs = {"hiddenConfig":false,"isMirror":false,"defaults":{"knowledgeid":708827413,"microPreview":0,"ktoken":"a42a281516d415f40ee6d63aaf5c76a3","appInfo":"6","loginStatus":-1,"courseid":232620788,"ut":"s"}};
+    } catch (e) {
+      console.log(e)
+    }
+
+    initNodeList();
+    uParse(".ans-cc", null, editorMediaArgs);
+      
+    $('#ChapterDetails').on('click', '.dataSearch_dele_chapter', function () {
+      $('#searchChapterListByName').val("")
+      $(this).hide();
+      $("#chapterListUl").show();
+      $("#searchChapterListUl").hide();
+      $("#noDataTips").hide();
+    })
+
+    //回车事件绑定
+    $('#ChapterDetails').bind('keyup', '#searchChapterListByName', function (event) {
+      if (event.keyCode == "13") {
+        searchNode();
+      }
+    });
+
+    $('#ChapterDetails').on('input', '#searchChapterListByName', function () {
+      var searchValue = $(this).val().trim();
+      if (searchValue == "undefined" || searchValue === "") {
+        $(".dataSearch_dele_chapter").hide()
+      } else {
+        $(".dataSearch_dele_chapter").show()
+      }
+    })
+
+    $('.searchIcon').click(function() {
+      searchNode();
+    })
+
+    $('.left-nav .hideCatalogue').click(function(e) {
+      $(e.currentTarget).parent().parent().animate({
+        marginLeft: '-320px'
+      }, 500, function() {
+        $('.left-nav .floatIcon').css('display', 'flex')
+        if("true" == "false") {
+          $("#ChapterDetails").css("padding-left", "0px")
+        }
+      })
+    })
+
+    $('.left-nav .floatIcon').click(function() {
+      // $('#ChapterDetails .container').css('padding-left', '400px')
+      $('.left-nav .floatIcon').hide();
+      $('.left-nav').animate({
+        marginLeft: '0'
+      })
+      if("true" == "false") {
+        $("#ChapterDetails").css("padding-left", "320px")
+      }
+    })
+
+    $('.right-nav .hideCatalogue').click(function(e) {
+      $(e.currentTarget).parent().parent().animate({
+        marginRight: '-320px'
+      }, 500, function() {
+        $('.right-nav .floatIcon').css('display', 'flex')
+        if("true" == "false") {
+          $("#ChapterDetails").css("padding-right", "0px")
+        }
+      })
+    });
+
+    $('.right-nav .floatIcon').click(function() {
+      $('.right-nav ').animate({
+        marginRight: '0'
+      }, 500, function() {
+        $('.right-nav .floatIcon').hide()
+        if("true" == "false") {
+          $("#ChapterDetails").css("padding-right", "320px")
+        }
+      })
+    });
+
+  })
+
+  audiojs.events.ready(function() {
+    try {
+      audiojs.createAll();
+    }catch (ex) {
+      console.log(ex);
+    }
+  });
+
+    try {
+      var showElements = document.getElementsByClassName('show');
+      if (showElements.length > 0) {
+        setTimeout(function () {
+          showElements[0].scrollIntoView();
+        }, 100);
+      }
+    }catch (ex) {
+      console.log(ex)
+    }
+
+    function searchAttachResource(){
+
+                var iframes = Ext.query('.cardContent iframe');
+          attachments = [];
+          Ext.each(iframes, function(dom){
+            var objectId = dom.getAttribute('objectid');
+            var item = {
+              'property': {'objectid': objectId}
+            };
+            item && attachments.push(item);
+          });
+
+          var imgEles = Ext.query('.cardContent img[src^="http"]');
+          Ext.each(imgEles, function(dom) {
+            var src = dom.getAttribute('src');
+            var matchObj = src.match(/[0-9a-f]{10,}/);
+
+            if (matchObj && matchObj.length > 0) {
+              var objectId = matchObj[0];
+              var item = {
+                'property': {'objectid': objectId}
+              };
+              objectId && attachments.push(item);
+            }
+          });
+            }
+
+          var resourceScanParam = {"fid":"9136","noterya":true,"looktime":1798543233042,"courseid":232620788};
+      $(document).ready(function() {
+        searchAttachResource();
+        $('html,body').animate({scrollTop:0},600);
+      });
+      </script>
+
+  
+      <div class="imgCon" id="imgCon" style="display:none;" isfull="0">
+    <h3>图片预览</h3>
+    <div style="position:relative">
+        <a href="javascript:viewHide();" class="imgClosed"></a>
+        <a href="javascript:fullScreen();" class="fullScreen"></a>
+        <div class="imgdiv">
+            <table>
+                <tbody>
+                <tr>
+                    <td valign="middle" style="height:500px;"><img src="//mooc1-1.chaoxing.com/mooc-ans/space/new/images/data/star.gif" id="img"/></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<script>
+    function viewHide() {
+        jQuery("#imgCon img").attr("src", "#");
+        jQuery("#imgCon").hide();
+        jQuery(".imgALert").hide();
+    }
+
+    function fullScreen() {
+        var fullSrc = jQuery("#imgCon img").attr("fullSrc");
+        var cutSrc = jQuery("#imgCon img").attr("cutSrc");
+        var isfull = jQuery("#imgCon").attr("isfull");
+
+        if (isfull == 0) {
+            jQuery("#imgCon").removeClass("imgCon");
+            jQuery("#imgCon").addClass("bigimgCOn");
+
+            jQuery("#imgCon img").attr("src", fullSrc);
+            var  bodyWidth = jQuery(document).width();
+            jQuery("#img").css("width", bodyWidth)
+            jQuery("#imgCon").attr("isfull", 1);
+        } else {
+            jQuery("#imgCon img").attr("src", cutSrc);
+            jQuery("#imgCon").removeClass("bigimgCOn");
+            jQuery("#imgCon").addClass("imgCon");
+            jQuery("#img").css("width", "");
+            jQuery("#imgCon").attr("isfull", 0);
+        }
+    }
+
+    (function() {
+        jQuery(".ans-cc img").on("click", function(){
+            var src =   jQuery(this).attr("src");
+            if (src.indexOf("/star3/origin/") > -1) {
+                src = src.replace(/\/star3\/origin\/([0-9a-fA-F]{24,32})\.([A-Za-z0-9]+)/, "/star4/$1/origin.$2")
+                         .replace(/\/star3\/origin\/([0-9a-fA-F]{24,32})(?!\.)/, "/star4/$1/origin.png");
+            }
+            var srcV1;
+            if (src.indexOf("/star3/origin/") > -1) {
+                srcV1 = src.replace(/\/star3\/origin\/([^\/.]+)(\.[A-Za-z0-9]+)/, "/star4/$1/700_500$2");
+                srcV1 = src.replace(/\/star3\/origin\/([0-9a-fA-F]{24,32})(?!\.)/, "/star4/$1/700_500.png");
+            } else if (src.indexOf("/star4/") > -1) {
+                srcV1 = src.replace("/origin.", "/700_500.");
+            } else {
+                srcV1 = src.replace("origin","700_500");
+            }
+            jQuery("#imgCon img").attr("src", srcV1);
+            jQuery("#imgCon img").attr("fullSrc", src);
+            jQuery("#imgCon img").attr("cutSrc", srcV1);
+
+            jQuery(".imgALert").show();
+            jQuery("#imgCon").removeClass("bigimgCOn");
+            jQuery("#imgCon").addClass("imgCon");
+            jQuery("#img").css("width", "");
+            jQuery("#imgCon").attr("isfull", 0);
+            jQuery("#imgCon").show();
+        });
+    })();
+</script>
+  
+
+	<script type="text/javascript">var outlinkInterceptEnabled = 'true';</script>
+		<script type="text/javascript" src="/ananas/static/js/outlink-intercept.js?v=20261030"></script>
+	<script>try{OutlinkIntercept.init({selectors:['.ans-cc'],businessId:'mooc',redirectUrl:'/course-ans/outlink/redirect'});}catch(e){console.log(e);}</script>
+	</body>
+</html>
+

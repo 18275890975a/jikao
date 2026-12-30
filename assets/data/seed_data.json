@@ -1,0 +1,6111 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "angui": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/202204/t20220405_289419.shtml",
+    "weigui": "公开课程《接触网结构与检修实训》章节内容",
+    "jigui": "《铁路技术管理规程》牵引供电部分（示例摘录）",
+    "note": "内容为公开规章摘录，OCR 转写可能有个别字误差，请以官方出版物为准。"
+  },
+  "decks": [
+    {
+      "id": "angui",
+      "name": "安规（标记）",
+      "icon": "🛡️",
+      "description": "《普速铁路接触网安全工作规则》(TG/GD115-2017) 全文挖空卡片",
+      "newLimit": 20,
+      "groups": [
+        {
+          "id": "ch-1",
+          "name": "总则",
+          "parentId": null,
+          "order": 0
+        },
+        {
+          "id": "ch-2",
+          "name": "一般规定",
+          "parentId": null,
+          "order": 1
+        },
+        {
+          "id": "ch-3",
+          "name": "作业制度",
+          "parentId": null,
+          "order": 2
+        },
+        {
+          "id": "ch-4",
+          "name": "受力工具和绝缘工具",
+          "parentId": null,
+          "order": 3
+        },
+        {
+          "id": "ch-5",
+          "name": "高空作业",
+          "parentId": null,
+          "order": 4
+        },
+        {
+          "id": "ch-6",
+          "name": "停电作业",
+          "parentId": null,
+          "order": 5
+        },
+        {
+          "id": "ch-7",
+          "name": "间接带电作业",
+          "parentId": null,
+          "order": 6
+        },
+        {
+          "id": "ch-8",
+          "name": "倒闸作业",
+          "parentId": null,
+          "order": 7
+        },
+        {
+          "id": "ch-9",
+          "name": "作业区防护",
+          "parentId": null,
+          "order": 8
+        },
+        {
+          "id": "ch-10",
+          "name": "附则",
+          "parentId": null,
+          "order": 9
+        },
+        {
+          "id": "sec-1",
+          "name": "作业分类",
+          "parentId": "ch-3",
+          "order": 0
+        },
+        {
+          "id": "sec-2",
+          "name": "工作票",
+          "parentId": "ch-3",
+          "order": 1
+        },
+        {
+          "id": "sec-3",
+          "name": "作业人员的职责",
+          "parentId": "ch-3",
+          "order": 2
+        },
+        {
+          "id": "sec-4",
+          "name": "一般规定",
+          "parentId": "ch-5",
+          "order": 3
+        },
+        {
+          "id": "sec-5",
+          "name": "攀杆作业",
+          "parentId": "ch-5",
+          "order": 4
+        },
+        {
+          "id": "sec-6",
+          "name": "登梯作业",
+          "parentId": "ch-5",
+          "order": 5
+        },
+        {
+          "id": "sec-7",
+          "name": "接触网作业车作业",
+          "parentId": "ch-5",
+          "order": 6
+        },
+        {
+          "id": "sec-8",
+          "name": "一般规定",
+          "parentId": "ch-6",
+          "order": 7
+        },
+        {
+          "id": "sec-9",
+          "name": "V形停电作业",
+          "parentId": "ch-6",
+          "order": 8
+        },
+        {
+          "id": "sec-10",
+          "name": "命令程序",
+          "parentId": "ch-6",
+          "order": 9
+        },
+        {
+          "id": "sec-11",
+          "name": "验电接地",
+          "parentId": "ch-6",
+          "order": 10
+        },
+        {
+          "id": "sec-12",
+          "name": "作业结束",
+          "parentId": "ch-6",
+          "order": 11
+        },
+        {
+          "id": "sec-13",
+          "name": "一般规定",
+          "parentId": "ch-7",
+          "order": 12
+        },
+        {
+          "id": "sec-14",
+          "name": "命令程序",
+          "parentId": "ch-7",
+          "order": 13
+        },
+        {
+          "id": "sec-15",
+          "name": "作业结束",
+          "parentId": "ch-7",
+          "order": 14
+        },
+        {
+          "id": "sec-16",
+          "name": "安全技术措施",
+          "parentId": "ch-7",
+          "order": 15
+        }
+      ],
+      "cards": [
+        {
+          "id": "angui-001",
+          "title": "第一条",
+          "question": "第一条",
+          "answer": "在普速铁路接触网运行和检修工作中，为确保人身、行车和设备安全，制定本规则。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 8,
+              "end": 13
+            },
+            {
+              "start": 20,
+              "end": 30
+            }
+          ],
+          "masteryLevel": 3,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": 0
+        },
+        {
+          "id": "angui-002",
+          "title": "第二条",
+          "question": "第二条",
+          "answer": "从事普速铁路接触网工作各单位(包括普速铁路接触网设备管理维修和从事普速铁路接触网施工的单位，下同)应经常进行安全技术教育，组织有关人员认真培训和学习本规则，切实贯彻执行本规则的各项规定。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 54,
+              "end": 60
+            }
+          ],
+          "masteryLevel": 1,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": 0
+        },
+        {
+          "id": "angui-003",
+          "title": "第三条",
+          "question": "第三条",
+          "answer": "各级管理部门应建立健全各岗位责任制，抓好各管理岗位、作业岗位基础工作，依靠科技进步，积极采用新技术、新工艺、新材料，不断提高和改善普速铁路接触网的安全工作和装备水平，确保人身和设备安全。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 88,
+              "end": 92
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-004",
+          "title": "第四条",
+          "question": "第四条",
+          "answer": "本规则适用于工频、单相、25kV交流，列车运行速度200km/h以下铁路(仅运行动车组的线路除外)接触网的安全运行和检修工作。 各铁路局(公司)应根据本规则规定的内容，结合具体情况制定细则，并报铁路总公司运输局核备。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 12,
+              "end": 16
+            },
+            {
+              "start": 25,
+              "end": 32
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-005",
+          "title": "第五条",
+          "question": "第五条",
+          "answer": "普速铁路所有接触网设备，自第一次受电开始即认定为带电设备。之后，接触网上的一切作业，必须按本规则的规定严格执行。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 24,
+              "end": 28
+            },
+            {
+              "start": 42,
+              "end": 44
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-006",
+          "title": "第六条",
+          "question": "第六条",
+          "answer": "从事普速铁路接触网运行和检修工作的人员，实行安全等级制度经过考试评定安全等级，取得《普速铁路供电安全合格证》之后，方准参加与所取得的安全等级相适应的工作。每年定期按表1要求进行一次安全考试并签发《普速铁路供电安全合格证》。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 22,
+              "end": 26
+            },
+            {
+              "start": 34,
+              "end": 38
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-007",
+          "title": "第七条",
+          "question": "第七条",
+          "answer": "各单位除按第六条规定组织从事普速铁路接触网运行和检修工作的有关现职人员每年进行一次安全等级考试外，对属于下列情形的人员，还应在上岗前进行安全等级考试：(一)开始参加普速铁路接触网工作的人员。(二)安全等级变更，仍从事普速铁路接触网运行和检修工作的人员。(三)接触网供电方式改变时的检修工作人员。(四)接触网停电检修方式改变时的检修工作人员。(五)中断工作连续6个月以上仍继续担任普速铁路接触网运行和检修工作的人员。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 41,
+              "end": 45
+            },
+            {
+              "start": 68,
+              "end": 72
+            },
+            {
+              "start": 179,
+              "end": 181
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-008",
+          "title": "第八条",
+          "question": "第八条",
+          "answer": "参加接触网作业人员应符合下列条件:(一)作业人员符合岗位标准要求，1～2年进行一次身体检查，符合作业所要求的身体条件。(二)经过普速铁路接触网作业安全培训，考试合格并取得相应的安全等级。(三)熟悉触电急救方法。(四)职业健康体检合格。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 35,
+              "end": 37
+            },
+            {
+              "start": 88,
+              "end": 92
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-009",
+          "title": "第九条",
+          "question": "第九条",
+          "answer": "遇有雷电时(在作业地点可见闪电或可闻雷声)禁止在接触网上作业。普速铁路在160km/h以上区段且线间距小于6.5m的线路上进行作业时，应办理邻线列车限速160km/h及以下申请，得到车站值班员同意作业的签认后，方可作业。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 36,
+              "end": 43
+            },
+            {
+              "start": 53,
+              "end": 57
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-010",
+          "title": "第十条",
+          "question": "第十条",
+          "answer": "下列维修作业可在天窗点外进行，但严禁利用速度160km/h及以上的列车与前一趟列车之间的间隔时间作业。(一)对接触网步行巡视、静态测量、测温等设备检作业。(二)接触网打冰，处理鸟窝、异物。(三)在道床坡脚以外栅栏以内的标志安装及整修、基础整修、接地装置整修、支柱基坑开挖等不影响设备正常运行的作业。上述作业必须制定天窗点外维修作业计划，天窗点外维修作业计划由车间或段一级批准，具体审批程序由铁路局规定。上线作业时必须按规定登记，设置驻站联络员(以下简称联络员)、现场防护员，联系中断时必须停止作业。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 8,
+              "end": 10
+            },
+            {
+              "start": 16,
+              "end": 18
+            },
+            {
+              "start": 22,
+              "end": 29
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-011",
+          "title": "第十一条",
+          "question": "第十一条",
+          "answer": "在普速铁路接触网上进行作业时，除按规定开具工作票外，还必须有列车调度员准许停电的调度命令和供电调度员批准的作业命令。除遇有危及人身或设备安全的紧急情况，供电调度员发布的倒命令可以没有命令编号和批准时间外，接触网所有的作业命令，均必须有命令编号和批准时间。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 21,
+              "end": 24
+            },
+            {
+              "start": 27,
+              "end": 29
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-012",
+          "title": "第十二条",
+          "question": "第十二条",
+          "answer": "在进行接触网作业时，作业组全体成员须穿戴有反光标识的防护服、安全帽。作业组有关人员应携带通信工具并确保联系畅通。在夜间、隧道内或光线不足处所进行接触网作业时，必须有足够的照明灯具。所有的工具和安全用具，在使用前均须进行检查，符合要求方准使用。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 79,
+              "end": 81
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-013",
+          "title": "第十三条",
+          "question": "第十三条",
+          "answer": "接触网步行巡视工作要求：(一)巡视不少于两人，其中一人的安全等级不低于三级。(二)巡视人员应携带望远镜和通信工具，一般情况下应面向来车方向。(三)任何情况下巡视，对接触网都必须以有电对待，巡视人员不得攀登支柱并时刻注意避让列车。(四)必须上道查看设备时，两人必须一人防护，一人上道检查。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 28,
+              "end": 32
+            },
+            {
+              "start": 86,
+              "end": 88
+            },
+            {
+              "start": 98,
+              "end": 100
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-014",
+          "title": "第十四条",
+          "question": "第十四条",
+          "answer": "新研制及经过重大改进的作业工具应由铁路局及以上单位鉴定通过，批准后方准使用。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-015",
+          "title": "第十五条",
+          "question": "第十五条",
+          "answer": "在有轨道电路的区段作业时，不得使长大金属物体(长度大于或等于轨距)将线路两根钢轨短接。",
+          "groupRef": "ch-2",
+          "clozeRanges": [
+            {
+              "start": 13,
+              "end": 15
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-016",
+          "title": "第十六条",
+          "question": "第十六条",
+          "answer": "接触网的检修作业分为三种：(一)停电作业一一在接触网停电设备上进行的作业。(二)间接带电作业——借助绝缘工具间接在接触网带电设备上进行的作业。(三)远离作业——在距接触网带电部分1m及其以外的处所进行的作业。",
+          "groupRef": "sec-1",
+          "clozeRanges": [
+            {
+              "start": 16,
+              "end": 20
+            },
+            {
+              "start": 89,
+              "end": 91
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-017",
+          "title": "第十七条",
+          "question": "第十七条",
+          "answer": "工作票是进行接触网作业的书面依据，填写时要字清楚、正确，需填写的内容不得涂改和用铅笔书写。打印方式填写的工作票，工作票签发人和工作领导人必须签字确认。工作票填写一式两份，一份由发票人保管，一份交给工作领导人。事故抢修和遇有危及人身或设备安全的紧急情况，作业时可以不签发工作票，但必须有供电调度批准的作业命令,并由抢修负责人布置安全、防护措施。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 3
+            },
+            {
+              "start": 34,
+              "end": 36
+            },
+            {
+              "start": 52,
+              "end": 55
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-018",
+          "title": "第十八条",
+          "question": "第十八条",
+          "answer": "根据作业性质的不同，工作票分为三种：(一)接触网第一种工作票(格式见附件3)，用于停电作业。(二)接触网第二种工作票(格式见附件4)，用于间接带电作业。(三)接触网第三种工作票(格式见附件5)，用于远离作业即距带电部分1m及其以外的高空作业、较复杂的地面作业(如安装或更换火花间隙和地线、开挖支柱基坑)未接触带电设备的测量等。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 10,
+              "end": 13
+            },
+            {
+              "start": 27,
+              "end": 30
+            },
+            {
+              "start": 109,
+              "end": 111
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-019",
+          "title": "第十九条",
+          "question": "第十九条",
+          "answer": "工作票有效期不得超过3个工作日。作业结束后，工作领导人要将工作票和相应命令票(格式见附件6、附件7)交工区统一保管。在工作票有效期内没有执行的工作票，须在右上角盖“作废”印记交回工区保管。所有工作票保存时间不少于12个月。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 10,
+              "end": 12
+            },
+            {
+              "start": 106,
+              "end": 109
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-020",
+          "title": "第二十条",
+          "question": "第二十条",
+          "answer": "工作票签发人和工作领导人安全等级不低于四级。同一张工作票的签发人和工作领导人必须由两人分别担当。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 6
+            },
+            {
+              "start": 7,
+              "end": 12
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": true,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-021",
+          "title": "第二十一条",
+          "question": "第二十一条",
+          "answer": "发票人一般应在作业6小时之前将工作票交给工作领导人，使之有足够的时间熟悉工作票中的内容并做好准备工作。工作领导人对工作票内容有不同意见时，应向发票人提出，经认真分析，确认无误后，签字确认。每次作业，一名工作领导人同时只能接受一张工作票。一张工作票只能发给一名工作领导人。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 9,
+              "end": 12
+            },
+            {
+              "start": 15,
+              "end": 18
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-022",
+          "title": "第二十二条",
+          "question": "第二十二条",
+          "answer": "工作票中规定的作业组成员一般不应更换，若必须更换时，应由发票人签认，若发票人不在可由工作领导人签认。工作领导人更換时，必须由发票人签认。当需变更作业种类、作业地点、作业内容、需停电的设备、封锁或限行条件等要素之一时，必须废除原工作票，签发新的工作票。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 3
+            },
+            {
+              "start": 20,
+              "end": 22
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-023",
+          "title": "第二十三条",
+          "question": "第二十三条",
+          "answer": "工作领导人应提前组织作业组成员(含作业车司机)召开工前预备会，宣讲工作票并进行作业分工、安全预想，将本次作业任务和安全措施逐项分解落实到人，并进行针对性安全提示。作业组成员有疑问时应及时提出，工作领导人组织答疑并确认无误。作业前，工作领导人应组织作业组成员列队点名，并确认作业安全用具准备充分、作业组人员身体及精神状态良好后，方准作业。作业完毕，工作领导人应组织召开收工会，对当日工作完成情况、存在的问题进行总结。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 5
+            },
+            {
+              "start": 33,
+              "end": 36
+            },
+            {
+              "start": 96,
+              "end": 101
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-024",
+          "title": "第二十四条",
+          "question": "第二十四条",
+          "answer": "更换火花间隙、检修支柱下部地线和避雷引下线等开路作业时，应使用短接线先行短接，设置短接线时不得影响轨道电路。雷、雨、雪、雾天气时，不得进行更换火花间隙、检修支柱下部地线和避雷引下线等作业。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 45,
+              "end": 47
+            },
+            {
+              "start": 65,
+              "end": 67
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-025",
+          "title": "第二十五条",
+          "question": "第二十五条",
+          "answer": "对接触网巡视、较简单的地面作业(如支柱培土、清扫基础帽等)可以不开工作票，由工区负责人向工作领导人布置任务和安全防护措施，说明作业的时间、地点、内容，并记入值班日志中。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 33,
+              "end": 36
+            },
+            {
+              "start": 44,
+              "end": 49
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-026",
+          "title": "第二十六条",
+          "question": "第二十六条",
+          "answer": "V形停电接触网检修作业使用的工作票右上角应加盖“上行”或“下行”印记。工作票中要有针对V形停电接触网检修作业的特殊性提出的安全措施。主要是:(一)写明上行(下行)封锁及停电，下行(上行)未封锁及有电，人员机具和作业车平台旋转不得侵入下行(上行)限界的范围。(二)防止误触有电设备的安全措施。(三)防止感应电伤害的安全措施。(四)防止穿越电流伤害的安全措施。在设备较复杂的区段作业时，应附页画出作业区段简图，标明停电作业范围、接地线位置，并用红色标记带电设备。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 2,
+              "end": 4
+            },
+            {
+              "start": 14,
+              "end": 17
+            },
+            {
+              "start": 35,
+              "end": 38
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-027",
+          "title": "第二十七条",
+          "question": "第二十七条",
+          "answer": "工作票签发人在安排工作时，要做好下列事项：(一)所安排的作业项目是必要和可能的。(二)所采取的安全措施是正确和完备的。(三)所配备的工作领导人和作业组成员的人数和条件符合规定。",
+          "groupRef": "sec-3",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 6
+            },
+            {
+              "start": 66,
+              "end": 71
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-028",
+          "title": "第二十八条",
+          "question": "第二十八条",
+          "answer": "工作领导人在组织作业时，要做好下列事项:(一)确认作业内容、地点、时间、作业组成员等均符合工作票提出的要求。(二)确认作业采取的安全措施正确而完备。(三)检查落实工具、材料准备，与安全员(安全监护人)共同检查作业组成员着装、工具、劳保用品齐全合格。(四)监督作业组成员的作业安全。(五)检查确认接触网设备送电及线路开通条件。",
+          "groupRef": "sec-3",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 5
+            },
+            {
+              "start": 45,
+              "end": 48
+            },
+            {
+              "start": 152,
+              "end": 154
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-029",
+          "title": "第二十九条",
+          "question": "第二十九条",
+          "answer": "作业组成员要服从工作领导人的指挥、调动，遵章守纪。对不安全和有疑问的命令，要及时果断地提出，坚持安全作业。",
+          "groupRef": "sec-3",
+          "clozeRanges": [
+            {
+              "start": 8,
+              "end": 13
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-030",
+          "title": "第三十条",
+          "question": "第三十条",
+          "answer": "各种受力工具和绝缘工具应有合格证并定期进行试验，做好记录，禁止使用试验不合格或超过试验周期的工具。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 7,
+              "end": 11
+            },
+            {
+              "start": 29,
+              "end": 31
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-031",
+          "title": "第三十一条",
+          "question": "第三十一条",
+          "answer": "各单位应制定受力工具和绝缘工具管理办法，专人负责进行编号、登记、整理，并监督按规定试验和正确使用。与试验记录对应的受力工具和绝缘用具上应有统一制定的编号标记(试验标准见附件10、附件11)。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 11,
+              "end": 15
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-032",
+          "title": "第三十二条",
+          "question": "第三十二条",
+          "answer": "绝缘工具应具有良好的绝缘性、绝缘稳定性和足够的机械强度，轻便灵活，便于搬运。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-033",
+          "title": "第三十三条",
+          "question": "第三十三条",
+          "answer": "绝缘工具应按下列要求进行试验：(一)新购、制作(或大修)后，在第一次投入使用前进行机械和电气强度试验。绝缘工具的电气强度试验一般在机械强度试验合格后进行。机械强度试验应在组装状态下进行。(二)使用中的绝缘工具要定期进行试验。(三)绝缘工具的机、电性能发生损伤或对其怀疑时，应中断使用并及时进行相应的试验。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 4
+            },
+            {
+              "start": 51,
+              "end": 55
+            },
+            {
+              "start": 100,
+              "end": 104
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-034",
+          "title": "第三十四条",
+          "question": "第三十四条",
+          "answer": "绝缘工具材质的电气强度不得小于3kV/cm，间接带电作业的绝缘杆等其有效长度大于1000mm。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 15,
+              "end": 18
+            },
+            {
+              "start": 40,
+              "end": 46
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-035",
+          "title": "第三十五条",
+          "question": "第三十五条",
+          "answer": "绝缘工具每次使用前，须认真检有无损坏，并用清洁干燥的抹布擦拭有效绝缘部分后，再用2500V兆欧表分段测量(电极宽50px，极间距50px)有效绝缘部分的绝缘电阻，不得低于100MΩ，或测量整个有效绝缘部分的绝缘电阻不低于10000M。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 40,
+              "end": 45
+            },
+            {
+              "start": 85,
+              "end": 90
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-036",
+          "title": "第三十六条",
+          "question": "第三十六条",
+          "answer": "绝缘工具应存放在室内，室内要保持清洁、干燥、通风良好，并采取防潮措施。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-037",
+          "title": "第三十七条",
+          "question": "第三十七条",
+          "answer": "绝缘工具在运输和使用中要经常保持清洁干燥，切勿损伤使用管材制作的绝缘工具，其管口要密封。",
+          "groupRef": "ch-4",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 4
+            },
+            {
+              "start": 32,
+              "end": 36
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-038",
+          "title": "第三十八条",
+          "question": "第三十八条",
+          "answer": "凡在距离地(桥)面2m及以上的处所进行的作业均称为高空作业。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 9,
+              "end": 11
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-039",
+          "title": "第三十九条",
+          "question": "第三十九条",
+          "answer": "高空作业监护要求如下：(一)间接带电作业时，每个作业地点均要设有专人监护，其安全等级不低于四级。(二)停电作业时，每个监护人的监护范围不超过2个跨距，在同一组软(便)横跨上作业时不超过4条股道，在相邻线路同时作业时，要分别派监护人各自监护;当停电成批清扫绝缘子时，可视具体情况设置监护人员。监护人员的安全等级不低于三级。(三)作业人员及所携带的物件、作业工器具等与接触网带电部分距离小于3m的远离作业，每个作业地点均要设有专人监护，其安全等级不低于四级。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 70,
+              "end": 72
+            },
+            {
+              "start": 92,
+              "end": 94
+            },
+            {
+              "start": 193,
+              "end": 195
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-040",
+          "title": "第四十条",
+          "question": "第四十条",
+          "answer": "高空作业使用的小型工具、材料应放置在工具材料袋(箱)内。作业中应使用专门的用具传递工具、零部件和材料，不得抛掷传递。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 4
+            },
+            {
+              "start": 51,
+              "end": 53
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-041",
+          "title": "第四十一条",
+          "question": "第四十一条",
+          "answer": "高空作业人员作业时必须将安全带系在安全牢靠的地方。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-042",
+          "title": "第四十二条",
+          "question": "第四十二条",
+          "answer": "进行高空作业时，人员不宜位于线索受力方向的反侧，并采取防止线索滑脱的措施。在曲线区段调整接触网悬挂时，要有防止线索滑移的后备保护措施。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 2,
+              "end": 6
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-043",
+          "title": "第四十三条",
+          "question": "第四十三条",
+          "answer": "冰、雪、霜、雨等天气条件下，接触网作业用的车梯、梯子、接触网作业车的爬梯和平台应有防滑措施。",
+          "groupRef": "sec-4",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-044",
+          "title": "第四十四条",
+          "question": "第四十四条",
+          "answer": "攀登工具应在出库前检状态良好，安全用具完好合格。攀登支柱前要核对支柱号，检查支柱状态，观察支柱上有无其他设备，选好攀登方向和条件。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-045",
+          "title": "第四十五条",
+          "question": "第四十五条",
+          "answer": "攀登支柱时要手把牢靠，脚踏稳准，尽量避开设备并与带电设备保持规定的安全距离。用脚扣攀登时，要卡牢系紧，严防滑落。",
+          "groupRef": "sec-5",
+          "clozeRanges": [
+            {
+              "start": 24,
+              "end": 28
+            },
+            {
+              "start": 33,
+              "end": 37
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-046",
+          "title": "第四十六条",
+          "question": "第四十六条",
+          "answer": "接触网作业用的车梯和梯子必须符合下列要求：(一)结实、轻便、稳固。(二)车梯的三个车轮采取可靠的绝缘措施。(三)按附件10的规定进行试验。",
+          "groupRef": "sec-6",
+          "clozeRanges": [
+            {
+              "start": 12,
+              "end": 14
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-047",
+          "title": "第四十七条",
+          "question": "第四十七条",
+          "answer": "使用车梯进行作业时，应指定车梯负责人，工作台上的人员不得超过两名。所有的零件、工具等均不得放置在工作台的台面上。",
+          "groupRef": "sec-6",
+          "clozeRanges": [
+            {
+              "start": 26,
+              "end": 28
+            },
+            {
+              "start": 43,
+              "end": 45
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-048",
+          "title": "第四十八条",
+          "question": "第四十八条",
+          "answer": "作业中推动车梯应服从工作台上人员的指挥。当车梯工作台面上有人时，推动车梯的速度不得超过5km/h，并不得发生冲击和急剧起、停。工作台上人员和车梯负责人应呼唤应答，配合妥当。",
+          "groupRef": "sec-6",
+          "clozeRanges": [
+            {
+              "start": 39,
+              "end": 41
+            },
+            {
+              "start": 43,
+              "end": 48
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-049",
+          "title": "第四十九条",
+          "question": "第四十九条",
+          "answer": "车梯负责人和推车梯人员，应时刻注意和保持车梯的稳定状态。当车梯在曲线上或遇大风时，对车梯要采取防止倾倒的措施;当外轨超高≥125mm或风力五级以上时，未采取固定措施禁止登车梯作业;当车梯在大坡道上时，应采取防止滑移的措施;当车梯放在道床、路肩上或作业人员的重心超出工作台范围作业时，作业人员应将安全带系在接触网上;车梯在地面上推动时，工作台上不得有人停留。",
+          "groupRef": "sec-6",
+          "clozeRanges": [
+            {
+              "start": 61,
+              "end": 66
+            },
+            {
+              "start": 82,
+              "end": 84
+            },
+            {
+              "start": 147,
+              "end": 150
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-050",
+          "title": "第五十条",
+          "question": "第五十条",
+          "answer": "为避让列车需将车梯暂时移至建筑限界以外时，要采取防止车梯倾倒的措施。当作业结束，车梯需要就地存放时，须稳固在建筑限界以外不影响瞭望信号的地方，并加锁或派人看守。",
+          "groupRef": "sec-6",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-051",
+          "title": "第五十一条",
+          "question": "第五十一条",
+          "answer": "当用梯子作业时，作业人员应先检查梯子是否牢靠;要有专人扶梯，梯子支挂点稳固，严防滑移;梯子上只准有1人作业。",
+          "groupRef": "sec-6",
+          "clozeRanges": [
+            {
+              "start": 49,
+              "end": 51
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-052",
+          "title": "第五十二条",
+          "question": "第五十二条",
+          "answer": "接触网作业车出车前，司机应认真检车辆和行车安全装备、防护备品齐全良好，并与作业人员检查通讯工具，确保联络畅通。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 19,
+              "end": 23
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-053",
+          "title": "第五十三条",
+          "question": "第五十三条",
+          "answer": "作业前接触网作业车司机应掌握作业范围和内容并进行安全预想，作业和运行过程中应注意力集中。",
+          "groupRef": "sec-7",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-054",
+          "title": "第五十四条",
+          "question": "第五十四条",
+          "answer": "接触网作业车分解作业，须提前明确每台车的作业范围，以及作业完毕后停留车列和运行连挂车辆的位置，工作领导人和司机应熟悉和掌握。接触网作业车进人封锁区间前及作业完毕返回车站时，司机应认真核对调度命令，确认信号，按规定联控。司机和工作领导人要根据调度命令及作业地点，拟定区间返回的时刻，并严格执行。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 47,
+              "end": 52
+            },
+            {
+              "start": 70,
+              "end": 72
+            },
+            {
+              "start": 93,
+              "end": 97
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-055",
+          "title": "第五十五条",
+          "question": "第五十五条",
+          "answer": "使用接触网作业车作业时，应指定作业平台操作负责人，作业平台不得超载。工作领导人必须确认地线接好后，方可允许作业人员登上接触网作业车的作业平台。作业车平台应设置随车等位线，在完成作业平台和工作对象设备等位措施后，方可触及和进行作业。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 29,
+              "end": 31
+            },
+            {
+              "start": 34,
+              "end": 39
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-056",
+          "title": "第五十六条",
+          "question": "第五十六条",
+          "answer": "人员上、下作业平台应征得作业平台操作负责人的同意。接触网作业车移动或作业平台升降、转向时，严禁人员上、下。V形停电作业时，所有人员禁止从未封锁线路侧上、下作业车辆。作业平台应具有平台转向限位装置，作业前应将限位装置打至正确位置，作业平台严禁向未封锁的线路侧旋转。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 45,
+              "end": 47
+            },
+            {
+              "start": 55,
+              "end": 59
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-057",
+          "title": "第五十七条",
+          "question": "第五十七条",
+          "answer": "接触网作业车作业平台防护门关闭时应有闭锁装置。作业中须锁闭好作业平台的防护门，作业完毕后及时放下防护栏杆。",
+          "groupRef": "sec-7",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-058",
+          "title": "第五十八条",
+          "question": "第五十八条",
+          "answer": "外轨超高≥125mm区段人员需在作业平台上作业时，作业平台应具有自动调平装置并开启调平功能。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 5,
+              "end": 10
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-059",
+          "title": "第五十九条",
+          "question": "第五十九条",
+          "answer": "作业人员的重心超出作业平台防护栏范围作业时，须将安全带系在牢固可靠的部位。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 24,
+              "end": 27
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-060",
+          "title": "第六十条",
+          "question": "第六十条",
+          "answer": "司机(或在平台上操纵车辆移动的人员)须精力集中，密切配合，在移动车辆前应注意作业车及作业平台周围的环境、设备、人员和机具等情况，与附近的设备保持规定的安全距离。作业平台上的所有人员在车辆移动中应注意防止接触网设备碰刮伤人。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 75,
+              "end": 79
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-061",
+          "title": "第六十一条",
+          "question": "第六十一条",
+          "answer": "作业平台上有人作业时，作业车移动的速度不得超过10km/h且不得急剧起、停车。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 23,
+              "end": 29
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-062",
+          "title": "第六十二条",
+          "question": "第六十二条",
+          "answer": "作业中作业车的移动应听从作业平台操作负责人的指挥。平台操作负责人与司机之间的信息传递应及时、准确、清楚，并呼唤应答。",
+          "groupRef": "sec-7",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-063",
+          "title": "第六十三条",
+          "question": "第六十三条",
+          "answer": "双线电化区段，接触网停电作业按停电方式分为垂直作业和V形作业。垂直作业——双线电化区段，上、下行接触网同时停电进行的接触网作业。V形作业一一双线电化区段，上、下行接触网一行停电进行的接触网作业。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 10,
+              "end": 14
+            },
+            {
+              "start": 15,
+              "end": 17
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-064",
+          "title": "第六十四条",
+          "question": "第六十四条",
+          "answer": "停电作业时，作业人员(包括所持的机具、材料、零部件等)与周围带电设备的距离不得小于下列规定:500kV为6000mm;330kV为5000mm;220kV为3000mm;110kV为1500mm;25kV和35kV为1000m;10kV及以下为700mm。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 46,
+              "end": 51
+            },
+            {
+              "start": 52,
+              "end": 58
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-065",
+          "title": "第六十五条",
+          "question": "第六十五条",
+          "answer": "检修各种电缆及附件前应对电缆导体、铠装层及屏蔽层两端进行安全接地，并充分放电。当断开电缆导体、铠装层、屏蔽层以及检修隔离(负荷)开关、绝缘锚段关节、关节式分相、分段绝缘器、分相绝缘器时，应采取防止感应电及穿越电流人身伤害措施。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-066",
+          "title": "第六十六条",
+          "question": "第六十六条",
+          "answer": "不能采用V形作业进行的停电检修作业，须利用垂直作业方式，其地点应在接触网平面图上用红线框出，并注明禁止V形作业字样。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 11,
+              "end": 13
+            },
+            {
+              "start": 49,
+              "end": 51
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-067",
+          "title": "第六十七条",
+          "question": "第六十七条",
+          "answer": "各铁路局应制定接触网停电作业行车限制办法，防止电力机车(动车组)将电带入停电区段。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 10,
+              "end": 14
+            },
+            {
+              "start": 36,
+              "end": 38
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-068",
+          "title": "第六十八条",
+          "question": "第六十八条",
+          "answer": "进行V形停电作业应具备的条件:(一)一行接触网设备距离另一行接触网带电设备间的距离大于2m，困难时不小于1.6m。(二)一行接触网设备距离另一行通过的电力机车(动车)受电弓瞬时距离大于2m，困难时不小于1.6m。(三)上、下行或由不同馈线供电的设备间的分段绝缘器其主绝缘爬电距离不小于1.6m;分段绝缘器的空气绝缘间隙不应小于300mm。(四)上、下行或由不同馈线供电的横向分段绝缘子串，爬电距离不小于1.6m。(五)同一支柱(吊柱)上的设备由同馈线供电。",
+          "groupRef": "sec-9",
+          "clozeRanges": [
+            {
+              "start": 43,
+              "end": 45
+            },
+            {
+              "start": 52,
+              "end": 56
+            },
+            {
+              "start": 92,
+              "end": 94
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-069",
+          "title": "第六十九条",
+          "question": "第六十九条",
+          "answer": "利用V形停电作业时，应遵守下列要求：(一)接触网停电作业前，须撤除向相邻线供电的馈线开关保护重合闸，断开相应可能向作业线路送电的所、亭开关。(二)作业人员作业前，工作领导人(监护人员)应向作业人员指明停、带电设备的范围，加强监护，并提醒作业人员保持与带电部分的安全距离。任何情况下作业人员及所持的机具和材料不得侵入邻线建筑限界。(三)在断开导电线索前，应事先采取旁路措施。更换长度超过5m的长大导体时，应先等电位后接触，拆除时应先脱离接触再除等电位。(四)检修吸上线、PW线、回流线(含架空地线与回流线并用区段)、避雷线等附加导线时不得开路，如必须进行断开回路的作业，则须在断开前使用不小于25mm²铜质短接线先行短接后，方可进行作业。在变电所、分区所、AT所处进行断开吸上线、电缆及其屏蔽层的检修时应采用垂直作业。吸上线与扼流变中性点连接点的检修，不得进行拆卸，防止造成回流回路开路。确需拆卸处理时，须采取旁路措施，必要时请电务部门配合。(五)遇有雨、雪、大雾、重度霾、强风及以上恶劣天气时，一般不进行V形停电作业。遇有特殊情况需停电作业时，应增设接地线，并在加强监护的情况下方准作业。(六)检修隔离(负荷)开关、绝缘段关节、关节式分相和分段绝缘器等作业时，应用不小于25mm²的等位线先连接等位后再进行作业。",
+          "groupRef": "sec-9",
+          "clozeRanges": [
+            {
+              "start": 192,
+              "end": 194
+            },
+            {
+              "start": 295,
+              "end": 299
+            },
+            {
+              "start": 535,
+              "end": 539
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-070",
+          "title": "第七十条",
+          "question": "第七十条",
+          "answer": "120km/h以上区段且线间距小于6.5m时，V形停电作业一般不使用车梯和梯子。特殊情况下必须使用车梯或梯子作业时，应办理邻线列车限速120km/h及以下限制条件后，方可上道作业。当列车通过时，应停止操作。",
+          "groupRef": "sec-9",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 7
+            },
+            {
+              "start": 17,
+              "end": 21
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-071",
+          "title": "第七十一条",
+          "question": "第七十一条",
+          "answer": "V形停电作业接地线设置还应执行以下要求：(一)两接地线间距大于1000m时，需增设接地线。(二)一般情况下，接触悬挂和附加导线及同杆架设的其他供电线路均需停电并接地。但若只在接触悬挂部分作业，不侵入附加导线及同杆架设的其他供电线路的安全距离时，附加悬挂及同杆架设的其他供电线路可不接地，但须按有电对待并保持足够的安全距离。(三)在电分段、软横跨等处作业，中性区及一旦断开开关有可能成为中性区的停电设备上均应接地线，但当中性区长度小于10m时，在与接地设备等电位后可不接地线。(四)接地线应可靠安装，不得侵入邻线限界，并有防风摆措施。",
+          "groupRef": "sec-9",
+          "clozeRanges": [
+            {
+              "start": 2,
+              "end": 6
+            },
+            {
+              "start": 31,
+              "end": 36
+            },
+            {
+              "start": 216,
+              "end": 219
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-072",
+          "title": "第七十二条",
+          "question": "第七十二条",
+          "answer": "2条及以上并行股道本线作业时相邻股道(线间距小于6.5m)接触网未停电，比照V形作业办法办理。",
+          "groupRef": "sec-9",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 2
+            },
+            {
+              "start": 24,
+              "end": 28
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-073",
+          "title": "第七十三条",
+          "question": "第七十三条",
+          "answer": "每个作业组停电作业前，由工作领导人指定一名安全等级不低于三级的作业组成员作为要令人员，向供电调度员申请停电命令，并说明停电作业的范围、内容、时间、安全和防措施等。几个作业组同时作业时，每一个作业组必须分别设置安全防护措施，分别向供电调度申请停电命令。",
+          "groupRef": "sec-10",
+          "clozeRanges": [
+            {
+              "start": 5,
+              "end": 9
+            },
+            {
+              "start": 12,
+              "end": 17
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-074",
+          "title": "第七十四条",
+          "question": "第七十四条",
+          "answer": "供电调度员在发布停电作业命令前，要做好下列工作:(一)将所有的停电作业申请进行综合安排，审查作业内容和安全防护措施，确定停电的区段。(二)通过列车调度员办理停电作业的手续，对可能通过受电弓导通电流的部位采取行车封锁或限制措施，防止来电的可能。(三)确认有关馈电线断路器、开关均已断开。(四)进行接触网上网电缆、上网隔离(负荷)开关停电作业时，确认上网电缆在牵引变电所亭侧已接地。",
+          "groupRef": "sec-10",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 5
+            },
+            {
+              "start": 8,
+              "end": 12
+            },
+            {
+              "start": 31,
+              "end": 35
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-075",
+          "title": "第七十五条",
+          "question": "第七十五条",
+          "answer": "供电调度员发布停电作业命令时，受令人应认真复诵，经确认无误后，方可给命令编号和批准时间。在发、受停电命令时，发令人将命令内容进行记录，受令人要填写“接触网停电作业命令票”(格式见附件6)。",
+          "groupRef": "sec-10",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 5
+            },
+            {
+              "start": 7,
+              "end": 11
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-076",
+          "title": "第七十六条",
+          "question": "第七十六条",
+          "answer": "作业组在接到停电作业命令后须先验电接地，然后方可进行作业。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 6,
+              "end": 10
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-077",
+          "title": "第七十七条",
+          "question": "第七十七条",
+          "answer": "使用抛线法验电时按下列顺序进行：(一)检查所用抛线的技术状态，抛线须用截面积6～8mm²的裸铜软绞线做成。(二)接好接地端。(三)抛线时要使之不可能触及其他带电设备，抛线抛出后人体随即离开抛线，抛出的抛线不得短接钢轨。(四)抛线的位置应在作业区两端接地线的范围内。(五)接地线装设完毕后，方准拆除抛线。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 5,
+              "end": 7
+            },
+            {
+              "start": 40,
+              "end": 43
+            },
+            {
+              "start": 78,
+              "end": 82
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-078",
+          "title": "第七十八条",
+          "question": "第七十八条",
+          "answer": "使用验电器验电的有关规定:(一)必须使用同等电压等级的验电器验电，验电器的电压等级为25kV。(二)验电器具有自检和抗干扰功能，自检时具有声、光等信号显示。(三)验电前自检良好后，现场检查确认声、光信号显示正常(有条件的，可在同等电压等级有电设备检查其性能)，然后再在停电设备上验电。(四)在运输和使用过程中，应确保验电器状态良好。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 2,
+              "end": 4
+            },
+            {
+              "start": 5,
+              "end": 7
+            },
+            {
+              "start": 42,
+              "end": 46
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-079",
+          "title": "第七十九条",
+          "question": "第七十九条",
+          "answer": "接地线应使用截面积不小于25mm²的裸铜绞线制成并有透明护套保护。接地线不得有断股、散股和接头。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 3
+            },
+            {
+              "start": 12,
+              "end": 16
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-080",
+          "title": "第八十条",
+          "question": "第八十条",
+          "answer": "接地线应可靠接在同一侧钢轨上，且不应跨接在钢轨绝缘两侧、道岔尖轨处。必须跨接在钢轨绝缘两侧时，应封锁线路。地线穿越或跨越股道时，必须采取绝缘防护措施。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 3
+            },
+            {
+              "start": 34,
+              "end": 36
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-081",
+          "title": "第八十一条",
+          "question": "第八十一条",
+          "answer": "当验明确已停电后，须立即在作业地点的两端和与作业地点相连、可能来电的停电设备上装设接地线。如作业区段附近有其他带电设备时，按本规则第六十四条规定，并在需要停电的设备上也装设接地线。在装设接地线时，先将接地线的端接地;再将另一端与被停电的导体相连。拆除接地线时，其顺序相反。接地线要连接牢固，接触良好。装设接地线时，人体不得触及接地线，接好的接地线不得侵入未封锁线路的限界。作业范围内加挂的接地线不得影响正常作业。装设或拆除接地线时，操作人要借助于绝缘杆进行。绝缘杆要保持清洁、干燥。当作业内容不涉及正馈线、回流线(保护线)，及其他停电线路及设备时，对这些不涉及的线路和设备可不装设接线，但要按照有电对待保持规定的安全距离。停电天窗时间内，使用接触网作业车或专用车辆进行接触网巡视或检测作业，可不装设接地线。未装设接地线时，禁止攀登平台、车顶和支柱。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 5,
+              "end": 7
+            },
+            {
+              "start": 34,
+              "end": 36
+            },
+            {
+              "start": 41,
+              "end": 44
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-082",
+          "title": "第八十二条",
+          "question": "第八十二条",
+          "answer": "验电和装设、拆除接地线必须由两人进行，一人操作，一人监护。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 2
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-083",
+          "title": "第八十三条",
+          "question": "第八十三条",
+          "answer": "接地线位置应处在停电范围之内，作业地点范围之外。在停电作业的接触网附近有平行带电的高压电力线路或接触网时，为防止感应电压，除按规定裝设接地线外，还应增设接地线。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 3
+            },
+            {
+              "start": 8,
+              "end": 10
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-084",
+          "title": "第八十四条",
+          "question": "第八十四条",
+          "answer": "关节式分相检修时，除在作业区两端装设接地线外，还应在中性区上增设地线，并将断口进行可靠等位短接。",
+          "groupRef": "sec-11",
+          "clozeRanges": [
+            {
+              "start": 18,
+              "end": 21
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-085",
+          "title": "第八十五条",
+          "question": "第八十五条",
+          "answer": "工作票中规定的作业任务完成后，由工作领导人确认具备送电、行车条件，清点全部作业人员、机具、材料撤至安全地带，拆除接地线，宣布作业结束，通知要令人请求消除停电作业命令。接地线拆除后，人员、机具必须与接触网设备保持规定的安全距离。作业车辆驶出封锁区间(站场进人指定位置后) 或人员及机具撤离至铁路建筑限界以外后，方可申请取消行车封锁。几个作业组同时作业，当作业结束时，每个作业组须分别向供电调度申请消除停电作业命令。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 3
+            },
+            {
+              "start": 16,
+              "end": 21
+            },
+            {
+              "start": 25,
+              "end": 27
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-086",
+          "title": "第八十六条",
+          "question": "第八十六条",
+          "answer": "供电调度送电时按下列顺序进行：(一)确认整个供电臂所有作业组均已消除停电作业命令。(二)按照规定进行倒闸作业。(三)通知列车调度员接触网已送电。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 4,
+              "end": 6
+            },
+            {
+              "start": 34,
+              "end": 38
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-087",
+          "title": "第八十七条",
+          "question": "第八十七条",
+          "answer": "遇有雨、雪、重雾、霾等恶劣天气，或空气相对湿度大于85％时，一般不进行间接带电作业。",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 35,
+              "end": 41
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-088",
+          "title": "第八十八条",
+          "question": "第八十八条",
+          "answer": "间接带电作业人员在接触工具的绝缘部分时应戴干净的手套，不得赤手接触或使用脏污手套。",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 6
+            },
+            {
+              "start": 27,
+              "end": 29
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-089",
+          "title": "第八十九条",
+          "question": "第八十九条",
+          "answer": "间接带电作业时，作业人员(包括其所携带的非绝缘工具、材料)与带电体之间须保持的最小距离不得小于1000mm，当受限制时不得小于600mm。",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 47,
+              "end": 53
+            },
+            {
+              "start": 63,
+              "end": 68
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-090",
+          "title": "第九十条",
+          "question": "第九十条",
+          "answer": "每次作业前，由工作领导人指定安全等级不低于三级的作业组成员作为要令人员向供电调度员申请作业命令。在申请作业命令时，要说明间接带电作业的范围、内容、时间和安全防护措施等。几个作业组同时作业时，每一个作业组须分别设置安全防护措施，分别向供电调度申请作业命令。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 7,
+              "end": 12
+            },
+            {
+              "start": 14,
+              "end": 18
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-091",
+          "title": "第九十一条",
+          "question": "第九十一条",
+          "answer": "供电调度在发布间接带电作业命令前，要做好下列工作：(一)将所有的间接带电作业申请进行综合安排，审查作业内容和安全防护措施，确定作业地点、范围和安全防护措施。(二)根据作业需求，撤除有关馈线断路器的重合闸。(三)在发布间接带电作业命令时，经受令人认真复并确认无误后，方可发布命令编号和批准时间。每次进行间接带电作业时，发令人将命令内容进行记录，受令人要填写“接触网间接带电作业命令票”(格式见附件7)。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 7,
+              "end": 13
+            },
+            {
+              "start": 32,
+              "end": 38
+            },
+            {
+              "start": 94,
+              "end": 97
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-092",
+          "title": "第九十二条",
+          "question": "第九十二条",
+          "answer": "在作业过程中如果发现馈电线的断路器跳闸，供电调度员在未查清作业组情况前不得送电。作业组如果发现接触网无电时，要立即向供电调度报告。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 14,
+              "end": 17
+            },
+            {
+              "start": 20,
+              "end": 25
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-093",
+          "title": "第九十三条",
+          "question": "第九十三条",
+          "answer": "作业任务完成，清点全部作业人员、机具、材料并撤至安全地带后，由工作领导人宣布结束作业，通知要令人向供电调度员申请消除间接带电作业命令。几个作业组同时作业时，要分别向供电调度申请消除间接带电作业命令。",
+          "groupRef": "sec-15",
+          "clozeRanges": [
+            {
+              "start": 31,
+              "end": 36
+            },
+            {
+              "start": 49,
+              "end": 54
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-094",
+          "title": "第九十四条",
+          "question": "第九十四条",
+          "answer": "供电调度员确认作业组已经结束作业，不妨碍正常供电和行车后，给予消除作业命令时间，双方均记入记录中，整个间接带电作业方告结束。供电调度员确认供电臂内所有的作业组均已消除间接带电作业命令，方能恢复有关馈线断路器的重合。",
+          "groupRef": "sec-15",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 5
+            },
+            {
+              "start": 33,
+              "end": 37
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-095",
+          "title": "第九十五条",
+          "question": "第九十五条",
+          "answer": "间接带电作业工作领导人不得直接参加操作，必须在现场不间断地进行监护。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-096",
+          "title": "第九十六条",
+          "question": "第九十六条",
+          "answer": "工作领导人在作业前检工具良好，确认联络员和行车防护人员已全部就位，通信联络工具状态良好，间接带电作业命令程序办理完毕，所采取的安全及防护措施全部落实后，方能向作业组下达作业开始的命令。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 5
+            },
+            {
+              "start": 44,
+              "end": 50
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-097",
+          "title": "第九十七条",
+          "question": "第九十七条",
+          "answer": "间接带电作业的项目及具体要求由各铁路局制定。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-098",
+          "title": "第九十八条",
+          "question": "第九十八条",
+          "answer": "接触网倒作业执行人操作、一人监护制度。",
+          "groupRef": "ch-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-099",
+          "title": "第九十九条",
+          "question": "第九十九条",
+          "answer": "接触网隔离(负荷)开关的倒闸作业，具备远动功能的由供电调度员远动操作。不具备远动功能或远动功能失效时，由供电调度员发布倒闸命令，作业人员当地操作",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 12,
+              "end": 14
+            },
+            {
+              "start": 25,
+              "end": 30
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-100",
+          "title": "第一百条",
+          "question": "第一百条",
+          "answer": "远动操作时，供电调度员应通过调度端显示的遥信信号或视频监控对开关位置进行确认。现场有作业人员时，还应进行现场确认。远动系统异常时，禁止远动倒闸操作。遇开关位置信号异常时，应立即安排人员现场确认。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 6,
+              "end": 11
+            },
+            {
+              "start": 65,
+              "end": 67
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-101",
+          "title": "第一百零一条",
+          "question": "第一百零一条",
+          "answer": "从事隔离(负荷)开关现场倒闸作业人员应由安全等级不低于三级人员担任。对车站、机务(折返)段、车辆段或路外厂矿等单位有权操作的隔离(负荷)开关的人员应经供电段培训、考试合格，签发合格证后方可担任此项工作。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 12,
+              "end": 14
+            },
+            {
+              "start": 20,
+              "end": 24
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-102",
+          "title": "第一百零二条",
+          "question": "第一百零二条",
+          "answer": "接触网作业人员进行隔离(负荷)开关倒时，必须有供电调度的命令;对车站、机务(折返)段、车辆段或路外厂矿等单位有权操作的隔离(负荷)开关，接触网作业人员在向供电调度申请倒命令之前，须向该站、段、厂、矿等单位主管负责人办理倒闸手续，并共同确认做好相应措施;对从接触网上引接的越级变压器的隔离开关，接触网作业人员在向供电调度申请倒命令之前，应确认二次侧不具备反送电条件(明显断开点或二次侧已接地)。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 20,
+              "end": 22
+            },
+            {
+              "start": 109,
+              "end": 111
+            },
+            {
+              "start": 177,
+              "end": 179
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-103",
+          "title": "第一百零三条",
+          "question": "第一百零三条",
+          "answer": "在申请倒闸命令时，先由安全等级不低于三级的要令人向供电调度提出申请，供电调度员审查无误后发布倒命令;要令人受令复诵，供电调度员确认无误后，方可给命令编号和批准时间;每次倒作业，发令人将命令内容进行记录，受令人要填写“隔离(负荷)开关倒命令票”(格式见附件8)。当倒闸作业造成供电范围及行车限制条件发生变化时，应提前办理相关手续后，方可发布倒命令。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 3,
+              "end": 5
+            },
+            {
+              "start": 11,
+              "end": 15
+            },
+            {
+              "start": 34,
+              "end": 39
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-104",
+          "title": "第一百零四条",
+          "question": "第一百零四条",
+          "answer": "操作人员接到倒命令后，必须先确认开关位置和开合状态无误，再进行倒。倒闸时操作人必须戴好安全帽和绝缘手套，穿绝缘靴，操作准确迅速，一次开闭到位，中途不得停留和发生冲击。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 11,
+              "end": 13
+            },
+            {
+              "start": 33,
+              "end": 35
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-105",
+          "title": "第一百零五条",
+          "question": "第一百零五条",
+          "answer": "倒闸作业完成，确认开关开合状态无误后，向要令人报告倒结束，由要令人向供电调度员申请消除倒闸作业命令。供电调度员要及时发布完成时间和编号并进行记录，要令人填写“隔离(负荷)开关倒完成报告单”(格式见附件9)。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 2
+            },
+            {
+              "start": 34,
+              "end": 39
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-106",
+          "title": "第一百零六条",
+          "question": "第一百零六条",
+          "answer": "遇有危及人身或设备安全的紧急情况，可以不经供电调度批准，先行断开断路器或有条件断开的负荷开关、隔离开关，并立即报告供电调度。但再闭合时必须有供电调度员的命令。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 2,
+              "end": 6
+            },
+            {
+              "start": 7,
+              "end": 11
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-107",
+          "title": "第一百零七条",
+          "question": "第一百零七条",
+          "answer": "严禁带负荷进行离开关倒闸作业。严禁利用隔离(负荷)开关对故障线路进行试送电。隔离(负荷)开关可以开、合不超过10km(接触网延展公里)线路的空载电流，超过时，应经过试验，并经铁路局批准。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 0,
+              "end": 2
+            },
+            {
+              "start": 54,
+              "end": 58
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-108",
+          "title": "第一百零八条",
+          "question": "第一百零八条",
+          "answer": "要加强对带接地闸刀的隔离开关使用管理的检查，其主闸刀应经常处于闭合状态;对车站、机务(折返)段、车辆段或路外厂矿等单位有权操作的隔离开关，使用单位因工作需要断开时，当工作完毕须及时闭合。主闸刀和接地闸刀分别操作的隔离开关，其断开、闭合必须按下列顺序进行：(一)闭合时要先断开接地闸刀，后闭合主闸刀。(二)断开时要先断开主闸刀，后闭合接地闸刀。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 117,
+              "end": 119
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-109",
+          "title": "第一百零九条",
+          "question": "第一百零九条",
+          "answer": "隔离(负荷)开关的机构箱或传动机构须加锁，钥匙不得相互通用并有标签注明开关号码，存放于固定地点并由专人保管。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 23,
+              "end": 25
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-110",
+          "title": "第一百一十条",
+          "question": "第一百一十条",
+          "answer": "进行接触网施工或维修作业时，应在车站(机务段、机务折返段、机车检修段、车辆段等)行车室设联络员，施工及维修地点设现场防护人员。要求如下：(一)联络员和现场防护人员应由指定的、安全等级不低于三级人员担任。(二)在车站行车室设联络员时，区间作业，联络员设在该区间相邻车站的行车室;车站作业，联络员设在本站行车室。在机务(折返)段、机车检修段、车辆段内进行作业时，应根据现场情况，联络员可设在机务(折返)段、机车检修段、车辆段行车室或车站行车室。(三)作业区段按照规定距离设置现场防护人员，防护人员担当行车防护同时可负责监护接触网停电接地线状态防护人员不得侵入机车车辆限界。",
+          "groupRef": "ch-9",
+          "clozeRanges": [
+            {
+              "start": 87,
+              "end": 91
+            },
+            {
+              "start": 262,
+              "end": 264
+            },
+            {
+              "start": 264,
+              "end": 267
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-111",
+          "title": "第一百一十一条",
+          "question": "第一百一十一条",
+          "answer": "接触网施工维修作业防护按照《铁路技术管理规程》相关规定执行。接触网维修作业，现场防护人员应站在维修地点附近、且瞭望条件较好的地点进行防护，显示停车信号。",
+          "groupRef": "ch-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-112",
+          "title": "第一百一十二条",
+          "question": "第一百一十二条",
+          "answer": "在双线区段、枢纽站场进行作业时，现场防护员除按规定做好本线防护外，还应监视邻线列车运行情况并及时报告工作领导人。",
+          "groupRef": "ch-9",
+          "clozeRanges": [
+            {
+              "start": 37,
+              "end": 39
+            },
+            {
+              "start": 50,
+              "end": 55
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-113",
+          "title": "第一百一十三条",
+          "question": "第一百一十三条",
+          "answer": "作业过程中，联络员、现场防护人员与工作领导人之间必须保持通信畅通并定时联系，确认通信良好。一旦联控通信中断，工作领导人应立即命令所有作业人员下道，撤安全地带。不同作业组分别作业时，不准共用现场防护人员。在未设好防护前不得开始作业，在人员、机具未撤至安全地点前不准撤除防护。",
+          "groupRef": "ch-9",
+          "clozeRanges": [
+            {
+              "start": 17,
+              "end": 22
+            },
+            {
+              "start": 24,
+              "end": 26
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-114",
+          "title": "第一百一十四条",
+          "question": "第一百一十四条",
+          "answer": "联络员、现场防护人员须做到：(一)具备基本的行车知识，熟悉有关行车防护知识，联络员还应熟悉行车室有关设备显示。(二)熟悉有关防护工具、通信工具的使用方法及各种防护信号的显示方法，每次出工前应检查通信工具状态良好，行车防护用品携带齐全、有效。(三)作业期间坚守岗位，精力集中，及时、准确、清晰地传递行车信息和信号，作业未销记前，不得擅离工作岗位。(四)不得影响其他线路上列车正常运行。",
+          "groupRef": "ch-9",
+          "clozeRanges": [
+            {
+              "start": 163,
+              "end": 165
+            },
+            {
+              "start": 175,
+              "end": 177
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-115",
+          "title": "第一百一十五条",
+          "question": "第一百一十五条",
+          "answer": "本规则由中国铁路总公司运输局负责解释。",
+          "groupRef": "ch-10",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "angui-116",
+          "title": "第一百一十六条",
+          "question": "第一百一十六条",
+          "answer": "本规则自2017年4月1日起施行。原铁道部印发的《接触网安全工作规程》（铁运〔2007〕69号）同时停止执行。",
+          "groupRef": "ch-10",
+          "clozeRanges": [
+            {
+              "start": 4,
+              "end": 9
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        }
+      ]
+    },
+    {
+      "id": "weigui",
+      "name": "维规",
+      "icon": "⚙️",
+      "description": "《普速铁路接触网运行维修规则》(TG/GD116-2017) 全文卡片",
+      "newLimit": 20,
+      "groups": [
+        {
+          "id": "ch-1",
+          "name": "总则",
+          "parentId": null,
+          "order": 0
+        },
+        {
+          "id": "ch-2",
+          "name": "一般规定",
+          "parentId": null,
+          "order": 1
+        },
+        {
+          "id": "ch-3",
+          "name": "运行管理",
+          "parentId": null,
+          "order": 2
+        },
+        {
+          "id": "ch-4",
+          "name": "检测与分析诊断",
+          "parentId": null,
+          "order": 3
+        },
+        {
+          "id": "ch-5",
+          "name": "修程修制",
+          "parentId": null,
+          "order": 4
+        },
+        {
+          "id": "ch-6",
+          "name": "质量评价与鉴定",
+          "parentId": null,
+          "order": 5
+        },
+        {
+          "id": "ch-7",
+          "name": "维修技术标准",
+          "parentId": null,
+          "order": 6
+        },
+        {
+          "id": "ch-8",
+          "name": "附则",
+          "parentId": null,
+          "order": 7
+        },
+        {
+          "id": "sec-1",
+          "name": "管理机构及职责",
+          "parentId": "ch-3",
+          "order": 0
+        },
+        {
+          "id": "sec-2",
+          "name": "设备接管",
+          "parentId": "ch-3",
+          "order": 1
+        },
+        {
+          "id": "sec-3",
+          "name": "技术管理",
+          "parentId": "ch-3",
+          "order": 2
+        },
+        {
+          "id": "sec-4",
+          "name": "计划与天窗",
+          "parentId": "ch-3",
+          "order": 3
+        },
+        {
+          "id": "sec-5",
+          "name": "质量管理",
+          "parentId": "ch-3",
+          "order": 4
+        },
+        {
+          "id": "sec-6",
+          "name": "成本管理",
+          "parentId": "ch-3",
+          "order": 5
+        },
+        {
+          "id": "sec-7",
+          "name": "新产品试运行",
+          "parentId": "ch-3",
+          "order": 6
+        },
+        {
+          "id": "sec-8",
+          "name": "检测",
+          "parentId": "ch-4",
+          "order": 7
+        },
+        {
+          "id": "sec-9",
+          "name": "分析诊断",
+          "parentId": "ch-4",
+          "order": 8
+        },
+        {
+          "id": "sec-10",
+          "name": "质量评价",
+          "parentId": "ch-6",
+          "order": 9
+        },
+        {
+          "id": "sec-11",
+          "name": "质量鉴定",
+          "parentId": "ch-6",
+          "order": 10
+        },
+        {
+          "id": "sec-12",
+          "name": "接触悬挂",
+          "parentId": "ch-7",
+          "order": 11
+        },
+        {
+          "id": "sec-13",
+          "name": "定位支撑装置软(硬)横跨",
+          "parentId": "ch-7",
+          "order": 12
+        },
+        {
+          "id": "sec-14",
+          "name": "支柱、拉线和基础",
+          "parentId": "ch-7",
+          "order": 13
+        },
+        {
+          "id": "sec-15",
+          "name": "附加悬挂",
+          "parentId": "ch-7",
+          "order": 14
+        },
+        {
+          "id": "sec-16",
+          "name": "单项设备隔离（负荷）开关",
+          "parentId": "ch-7",
+          "order": 15
+        },
+        {
+          "id": "sec-17",
+          "name": "其他",
+          "parentId": "ch-7",
+          "order": 16
+        }
+      ],
+      "cards": [
+        {
+          "id": "weigui-001",
+          "title": "第一条",
+          "question": "第一条",
+          "answer": "接触网是电气化铁路重要的行车设备。为保证普速电气化铁路接触网运行安全可靠，特制订本规则。",
+          "groupRef": "ch-1",
+          "clozeRanges": [],
+          "masteryLevel": 2,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": 0
+        },
+        {
+          "id": "weigui-002",
+          "title": "第二条",
+          "question": "第二条",
+          "answer": "从事接触网运行维修相关单位要建立健全各项规章制度，切实贯彻本规则的规定。本规则未作规定的，铁路局可根 据需要自行规定，并报铁路总公司备案。",
+          "groupRef": "ch-1",
+          "clozeRanges": [],
+          "masteryLevel": 1,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": 0
+        },
+        {
+          "id": "weigui-003",
+          "title": "第三条",
+          "question": "第三条",
+          "answer": "接触网运行维修应坚持“预防为主、重检慎修”的方针，按照“定期检测、状态维修、寿命管理”的原则，遵循专业化、机械化、集约化维修方式，依靠铁路供电安全检测监测系统（6C 系统）等手段，建立信息资源共享平台，实行“运行、检测、维修”分开和集中修组织模式，确保接触网运行品质和安全可靠性。",
+          "groupRef": "ch-1",
+          "clozeRanges": [],
+          "masteryLevel": 1,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": 0
+        },
+        {
+          "id": "weigui-004",
+          "title": "第四条",
+          "question": "第四条",
+          "answer": "本规则技术标准作为普速铁路接触网运行维修和质量验收依据。",
+          "groupRef": "ch-1",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-005",
+          "title": "第五条",
+          "question": "第五条",
+          "answer": "本规则适用于工频、单相、交流25kV、列车运行速度200km/h 以下铁路（仅运行动车组的线路除外）接触网设备的运行维修。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 14,
+              "end": 18
+            },
+            {
+              "start": 25,
+              "end": 32
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-006",
+          "title": "第六条",
+          "question": "第六条",
+          "answer": "接触网运行维修是通过对设备定期检测、分析诊断、质量评价和鉴定，并依据结果实施修理，恢复设备正常运行状态 的循环管理过程。主要包括运行、检测、维修等管理工作。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-007",
+          "title": "第七条",
+          "question": "第七条",
+          "answer": "供电段应设置接触网运行、检测、维修管理机构，配齐相关机具和材料，建立健全技术资料，实行维修成本预算管 理，制定设备抢修预案及相关管理制度，不断提高接触网运行管理水平。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-008",
+          "title": "第八条",
+          "question": "第八条",
+          "answer": "接触网设备应充分利用铁路供电安全检测监测系统（6C 系统）等手段，定期进行检测，开展即时、定期分析诊断， 按照标准值、警示值、限界值界定设备状态，划分缺陷等级（两级缺陷），为设备维修提供依据。铁路供电安全检测监测系统（6C 系统）包括：弓网综合检测装置（1C）、接触网安全巡检装置（2C）、车载接触网运行状态检测装置（3C）、接触网悬挂状态检测监测装置（4C）、受电弓滑板监测装置（5C）和接触网及供电设备地面监测装置（6C）等。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-009",
+          "title": "第九条",
+          "question": "第九条",
+          "answer": "维修是指在接触网系统实际运行状态出现不允许的偏差或发生故障时，对接触网系统进行必要修复，以恢复接触网系统正常功能的过程。普速接触网维修分为一级修（临时修）、二级修（综合修）两级修程。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-010",
+          "title": "第十条",
+          "question": "第十条",
+          "answer": "达到或超出限界值的一级缺陷纳入一级修（临时修），由运行工区及时组织修理；达到或超出警示值且在限界值以内的二级缺陷纳入二级修（综合修），由维修工区按计划修理；标准状态是设备最佳运行状态，作为新线投运、大修改造质量验收的依据。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-011",
+          "title": "第十一条",
+          "question": "第十一条",
+          "answer": "铁路局、供电段应定期组织接触网动态运行质量评价和设备整体技术状态质量鉴定，不断提高接触网运行管理水平。",
+          "groupRef": "ch-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-012",
+          "title": "第十二条",
+          "question": "第十二条",
+          "answer": "接触网运行管理工作实行统一领导、分级管理的原则，充分发挥各级管理组织的作用。铁路总公司：贯彻执行国家有关法律、法规和行业标准；负责全路接触网运营管理工作，确定运行维修方针、原则；制定、 批准有关标准、规范和规章；统一指导、规划接触网维修方式和 手段；监督、检查铁路局和供电段接触网运行维修情况。铁路局：贯彻执行上级有关规程、规范和标准；组织制定本局有关标准、制度和办法；制定供电段管理职责和范围；监督、检查、指导、协调全局接触网运营管理工作；审批局管新产品试运行和重要设备变更；定期开展设备运行质量评价，安排更新改造工程，增强供电能力，改善设备技术状态，适应运输发展需要。供电段：贯彻执行上级有关规章、标准和制度；补充制定相关管理标准、工作标准；制定接触网作业指导书；制定生产计划 并组织实施；定期检查、分析、鉴定设备运行状态，组织评比和 考核；组织技术革新和职工培训，保证设备运行质量和安全可靠供电。",
+          "groupRef": "sec-1",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-013",
+          "title": "第十三条",
+          "question": "第十三条",
+          "answer": "供电段供电车间、检测车间和维修车间及工区的设置原则。供电车间管辖运营里程以 120～180km 为宜，枢纽地区宜单独设置。供电车间下设运行工区。运行工区管辖运营里程以 40～60km为宜，山区、隧道密集区段可适当缩小，接触网运行工区单方向管辖距离不宜超过 30km， 枢纽及区段站可单独设置。检测车间一般设置在供电段所在地。检测车间可按照 6C 系统的运用、维护和数据分析等职能设置检测工区。维修车间承担的维修任务以单线区段不超过 500 延展条公里、双线区段不超过 1200 延展条公里为宜。维修车间下设维修工区，一般设在维修车间所在地，根据管辖范围可在异地增设。",
+          "groupRef": "sec-1",
+          "clozeRanges": [
+            {
+              "start": 42,
+              "end": 47
+            },
+            {
+              "start": 87,
+              "end": 91
+            },
+            {
+              "start": 128,
+              "end": 132
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-014",
+          "title": "第十四条",
+          "question": "第十四条",
+          "answer": "供电车间、检测车间和维修车间主要职责：供电车间负责日常运行管理和应急处置，组织接触网一级修（临时修），跟踪验收维修质量。检测车间负责供电段 6C 系统综合数据处理中心工作，以及供电段 6C 系统检测装置的维护、运用、管理和检测数据分析。普速铁路供电安全检测监测装置配置标准见附件 1。维修车间负责接触网二级修（综合修）工作，采用集中修方 式组织实施。",
+          "groupRef": "sec-1",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-015",
+          "title": "第十五条",
+          "question": "第十五条",
+          "answer": "接触网运行工区、检测工区、维修工区主要职责：运行工区：负责接触网设备日常运行管理，主要是一级修（临时修）、巡视检查、单项检查、非常规检查、施工配合和应急处置等，对接触网悬挂状态检测监测装置（4C）检测数据的全面分析，对二级修（综合修）结果进行质量验收。检测工区：负责 6C 装置的运用、维护，并对6C 系统检测数据进行分析，为设备维修提供依据。维修工区：按照月度维修计划，负责接触网设备全面检查、二级修（综合修）和专项整治。",
+          "groupRef": "sec-1",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-016",
+          "title": "第十六条",
+          "question": "第十六条",
+          "answer": "接触网设备开通运行前，应按规定进行检查验收， 符合下列条件方可接管运行：（一）接触网设备经过验收具备送电开通条件。（二）危及供电安全的树木清理、35kV 以下跨越线迁改、侵限建筑物拆除均已完成，接触网设备已采取必要的防鸟措施。（三）供电段、车间及工区的房屋、水电、通讯、网络、道 路和供暖等生产、生活设施已竣工，并交付使用。（四）供电段、车间、工区开展检测、维修以及抢修工作所需的工机具、材料等配备齐全。车间、工区主要工机具配置标准见附件 2、附件3。（五）供电段应配备接触网抢修车列、绝缘子水冲洗车。运 行和维修车间（或工区）应修建车辆停留线及配套车库。停留线 具备车辆日常保养、维护、维修和随时出动抢修条件。（六）铁路局、供电段收到开通所需的竣工文件和技术资料。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 29,
+              "end": 31
+            },
+            {
+              "start": 50,
+              "end": 52
+            },
+            {
+              "start": 72,
+              "end": 76
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-017",
+          "title": "第十七条",
+          "question": "第十七条",
+          "answer": "接触网设备开通前，资产管理单位（或建设单位） 应组织设计、施工、供应商等相关单位，向供电段提供下列书面和电子版技术资料：（一）接触网竣工工程数量表。（二）接触网竣工图纸。主要包括供电分段示意图，车站、 区间接触网平面布臵图，供电线路平面布臵图，接触网装配图， 设备零件图及安装曲线，接触线磨耗换算表等。（三）工程施工记录。主要包括隐蔽工程记录，锚栓拉拔试验记录，轨面标准线记录（主要包括支柱侧面限界、外轨超高等），不同电压等级附加导线、引线、接触悬挂等线索交叉时的最小间距及对地距离等。（四）每根支柱装配图表（主要包括定位、支持装置、吊弦等）。（五）各种线索、零部件、设备安装档案（主要包括生产厂 家、批次、安装地点和安装时间等）。（六）设备、零部件、金具、器材的技术规格、合格证、出厂试验记录和试验报告、安装维护手册（使用说明书），承力索、接触线、绝缘部件及接触网零部件等抽样检验报告，电缆相关资料（主要包括电缆及附件合格证、出厂试验报告、现场试验报告、电缆清册、电缆路径图等）。（七）项目可行性研究、初步设计及其批复文件、施工设计（含变更设计）、图纸及审核意见资料。（八）设备招标技术规格书、采购的产品供应合同以及施工 单位工程质量保证合同。（九）上跨接触网电线路（主要包括上跨电线路名称、位置、电压等级、上跨线高度、产权单位及联系方式等）、跨越接触网的构筑物（主要包括构筑物名称、位臵、最近的构筑物墩距线路中 心的距离，接触网带电部分距构筑物最小距离、产权单位及联系方式等）有关资料。（十）开通前最后一次接触网几何参数静态测量数据、波形 图，动态检测波形图及检测报告。",
+          "groupRef": "sec-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-018",
+          "title": "第十八条",
+          "question": "第十八条",
+          "answer": "接触网设备投入运行前，供电段要做好运行准备工作，配齐并培训运行维修人员，组织学习有关规章制度，熟悉 即将接管的设备；配合有关部门共同做好电气化铁路安全知识的宣传教育工作。",
+          "groupRef": "sec-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-019",
+          "title": "第十九条",
+          "question": "第十九条",
+          "answer": "为保证电气化区段的可靠供电，一般不得从接触网上引接非牵引负荷。对当地车站无电源，只能利用接触网供电者，经铁路局批准可允许由车站接触网引接少量的非牵引负荷，供电段与使用单位应明确分界，各自对分管设备加强管理，认真维护保养，确保接触网的正常供电。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 16,
+              "end": 18
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-020",
+          "title": "第二十条",
+          "question": "第二十条",
+          "answer": "为保证接触网与线路的相对位臵，应在接触网支柱的线路侧或站台侧墙、隧道一侧的边墙上标出轨面标准线。在电气化铁路竣工时，由施工单位标出轨面标准线，开通前由供电、工务单位共同复查确认。有砟轨道每年对轨面标准线复 测一次，复测结果与原轨面标准线误差不得大于±30mm。特殊情况需调整轨面标准线时，由供电、工务部门共同确认，并经铁路 局批准。供电段负责轨面标准线的日常管理，保持其清晰醒目。",
+          "groupRef": "sec-2",
+          "clozeRanges": [
+            {
+              "start": 120,
+              "end": 122
+            },
+            {
+              "start": 125,
+              "end": 129
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-021",
+          "title": "第二十一条",
+          "question": "第二十一条",
+          "answer": "位于轨道侧的回流装置维修分工如下：吸上线与扼流变压器连接时，连接钣（端子）由电务段负责， 连接钣（端子）上的螺栓和吸上线由供电段负责。吸上线与钢轨相连接时，吸上线及其与钢轨连接的附件由供电段负责。供电部门作业，必要时工务、电务部门派人配合。",
+          "groupRef": "sec-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-022",
+          "title": "第二十二条",
+          "question": "第二十二条",
+          "answer": "接触网远动隔离开关维修分工如下：引入被控站的通信光缆及通信光缆配线架（盒），以被控站通信配线架（盒）的活动连接器为分界点。活动连接器（含）至通 信设备由通信段负责，活动连接器（不含）至供电设备的跳纤、 尾纤等由供电段负责。",
+          "groupRef": "sec-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-023",
+          "title": "第二十三条",
+          "question": "第二十三条",
+          "answer": "根据线路等级、专业技术力量、生产力布局、劳动力现状、设备运行状态、经济技术效益等实际情况，对部分 设备、作业项目和线路,可实施委托维修或管理。",
+          "groupRef": "sec-2",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-024",
+          "title": "第二十四条",
+          "question": "第二十四条",
+          "answer": "在接触网投入运行时，供电段应建立正常的生产秩序，制定并落实各项制度，备齐技术文件和资料，建立各项 原始记录，按时填报台账报表。供电段技术主管部门应有下列技术文件和资料：（一）国家铁路局、总公司、铁路局有关规章和制度。（二）接触网设备有关标准（企标、铁标和国标）和作业指 导书。（三）接触网零部件技术条件、试验方法及图册。（四）一杆一档管理台账和设备技术履历。（五）与相关单位设备分界协议，管内车间、工区之间设备 分界及各专业分工规定。（六）供电 LKJ 数据和设备建筑限界资料，自动过分相地面磁感应装置，分相断电标、合电标的位臵，关节式分相无电区、中性段长度，电力机车、动车组禁停标位臵资料。（七）第十七条规定的技术资料。（八）供电段有关制度、办法和措施。",
+          "groupRef": "sec-3",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-025",
+          "title": "第二十五条",
+          "question": "第二十五条",
+          "answer": "接触网车间、工区应分别备有下列技术资料：序号技术资料名称供电车间运行工区检测车间检测工区维修车间维修工区1供电分段示意图√√√√√√2管辖范围内的接触网平面布置图、装配图、安装曲线√√√√√√3接触网“一杆一档”√√√√√√4作业指导书√√√√√√5电分段、电分相结构图√√√√√√6上跨接触网电线路、构筑物有关资料√√√√√√7隔离(负荷)开关、避雷装置、绝缘器等设备安装调试、使用说明等√√√√8设备和工具试验记录√√√√√9有机绝缘部件寿命管理记录√√10接触网外部环境有关资料（防洪重点处所、周边污染源、危树等）√√√√11接触线磨耗换算表√√√√√√12轨面标准线记录√√√√13有关隐蔽工程记录√√14管内设备更新改造情况记录（包括时间、地点、更新改造内容、质量评定等）√√15供电 LKJ 数据和设备建筑限界资料√√16自动过分相地面磁感应器资料√√17接触网几何参数静态测量数据、波形图√√√√√√18接触网设备履历√√√√√√19作业门、可调用视频资料的探头位置√√√√√√",
+          "groupRef": "sec-3",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-026",
+          "title": "第二十六条",
+          "question": "第二十六条",
+          "answer": "接触网运行维护应根据环境、气候特点，针对 风、洪（雨）、雷、冰、污（雾）闪、锈蚀、鸟害、异物、危树等影响供电安全的外部环境因素，建立有效机制，减少对接触网设 备运行安全的影响。",
+          "groupRef": "sec-3",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-027",
+          "title": "第二十七条",
+          "question": "第二十七条",
+          "answer": "供电段技术主管部门、车间、工区相关人员应定期对技术资料进行检查，并不断修订完善，确保技术资料完整 准确。",
+          "groupRef": "sec-3",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-028",
+          "title": "第二十八条",
+          "question": "第二十八条",
+          "answer": "接触网使用的工器具、仪器仪表，应由具有资质的机构按规定进行检定或校准。",
+          "groupRef": "sec-3",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-029",
+          "title": "第二十九条",
+          "question": "第二十九条",
+          "answer": "接触网设备统计单位包括运营里程、正线公里、接触网延展公里、接触网换算公里。运营里程指线路起点至终点之间的距离，为起、终点公里标之差。单位：公里。正线公里指正线线路的延展长度之和。单位：公里。接触网延展公里指接触网接触导线长度之和。单位：条公里。接触网换算公里指将接触网不同设备按照系数换算为线条公里的数量总和。单位：换算条公里。换算公里数量＝∑（设备数量×换算系数）。各设备及部件的换算系数为：序号设备及部件名称单位换算系数1正、站线接触网延展公里公里1.002隧道内（含桥梁）悬挂延展公里另增公里0.303附加导线延展公里（供电线、回流线、架空地线、避雷线）公里0.20附加导线延展公里（正馈线、保护线）公里0.40附加导线延展公里（双正馈线、保护线）公里0.604高压电缆公里0.805限界门处0.156线岔（交叉）组0.12线岔（无交叉）组0.257隔离开关（手动）台0.12隔离开关（电动）台0.20隔离开关（负荷）台0.308分段、分相绝缘器台0.129避雷器台0.0510软（硬）横跨组0.1311越级变台0.1512接触网末端测试装置套0.0513中心锚结组0.1014锚段关节组0.2515补偿装置（含下锚拉线）组0.1016关节式分相（含自动过分相装置）组0.4517隔离开关远动控制系统套5.00",
+          "groupRef": "sec-3",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-030",
+          "title": "第三十条",
+          "question": "第三十条",
+          "answer": "运行接触网有变更者，应按以下规定逐级报批：（一）属下列情况之一者，由铁路局报总公司审批：1. 由于接触网变化而降低带电或停电通过超限货物列车的高度和宽度；2. 变更接触网局界。（二）属下列情况之一者，由供电段报铁路局审批：1. 变更悬挂类型；2. 变更接触线、承力索、附加导线材质和截面；3. 拆除或长期停用接触网；4. 变更绝缘水平；5. 变更接触网分段（相）位臵和开关操作方式；6. 非铁路产权专用线架设接触网的供电和开通方案；7. 改变供电方式或供电单元。",
+          "groupRef": "sec-3",
+          "clozeRanges": [
+            {
+              "start": 60,
+              "end": 62
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-031",
+          "title": "第三十一条",
+          "question": "第三十一条",
+          "answer": "接触网生产计划包括年度检测、维修计划和月度维修计划三部分。年度检测和维修计划，由供电段于前一年的 11 月底以前分别下达到车间，同时报铁路局。月度维修计划由供电段编制后下达 维修车间。鉴于各地区设备性能及运行条件不尽相同，铁路局可调整检测的项目、周期和范围，并报总公司核备。",
+          "groupRef": "sec-4",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-032",
+          "title": "第三十二条",
+          "question": "第三十二条",
+          "answer": "为保证定期检查和及时处理设备缺陷，在列车运行图中须预留接触网维修“天窗”。对较大车站（如枢纽、区段站等）和必须利用垂直“天窗”作业的区段，应根据设备状况定 期安排“天窗”停电维修。对接触网进行批量零部件更换时，天窗计划原则上应逐日连续安排。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 33,
+              "end": 35
+            },
+            {
+              "start": 53,
+              "end": 55
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-033",
+          "title": "第三十三条",
+          "question": "第三十三条",
+          "answer": "列车调度员和供电调度员要密切配合，按“天窗”时间组织接触网停电维修。如因运输需要等原因必须取消“天窗”时，应按照有关规定执行。遇有危及安全的故障或缺陷必须立即停电维修时，供电调度员应于停电前通知列车调度员，列车调度员根据供电调度员停电通知及时发布相关行车调度命令。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 6,
+              "end": 11
+            },
+            {
+              "start": 19,
+              "end": 21
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-034",
+          "title": "第三十四条",
+          "question": "第三十四条",
+          "answer": "供电段要做好检测、维修组织工作，实施周期不宜超过规定周期的 20%（按天计算）。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 30,
+              "end": 33
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-035",
+          "title": "第三十五条",
+          "question": "第三十五条",
+          "answer": "供电段各工区、各工种（包括变电、电力等）在同一停电范围、同一封锁区段内作业，应尽量安排同时进行。",
+          "groupRef": "sec-4",
+          "clozeRanges": [
+            {
+              "start": 23,
+              "end": 25
+            },
+            {
+              "start": 30,
+              "end": 32
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-036",
+          "title": "第三十六条",
+          "question": "第三十六条",
+          "answer": "为保证维修质量，接触网用料入库前，验收部门应对接触网重要零部件和线材进行检查，确认出厂合格证、检 验报告与产品一致后实施验收，向供电段提供验收报告，否则不得上线使用。",
+          "groupRef": "sec-5",
+          "clozeRanges": [
+            {
+              "start": 76,
+              "end": 78
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-037",
+          "title": "第三十七条",
+          "question": "第三十七条",
+          "answer": "更换线索、零部件、支柱、绝缘部件后，应记录所更换设备的名称、材质、型号、厂家等信息，并修订相关技 术资料。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-038",
+          "title": "第三十八条",
+          "question": "第三十八条",
+          "answer": "运行工区一级修（临时修）或单项设备检查完成后，由当日工作领导人负责检查验收，确认作业质量。维修工区进行的所有作业，运行工区应进行质量检查验收。",
+          "groupRef": "sec-5",
+          "clozeRanges": [
+            {
+              "start": 26,
+              "end": 31
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-039",
+          "title": "第三十九条",
+          "question": "第三十九条",
+          "answer": "检测车间应及时将相应区段的即时分析、定期分析以及缺陷通知单报供电段技术主管部门，由技术主管部门下 达至供电车间、维修车间；维修工作完成后，供电车间、维修车间应将缺陷反馈单反馈技术主管部门，维修记录留存备查。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-040",
+          "title": "第四十条",
+          "question": "第四十条",
+          "answer": "铁路局负责组织接触网设备更换检查验收工作。设备更换完工，经供电段验收并签认后，由铁路局组织现场检查验收。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-041",
+          "title": "第四十一条",
+          "question": "第四十一条",
+          "answer": "接触网运行、检测、维修工区应分别建立相关记录（见附件4），实现网络化管理和数据共享。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-042",
+          "title": "第四十二条",
+          "question": "第四十二条",
+          "answer": "接触网运行维修要落实记名制度。每次作业完成后应及时填写相应记录并签认。工长和车间主管人员要定期检 查各项任务完成情况并签认。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-043",
+          "title": "第四十三条",
+          "question": "第四十三条",
+          "answer": "供电段技术主管部门和车间每月、铁路局主管专业部门每季度应组织开展接触网运行质量分析，并分别编制质量分析报告。质量分析应根据接触网检测和运行过程中存在问题，对接触网质量状态进行综合诊断，找出设备在运行中出现的特殊性、普 遍性问题及质量状态变化规律，针对反映出的质量问题，制定整 治措施，纳入维修计划。质量分析报告主要内容包括：（一）检测、维修计划完成情况。（二）检测、维修及设备运行中发现的具体问题。（三）产生问题的原因分析及采取的措施。（四）接触网质量状态的变化规律和趋势。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-044",
+          "title": "第四十四条",
+          "question": "第四十四条",
+          "answer": "铁路局组织供电段定期对接触网动态运行质量进行评价，每年 10 月底前对设备整体技术状态进行质量鉴定。对季节变换、频繁发生故障等特殊情况可不定期组织质量评价。",
+          "groupRef": "sec-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-045",
+          "title": "第四十五条",
+          "question": "第四十五条",
+          "answer": "接触网设备维修成本实行预算管理。对达到寿命周期的设备更换在预算内实行项目管理。",
+          "groupRef": "sec-6",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-046",
+          "title": "第四十六条",
+          "question": "第四十六条",
+          "answer": "铁路局应根据接触网设备使用状况，科学合理安排维修费用，保证接触网设备维修工作顺利实施。",
+          "groupRef": "sec-6",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-047",
+          "title": "第四十七条",
+          "question": "第四十七条",
+          "answer": "铁路局供电处作为业务主管部门，应根据预算对成本费用预测、分析和审核。",
+          "groupRef": "sec-6",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-048",
+          "title": "第四十八条",
+          "question": "第四十八条",
+          "answer": "供电段应建立以预算管理为核心的成本核算体系，以及供电段、车间、工区预算责任考核机制，发挥主要职能科室的作用，加强成本管理，严格成本控制。",
+          "groupRef": "sec-6",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-049",
+          "title": "第四十九条",
+          "question": "第四十九条",
+          "answer": "供电段应定期召开经济活动分析会，检查成本费用情况，分析超支原因，提出整改措施；应大力开展技术革新活动，努力降低能源、材料消耗，严禁支出超预算。",
+          "groupRef": "sec-6",
+          "clozeRanges": [
+            {
+              "start": 63,
+              "end": 65
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-050",
+          "title": "第五十条",
+          "question": "第五十条",
+          "answer": "在运营普速铁路接触网线路上进行新产品试运行时，研制单位应事先提出书面申请报告，按规定权限报有关部门， 经批准并与承接试运行任务的供电段签订协议后方可实施。新产品试运行申请报告应包括下列内容：（一）产品生产及管理条件。（二）产品研制报告。（三）产品技术条件及型式试验报告。（四）安装维修及使用说明。（五）拟安装地点、试运行期限，以及试运行中需检测内容。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 72,
+              "end": 74
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-051",
+          "title": "第五十一条",
+          "question": "第五十一条",
+          "answer": "承力索、接触线试运行由总公司审批，其余设备及零部件试运行申请报告应报送供电段、资产管理单位审查， 由铁路局批准。对纳入《中国铁路总公司铁路专用产品认证采信目录》的铁路专用产品，应取得产品试用证书后方可上道试用。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 98,
+              "end": 100
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-052",
+          "title": "第五十二条",
+          "question": "第五十二条",
+          "answer": "供电段承接试运行任务后应及时组织实施。试运行期间要按规定加强监测、检查和维护，认真记录分析运行情 况。试运行期满后提交新产品试运行报告。供电段出具的试运行报告需经铁路局审批后，方能交给研制单位。未经铁路局审批的试运行报告无效。",
+          "groupRef": "sec-7",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-053",
+          "title": "第五十三条",
+          "question": "第五十三条",
+          "answer": "新产品试运行期一般不少于1年。遇有产品质量缺陷危及安全时必须立即拆除，同时做好记录并通知研制单位。",
+          "groupRef": "sec-7",
+          "clozeRanges": [
+            {
+              "start": 12,
+              "end": 14
+            },
+            {
+              "start": 28,
+              "end": 30
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-054",
+          "title": "第五十四条",
+          "question": "第五十四条",
+          "answer": "检测是指利用仪器、设备或人工等方式，对接触网进行检查测量，掌握设备质量及运行状态的过程。包含监测、静态与动态检测、检查、零部件检验四部分。检测后必须进行分析诊断，并以此作为编制维修计划的依据。监测",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 72,
+              "end": 74
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-055",
+          "title": "第五十五条",
+          "question": "第五十五条",
+          "answer": "监测是对接触网外观、零部件状态、主导电回路、绝缘状况、外部环境和弓网配合等运行状态进行监视测量的 过程，分为移动视频监测和定点监测两种方式。（一）移动视频监测。利用安装在检测车辆、机车或动车组 上的监测设备对接触网进行外观检查。主要包括接触网安全巡检装置（2C）、车载接触网运行状态检测装置（3C）、接触网悬挂状态检测监测装置（4C）。（二）定点监测。利用安装在接触网关键处所、特殊地点的 监测设备，监测列车通过时接触网或受电弓状态，接触网设备绝 缘状态、温度、位移变化，以及外部环境是否存在异常。主要包括受电弓滑板监测装置（5C）、接触网及供电设备地面监测装置（6C）。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-056",
+          "title": "第五十六条",
+          "question": "第五十六条",
+          "answer": "接触网安全巡检装置（2C） 周期：10天。主要内容：监测接触网设备有无明显脱、断、偏移及其他异常情况，有无鸟巢、危树等可能危及接触网供电的周边环境因素， 有无侵入限界、妨碍机车车辆运行的障碍等。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 17,
+              "end": 20
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-057",
+          "title": "第五十七条",
+          "question": "第五十七条",
+          "answer": "车载接触网运行状态检测装置（3C） 周期：实时或定期。主要内容：监测接触网与受电弓运行状态、接触网温度等。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-058",
+          "title": "第五十八条",
+          "question": "第五十八条",
+          "answer": "接触网悬挂状态检测监测装置（4C） 周期：6个月。主要内容：监测接触网设备零部件有无烧伤、缺失、断裂、松动及其他异常情况。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 21,
+              "end": 23
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-059",
+          "title": "第五十九条",
+          "question": "第五十九条",
+          "answer": "受电弓滑板监测装置（5C） 周期：实时或定期。主要内容：监测受电弓有无异常状态。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-060",
+          "title": "第六十条",
+          "question": "第六十条",
+          "answer": "接触网及供电设备地面监测装置（6C）（一）绝缘部件状态监测。Ⅲ、Ⅳ污秽等级区段应建立领示 点，优先采用在线实时监测装置。周期：1.在线监测装置：实时；2.其他方式监测：6 个月。主要内容：监测领示点绝缘部件附盐密度或泄漏电流。（二）主导电回路电气节点监测。优先采用在线实时监测装置。周期：1.在线监测装置：实时；2. 示温贴片监测：利用全面检查、步行巡视等方式确认；3. 利用紫外成像仪监测电缆终端或中间接头状态（有条件时）：12个月；4. 利用红外热像仪测量电气节点接触状态（有条件时）：12 个月。主要内容：监测供电线（加强线、捷接线、正馈线）接续点、电连接线夹、隔离开关设备线夹及触头、吸上线接续点、电缆终端或中间接头等有无过热现象。利用红外热像仪监测电气节点状态，应选择在被测点有持续负荷电流时进行。利用示温贴片监测电气节点状态时，示温贴片应保持清洁，粘贴位臵应能够准确反映线夹温度变化并宜于地面观察。（三）采用其他地面监测装置的周期和内容由各铁路局自定。静态与动态检测",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 84,
+              "end": 87
+            },
+            {
+              "start": 213,
+              "end": 216
+            },
+            {
+              "start": 245,
+              "end": 249
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-061",
+          "title": "第六十一条",
+          "question": "第六十一条",
+          "answer": "静态检测是指利用运行检测车辆在接触网静止状态下进行非接触式测量，或人工使用仪器、工具测量接触网技 术状态。（一）周期：6 个月。项目：1.线岔；2.自动过分相地面磁感应器。（二）周期：12 个月。项目：1.接触线几何参数（接触线拉出值、跨中偏移值、接触线高度、接触线坡度）；2. 绝缘锚段关节、关节式分相；3. 轨面标准线。（三）周期：36 个月。项目：1.非绝缘锚段关节；2.补偿装置。（四）周期：60 个月。项目：接地电阻。（五）不定期检测项目：对动态检测超限处所进行静态复核、确认。上述未明确的设备和项目，纳入检查内容。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 59,
+              "end": 62
+            },
+            {
+              "start": 92,
+              "end": 96
+            },
+            {
+              "start": 168,
+              "end": 172
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-062",
+          "title": "第六十二条",
+          "question": "第六十二条",
+          "answer": "动态检测是指利用弓网综合检测装置（1C）、车载接触网运行状态检测装置（3C）等手段，测量接触网技术状态及弓网接触取流状态。（一）弓网综合检测装置（1C） 周期：3 个月。项目：1.接触线动态拉出值、高度；2. 硬点、一跨内接触线高差；3. 弓网接触力、燃弧、接触线抬升量；4. 接触网电压。（二）车载接触网运行状态检测装置（3C） 周期：实时或定期。项目：1.接触线动态拉出值、高度、接触线的相互位臵；2. 燃弧次数、燃弧时间、燃弧率；3. 接触网温度。检查",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 80,
+              "end": 83
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-063",
+          "title": "第六十三条",
+          "question": "第六十三条",
+          "answer": "检查分为巡视检查、全面检查、单项设备检查和非常规检查。巡视检查是对接触网外观、绝缘部件状态、外部环境及电力机车、动车组取流情况进行目视检查，分为步行巡视检查和登乘 巡视检查。全面检查、单项设备检查具有检查、测量和试验等多重职能。针对无法或不易通过静态和动态检测、监测手段掌握设备及零部件运行状态的所有项目，利用天窗在接触网作业车作业平台、车梯或支柱上进行近距离检查，并进行必要的测量和试验等。全面检查是对所有设备进行检查；单项设备检查是对个别设备进行专项检查，并兼有维护保养职能。非常规检查通常在特殊情况下或根据需要进行。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 155,
+              "end": 157
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-064",
+          "title": "第六十四条",
+          "question": "第六十四条",
+          "answer": "步行巡视检查周期：对接触网安全巡检装置不易到达的专用线、联络线、 支线、车站侧线、远离线路的供电线等处所，巡视周期 1个月；对接触网安全巡检装置能够到达的线路，巡视周期 3 个月。主要内容：（一）有无侵入限界、妨碍列车运行的障碍。（二）各种线索（包括供电线、正馈线、加强线、回流线、保护线、架空地线、吸上线和软横跨线索等）、零部件、各种供电附属设施等有无烧损、松脱、偏移等情况。（三）补偿装置有无损坏，动作是否灵活。（四）绝缘部件（包括避雷器、电缆终端）有无破损和闪络。（五）吸上线及各部地线的连接是否良好。（六）支柱、拉线与基础有无破损、下陷、变形等异常。（七）限界门、安全挡板或网栅、各种标识是否齐全、完整。（八）自动过分相地面磁感应器有无缺损、破裂或丢失。（九）有无因塌方、落石、山洪水害、施工作业及其他周边 环境等危及接触网供电和行车安全的现象。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 58,
+              "end": 60
+            },
+            {
+              "start": 85,
+              "end": 88
+            },
+            {
+              "start": 369,
+              "end": 373
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-065",
+          "title": "第六十五条",
+          "question": "第六十五条",
+          "answer": "登乘巡视检查周期：需要时。主要内容：接触网状态及外部环境，有无侵入限界、妨碍列车运行的障碍，有无因异物、落石、山洪水害、施工作业及其他 周边环境等危及接触网供电和行车安全的现象。绝缘部件有无闪 络放电现象以及电力机车、动车组受电弓取流情况。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 81,
+              "end": 85
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-066",
+          "title": "第六十六条",
+          "question": "第六十六条",
+          "answer": "供电车间主任每半年对管内设备至少巡视检查1 次，供电段段长每年对管内关键设备至少巡视检查 1 次。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 20,
+              "end": 23
+            },
+            {
+              "start": 45,
+              "end": 48
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-067",
+          "title": "第六十七条",
+          "question": "第六十七条",
+          "answer": "全面检查周期：36个月。主要内容：（一）无法或不易通过监测、检测或其他检查手段掌握设备 运行状态的所有项目，如接触悬挂、定位支撑装置、支柱（含拉线）和基础、附加悬挂、接地装置、标识等螺栓是否齐全，有无松脱现象，零部件安装方式是否正确、有无裂纹、变形、烧伤， 线索有无锈蚀、散股、断股、烧伤等。（二）重点处所的附加导线对地距离及线索、引线、接触悬 挂间距测量，接触线重点磨耗测量，高压电缆绝缘测试。（三）利用接触网作业车检测受电弓检查动态包络线。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 7,
+              "end": 10
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-068",
+          "title": "第六十八条",
+          "question": "第六十八条",
+          "answer": "单项设备检查周期和项目：（一）6 个月检查 1 次的项目：1. 分段绝缘器；2. 分相绝缘器；3. 远动隔离开关及其操作机构。（二）12 个月检查 1 次的项目：1. 避雷装置（雷雨季节前，含接地电阻测量）；2. 非远动隔离开关；3. 高压电缆及附件。",
+          "groupRef": "sec-8",
+          "clozeRanges": [
+            {
+              "start": 15,
+              "end": 18
+            },
+            {
+              "start": 22,
+              "end": 25
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-069",
+          "title": "第六十九条",
+          "question": "第六十九条",
+          "answer": "非常规检查是指在特殊情况下进行的状态检查。一般用于在接触网发生跳闸、故障或出现极端天气气候条件 和灾害后，对相应接触网设备状态变化、损伤、损坏情况进行检查。非常规检查的范围和手段根据检查目的确定。零部件检验",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-070",
+          "title": "第七十条",
+          "question": "第七十条",
+          "answer": "零部件检验是指对拆卸送检的接触网零部件进行 外观检查、补充特殊试验等，确认其质量状态的过程。零部件性能下降、状态劣化，判定即将或基本达到寿命时，应进行更换。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-071",
+          "title": "第七十一条",
+          "question": "第七十一条",
+          "answer": "当接触网零部件接近预期寿命，或日常检查发现存在质量隐患、无法确认其能否在预期寿命周期内安全运行时， 应对该类批零部件进行抽样质量检验。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-072",
+          "title": "第七十二条",
+          "question": "第七十二条",
+          "answer": "对满足下列情况之一，应根据分析结果进行专项或抽样质量检验。（一）发现同一处所或部位重复发生磨损、裂纹、腐蚀、烧 损等异常现象时。（二）特殊环境（大风、严寒、沿海、潮湿、隧道、周边有严重污染源等）区段检查发现接触网零部件状态劣化，表面腐蚀 或磨损明显，需确认其是否能够继续安全使用时。（三）检测发现接触网参数与初始参数对比变化较大，经分 析确认其与连接的零部件性能关联性较大时。（四）区段内接触网零部件脱落、裂损、烧伤等故障多发时。（五）需要检验判断确认零部件运行状态或预期残余寿命时。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-073",
+          "title": "第七十三条",
+          "question": "第七十三条",
+          "answer": "零部件检验应由获得国家计量认证和实验室认 可的专业检验机构进行，并出具检验报告。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-074",
+          "title": "第七十四条",
+          "question": "第七十四条",
+          "answer": "零部件检验结果应纳入分析诊断和质量鉴定报告，作为接触网设备维修的依据。",
+          "groupRef": "sec-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-075",
+          "title": "第七十五条",
+          "question": "第七十五条",
+          "answer": "分析诊断是根据接触网检测结果，判断设备运 行状态、判定缺陷等级，为维修提供依据。分析诊断包括即时分析诊断、定期分析诊断。",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-076",
+          "title": "第七十六条",
+          "question": "第七十六条",
+          "answer": "检测监测设备报警或发生危及行车信息时，应立即进行即时分析诊断。（一）当弓网综合检测装置（1C）、车载接触网运行状态检测装置（3C）、受电弓滑板监测装置（5C）和接触网及供电设备地面监测装置（6C）等设备出现报警、异常信息时，应立即分析原因并安排处理。（二）当接触网安全巡检装置（2C）、接触网悬挂状态检测监测装置（4C）及静态检测发现严重缺陷、状态异常时，检测工区应立即分析设备缺陷对接触网运行产生的影响，报供电段技术主 管部门安排处理。",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-077",
+          "title": "第七十七条",
+          "question": "第七十七条",
+          "answer": "定期检测工作完成后，检测工区、运行工区应在下表时限内完成定期分析诊断。装置名称分析项点分析主体完成时限1C缺陷数据检测工区3 日全面分析检测工区10 日2C季节性、关键性问题检测工区1 日全面分析检测工区3 日3C缺陷数据检测工区3 日全面分析检测工区10 日4C季节性、关键性问题检测工区3 日全面分析运行工区20 日5C、6C全面分析检测工区1 日",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-078",
+          "title": "第七十八条",
+          "question": "第七十八条",
+          "answer": "当检查和人工静态检测发现设备缺陷时，由发现工区分析并纳入维修处理。当零部件检验发现质量缺陷，供电段技术主管部门应立即分析零部件质量缺陷对接触网运行产生的影响，并安排修理。当发生跳闸、中断供电、打碰受电弓等异常情况时，供电段技术主管部门应立即组织对该区段检测资料进行分析诊断，查找 原因并修理。",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-079",
+          "title": "第七十九条",
+          "question": "第七十九条",
+          "answer": "根据检测结果，对设备的运行状态用标准值、 警示值和限界值三种量值来界定。标准值为标准状态目标值，一般根据设计值确定。警示值为运行状态提示值，一般根据设备技术条件允许偏差确定。限界值为运行状态安全临界值，一般根据计算或运行实践确定。标准状态是设备最佳运行状态，一般根据施工允许偏差确定。",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-080",
+          "title": "第八十条",
+          "question": "第八十条",
+          "answer": "根据设备运行状态值，设备缺陷分为两级。（一）静态设备缺陷等级划分一级缺陷：达到或超出限界值。二级缺陷：达到或超出警示值且在限界值以内。（二）动态检测缺陷等级划分见附件 5。",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-081",
+          "title": "第八十一条",
+          "question": "第八十一条",
+          "answer": "供电段要加强分析诊断人员的培养，定期组织培训，以保证分析诊断的质量。",
+          "groupRef": "sec-9",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-082",
+          "title": "第八十二条",
+          "question": "第八十二条",
+          "answer": "一级修（临时修）是为了使设备状态保持在限界值以内，对导致接触网功能障碍的缺陷、故障立即投入、无事 先计划的临时性维修。主要包括一级缺陷的临时性修理、危及接触网供电周边环境因素处理、导致接触网功能障碍的故障修复（必要时采取降弓、限速、封锁等处置措施）。",
+          "groupRef": "ch-5",
+          "clozeRanges": [
+            {
+              "start": 116,
+              "end": 118
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-083",
+          "title": "第八十三条",
+          "question": "第八十三条",
+          "answer": "二级修（综合修）是为了使设备状态保持在警示值以内，对定期检测发现缺陷有组织、有计划的维修，以及设备全面维护保养。主要包括二级缺陷集中修理和设备全面维护保 养（必要的防腐和注油等）。二级修（综合修）可结合全面检查进行，或根据缺陷情况有计划地安排。",
+          "groupRef": "ch-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-084",
+          "title": "第八十四条",
+          "question": "第八十四条",
+          "answer": "各铁路局根据管内设备情况，对运行速度低、列车对数少的低等级铁路（由各路局自定），可只实施一级修。",
+          "groupRef": "ch-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-085",
+          "title": "第八十五条",
+          "question": "第八十五条",
+          "answer": "对运行年限达到寿命周期且评估后不能满足质量要求，或运行状态不能满足要求的设备、零部件应进行更换。 部分设备寿命周期可参照下表序号设备名称周期1分相绝缘器5-8 年2分段绝缘器5-8 年3地面磁感应器5-8 年4整体吊弦10-12 年5常动隔离开关10-12 年6避雷器10-12 年7滑轮补偿装置10-12 年8复合绝缘子10-12 年",
+          "groupRef": "ch-5",
+          "clozeRanges": [
+            {
+              "start": 78,
+              "end": 81
+            },
+            {
+              "start": 89,
+              "end": 92
+            },
+            {
+              "start": 101,
+              "end": 104
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-086",
+          "title": "第八十六条",
+          "question": "第八十六条",
+          "answer": "接触网整体设备寿命周期一般为20-25年。鉴于各条线、各地区接触网设备性能和运行条件不同，各铁路局应根据线路运行速度、运行环境等实际情况，组织进行质量状态评估， 达到质量要求的，可适当延长接触网设备的寿命周期。",
+          "groupRef": "ch-5",
+          "clozeRanges": [
+            {
+              "start": 17,
+              "end": 20
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-087",
+          "title": "第八十七条",
+          "question": "第八十七条",
+          "answer": "某一区段接触网设备运行年限达到寿命周期且评估后不能满足质量要求，或供电能力、供电质量不能满足运能运量及线路等级要求时，对接触网整体设备进行更换。一般情况下零部件（包括附加导线的金具）应随设备本体同 时更新。特殊情况的零部件、支柱、吊柱等，经铁路局组织鉴定 确认残余使用寿命期后可以不更换。",
+          "groupRef": "ch-5",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-088",
+          "title": "第八十八条",
+          "question": "第八十八条",
+          "answer": "供电段每年应对接触网线路周围 2公里以内的所有污染源进行调查，确定污秽等级，明确绝缘部件监测监控及 清扫维护要求。绝缘部件清扫周期如下：（一）Ⅰ、Ⅱ级污秽等级区段：3 年。（二）Ⅲ级及以上污秽等级区段：1 年。（三）分段、分相绝缘器：6 个月。特殊处所应缩短周期，适时安排清扫。潮湿隧道的绝缘部件参照Ⅲ级及以上污秽等级管理。",
+          "groupRef": "ch-5",
+          "clozeRanges": [
+            {
+              "start": 82,
+              "end": 85
+            },
+            {
+              "start": 101,
+              "end": 104
+            },
+            {
+              "start": 117,
+              "end": 120
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-089",
+          "title": "第八十九条",
+          "question": "第八十九条",
+          "answer": "质量评价是通过对接触网动态几何参数、接触线平顺性参数、弓网受流性能参数等进行综合分析，掌握设备动 态运行功能。",
+          "groupRef": "sec-10",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-090",
+          "title": "第九十条",
+          "question": "第九十条",
+          "answer": "质量评价一般以正线公里为单元，根据每公里接触网扣分数进行评价。质量评价等级分为优良、合格、不合格三种。具体评价标准见附件5。总扣分 t＜10 为优良，10≤t＜40 为合格，t≥40 为不合格。",
+          "groupRef": "sec-10",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-091",
+          "title": "第九十一条",
+          "question": "第九十一条",
+          "answer": "区段质量评价根据区段内每公里接触网评价结果确定，优良、合格、不合格公里数为相同质量等级公里数之和。优良率、合格率、不合格率分别按下列公式计算：合格率=1-不合格率",
+          "groupRef": "sec-10",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-092",
+          "title": "第九十二条",
+          "question": "第九十二条",
+          "answer": "质量鉴定主要是通过静态方式对接触网几何参数、设备及零部件状态进行综合统计分析，掌握设备整体技术状态。",
+          "groupRef": "sec-11",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-093",
+          "title": "第九十三条",
+          "question": "第九十三条",
+          "answer": "质量鉴定可采用静态检测、接触网悬挂状态监测检测图像分析、人工检查的方式，按单项设备和整体设备分别 进行。接触悬挂、附加导线以条公里为单位，隔离（负荷）开关、避雷器等以台为单位，线岔、绝缘器、关节式分相等以组为单位， 整体设备以换算条公里为单位。质量鉴定以跨距为鉴定单元。若在被鉴定的跨距内有一处不合格，即视为该跨距不合格（在悬挂点及定位点处，跨距长度按 相邻跨距的平均值计算）。对一个锚段的接触线、承力索、附加导线等，当接头及补强数量达到或超出限界值后，该锚段即视为不合格设备。整根高压 电缆有一项不合格的，即视该根电缆为不合格设备。",
+          "groupRef": "sec-11",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-094",
+          "title": "第九十四条",
+          "question": "第九十四条",
+          "answer": "质量鉴定等级分为三种（一）优良：绝缘部件（含空气绝缘间隙）、接触线几何参数和主导电回路的设备状态未超过警示值者。（二）合格：设备状态未超过限界值者。（三）不合格：设备状态达到或超过限界值者。优良率、合格率、不合格率分别按下列公式计算：",
+          "groupRef": "sec-11",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-095",
+          "title": "第九十五条",
+          "question": "第九十五条",
+          "answer": "质量鉴定结果应详细记录，并作为当年设备质量运行状态填入接触网设备履历。供电段要针对鉴定存在的问题进行分析总结，提出整改措施并组织实施。对鉴定不合格的设备按照责任进行考核。",
+          "groupRef": "sec-11",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-096",
+          "title": "第九十六条",
+          "question": "第九十六条",
+          "answer": "质量鉴定范围应包括所有接触网设备。但下列设备可不作鉴定：（一）已封存的设备。（二）本年度新（改）建或已列入当年更新改造计划的设备。对本年度新（改）建或更新改造设备的质量状况，可按工程竣工验收质量评定结果统计。",
+          "groupRef": "sec-11",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-097",
+          "title": "第九十七条",
+          "question": "第九十七条",
+          "answer": "质量鉴定发现缺陷在鉴定期间已处理的，可按处理后的质量状态进行评定。",
+          "groupRef": "sec-11",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-098",
+          "title": "第九十八条",
+          "question": "第九十八条",
+          "answer": "接触网系统整体技术标准（一）接触网系统满足设计的速度目标值。（二）接触网应满足系统载流量的需要。（三）接触网在自然环境中应满足系统可靠性、安全性要求， 有足够的机械、电气强度和安全性能。任何条件下安全系数至少满足附件 6 的规定。（四）各部位螺栓紧固力矩符合零部件规定要求。",
+          "groupRef": "ch-7",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-099",
+          "title": "第九十九条",
+          "question": "第九十九条",
+          "answer": "接触网与受电弓在接触点载流量、材质、几何参数、动态性能等方面相匹配，接口条件满足国标和铁标相关规定。第一〇〇条本规则是基于最大长度为1950mm的受电弓弓头制定。受电弓弓头外形轮廓见附件7.1。第一〇一条 受电弓动态包络线是指运行中的受电弓在最大抬升及摆动时可能达到的最大轮廓线。接触网任何设备不得侵入 动态包络线范围内。受电弓动态包络线示意图见附件7.2。受电弓动态包络线应符合下列规定：160km/h 及以下区段，受电弓动态抬升量120mm，左右摆动量250mm。160km/h 以上区段，受电弓动态抬升量120mm，左右摆动量直线250mm，曲线300mm。第一〇二条 接触网一般应采用全补偿链形悬挂。采用简单悬挂时应适当增加接触线的张力，同时明确允许通过的列车速度。采用刚性悬挂时，电力机车（动车组）的运行速度不宜超过120km/h。第一〇三条 正线接触网的综合张力和正线接触线的张力不应低于下列数值：区段内列车运行速度（km/h）接触网综合张力（kN）接触线张力（kN）v≤1202510120＜v≤1602813160＜v≤2003015第一〇四条 站线接触线、承力索的标称截面、材质、张力宜与正线一致。第一〇五条 锚段长度不宜超过1600m，最大跨距不得超过65m，对山口、谷口、高路堤和桥梁等风口范围内的跨距，应按设计标准选用值缩小5～10m，且最大跨距不宜超过50m。第一〇六条 合理布臵电分段，对较大的车站应分场、分束供电，对机务（折返）段、车辆段应保证不同径路的接触网能单独停电维修。在车站一端宜设电分段锚段关节，装设隔离开关，纳入远动控制并视频监控。承力索与接触线第一〇七条 正线承力索和接触线宜采用恒张力架设。接触线架设张力应根据线材材质、额定张力等因素选取，且不应小于 线盘绕线张力，架设张力偏差不得大于8%。承力索和接触线架设后，应采取超拉或其他措施消除新线蠕变引起的初伸长。超拉完毕后方可进行悬挂安装。第一〇八条承力索（一）承力索宜采用铜合金材质，容许载流量符合运能需要。（二）半补偿链形悬挂承力索的张力和弛度符合安装曲线， 允许偏差 15%。（三）承力索位臵标准值：直线区段，半斜链型悬挂承力索位于线路中心的正上方，直链型悬挂承力索位于接触线正上方。曲线区段，承力索与接触线之间的连线垂直于轨面连线，承力索不得偏向曲线外侧。标准状态：标准值±50mm。警示值：标准值±150mm。限界值：标准值±200mm。（四）承力索磨耗及损伤1. 承力索损伤后不能满足该线通过的最大电流时，若系局部损伤，可以加电气补强线，若系普遍损伤则应更换。2. 承力索损伤后不能满足规定的机械强度安全系数时，若系局部损伤，可以加补强线或切除损坏部分重新接续，若系普遍损伤 则应更换。3. 承力索用钢芯铝绞线或铝包钢绞线时，其钢芯若断股，须切断重新接续并用电连接沟通。4. 承力索在悬吊滑轮处应转动灵活、无卡滞，悬吊滑轮与线索相匹配。5. 承力索在承力索座、悬吊滑轮等处悬吊固定时，应加装与承力索材质匹配的预绞丝护线条。标准值：无损伤。 标准状态：无损伤。警示值：无散股、损伤 3 股。限界值：断股。（五）一个锚段内，承力索接头和断股补强的总数量应符合 以下规定（不包括分段、分相及下锚接头）。标准值：0 处。标准状态：0 处。警示值：3 处。限界值：4 处。承力索的接头距悬挂点应不小于 2m，同一跨距内不允许有两处接头。第一〇九条接触线（一）接触线应采用铜合金材质，容许载流量符合运能需要。（二）半补偿链形悬挂和简单悬挂接触线的张力和弛度符合 安装曲线，允许偏差为15%。（三）接触线拉出值（含最大风偏时跨中偏移值）标准值：设计值。标准状态：标准值±30mm。警示值：400mm。限界值：450mm。（四）接触线高度标准值：设计值。标准状态：标准值±30mm。警示值：标准值±100mm。限界值：标准值±200mm；上限 6500mm，下限为任何情况不低于该区段允许的最低值。为保证电力机车（动车组）的良好取流，应尽量减少接触线 高度的变化。车站和区间的接触线高度宜取一致。当隧道间距不大于 1000m 时，隧道内、外的接触线可取同一高度。（五）接触线坡度（工作支） 标准值：设计值。标准状态：同标准值。警示值：160km/h 区段 3.3‰；120km/h 区段 4‰。限界值：160km/h 区段4‰；120km/h 区段 5‰。在变坡区段的始末跨，接触线坡度变化不宜大于变坡区段最大坡度之半。（六）接触线偏角（水平面内改变方向）标准值：设计值。标准状态：标准值±1°且≤4°。警示值：正线 8°；站线 10°。限界值：同警示值。（七）接触线局部磨耗、变形及损伤1. 接触线磨耗及损伤（1） 接触线磨耗和损伤后不能满足该线通过的最大电流时， 若系局部磨耗和损伤，可以加电气补强线，若系普遍磨耗和损伤则应更换。（2） 接触线磨耗和损伤后不能满足规定的机械强度安全系数时，若系局部磨耗和损伤，可以加补强线或切除损坏部分重新接续，若系普遍磨耗和损伤则应更换。（3） 接触线接头、补强处过渡平滑。该处接触线高度不应低于相邻吊弦点，允许高于相邻吊弦点 0—10mm，必要时加装吊弦。标准值：无损伤。 标准状态：无损伤。警示值：磨损面积 15%。限界值：磨损面积 20%。2. 接触线扭面角度标准值：0°。标准状态：5°。警示值：15°。限界值：20°。3. 接触线与平直度检测尺之间的间隙不大于0.2mm/m。（八）一个锚段内接触线接头、补强的总数量应符合以下规定（不包括分段、分相及下锚接头），接头距悬挂点应不小于2m，同一跨距内不允许有两处接头。标准值：0处。标准状态：同标准值。警示值：2处。限界值：4处。（九）接触线硬点、弓网接触力的技术标准参照附件 5。吊弦（索）",
+          "groupRef": "ch-7",
+          "clozeRanges": [
+            {
+              "start": 66,
+              "end": 72
+            },
+            {
+              "start": 195,
+              "end": 202
+            },
+            {
+              "start": 217,
+              "end": 222
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-100",
+          "title": "第一百条",
+          "question": "第一百条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-101",
+          "title": "第一百零一条",
+          "question": "第一百零一条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-102",
+          "title": "第一百零二条",
+          "question": "第一百零二条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-103",
+          "title": "第一百零三条",
+          "question": "第一百零三条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-104",
+          "title": "第一百零四条",
+          "question": "第一百零四条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-105",
+          "title": "第一百零五条",
+          "question": "第一百零五条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-106",
+          "title": "第一百零六条",
+          "question": "第一百零六条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-107",
+          "title": "第一百零七条",
+          "question": "第一百零七条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-108",
+          "title": "第一百零八条",
+          "question": "第一百零八条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-109",
+          "title": "第一百零九条",
+          "question": "第一百零九条",
+          "answer": "（本条在本公开资料中为表格或图示，未以文本形式收录，请以《普速铁路接触网运行维修规则》官方文本为准。）",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-110",
+          "title": "第一百一十条",
+          "question": "第一百一十条",
+          "answer": "吊弦吊弦分环节吊弦和整体吊弦，优先采用整体吊弦。（一）吊弦偏移标准值：在无偏移温度时处于铅垂状态。当温度变化且承力索、接触线采用不同材质时，吊弦顺线路方向偏移符合安装曲线 要求。标准状态：同标准值。警示值：不大于吊弦长度的 1/4。限界值：不大于吊弦长度的 1/3。（二）吊弦状态吊弦的长度要能适应在极限温度范围内接触线的伸缩和弛度的变化，否则应采用滑动吊弦。环节吊弦：至少应由两节组成，每节的长度以不超过 600mm为宜。吊弦回头应均匀迂回，长度为 150～180mm。吊弦环直径应为其线径的5-10 倍。吊弦磨耗的面积不得超过原面积的 50%。整体吊弦：预制长度应与计算长度相等，偏差应不大于±2mm，外观无断股、烧伤或其他不良状态。吊弦线夹在直线处应保持铅垂状态，曲线处应垂直于接触线工作面。曲线处接触线吊弦线夹螺栓应穿向曲线外侧。（三）吊弦间距 标准值：设计值。标准状态：标准值±100mm。警示值：12m。限界值：15m。（四）两相邻吊弦点接触线高差标准值：0。标准状态：10mm。警示值：30mm。限界值：50mm。（五）整体吊弦损伤标准值：无损伤。 标准状态：无损伤。警示值：断 3根单丝。限界值：断 7根单丝。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 204,
+              "end": 209
+            },
+            {
+              "start": 230,
+              "end": 235
+            },
+            {
+              "start": 270,
+              "end": 273
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-111",
+          "title": "第一百一十一条",
+          "question": "第一百一十一条",
+          "answer": "弹性吊索和简单悬挂吊索（一）吊索须用绞线制成并保持一定的张力，不得松弛。（二）在无偏移温度时，吊索在悬挂点两端的长度应相等， 允许相差不超过 400mm。（三）吊索不得有散股、断股（丝）、接头、补强、硬弯。（四）弹性吊索两端与承力索的连接符合设计规定。（五）简单悬挂吊索应与悬吊滑轮材质一致，与接触线的连 接符合设计规定。锚段关节及关节式分相",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 31,
+              "end": 33
+            },
+            {
+              "start": 71,
+              "end": 76
+            },
+            {
+              "start": 82,
+              "end": 84
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-112",
+          "title": "第一百一十二条",
+          "question": "第一百一十二条",
+          "answer": "绝缘锚段关节及关节式分相（一）转换柱处两悬挂垂直距离、水平距离标准值：设计值。标准状态：标准值±20mm。警示值：标准值±30mm。限界值：标准值±50mm。（二）中心柱处两悬挂垂直距离、水平距离1. 接触线（承力索）垂直距离标准值：等高（设计值）。标准状态：20mm（标准值±20mm）。警示值：20mm（标准值±30mm）。限界值：30mm（标准值±50mm）。2. 接触线（承力索）水平距离：同转换柱。3. 中心柱处接触线等高点接触线高度不应低于相邻工作支吊弦点，允许高于相邻吊弦点 0～10mm。五跨锚段关节中间跨为过渡跨，接触线等高点（屋脊处）宜 在过渡跨跨中，高度比相邻定位点工作支接触线抬高0～40mm。（三）两接触悬挂接触线工作支过渡处调整符合运行要求（四）转换柱处绝缘子串距悬挂点的距离符合设计要求，允许偏差±50mm。承力索、接触线两绝缘子串上下应对齐，允许偏差±100mm。（五）任何情况下，两接触悬挂及定位支撑装置带电体各部分应满足空气绝缘间隙要求。锚段关节内的定位支撑、吊弦载流环、斜拉线等不得减小空气绝缘间隙。（六）关节式分相中性区和无电区长度符合设计要求。（七）绝缘锚段关节处隔离开关宜安装在开口侧。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 48,
+              "end": 52
+            },
+            {
+              "start": 61,
+              "end": 65
+            },
+            {
+              "start": 74,
+              "end": 78
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-113",
+          "title": "第一百一十三条",
+          "question": "第一百一十三条",
+          "answer": "非绝缘锚段关节（一）设计极限温度下，两悬挂各部分（包括零部件）之间 的距离应保持 50mm以上。（二）转换柱处两接触线水平距离标准值：设计值。标准状态：标准值±20mm。警示值：标准值±50mm。限界值：标准值±100mm。（三）转换柱处两接触线垂直距离标准值：设计值。标准状态：标准值±20mm。警示值：标准值±30mm。限界值：标准值±50mm。（四）中心柱处两接触线水平距离同转换柱处；中心柱处两接触线距轨面等高，允许偏差±20mm。两接触悬挂接触线工作支过渡处接触线调整符合运行要求。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 41,
+              "end": 45
+            },
+            {
+              "start": 80,
+              "end": 84
+            },
+            {
+              "start": 93,
+              "end": 97
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-114",
+          "title": "第一百一十四条",
+          "question": "第一百一十四条",
+          "answer": "锚支接触线在其垂直投影与线路钢轨交叉处，应高于工作支接触线 300mm 以上，并持续抬升至下锚处。下锚角钢安装高度应符合线索延伸下锚抬升的需要。中心锚结",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 30,
+              "end": 35
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-115",
+          "title": "第一百一十五条",
+          "question": "第一百一十五条",
+          "answer": "中心锚结按其作用分为防断和防窜两种形式。设置位置满足其两边接触悬挂的补偿条件基本相等。",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-116",
+          "title": "第一百一十六条",
+          "question": "第一百一十六条",
+          "answer": "防断中心锚结（一）中心锚结安装位置、形式、采用的线材及连接件规格、型号应符合设计要求。（二）承力索中心锚结绳1. 中心锚结绳范围内承力索不得有接头和补强。2. 中心锚结绳、固定线夹应与承力索材质匹配，其设置位臵符合设计要求，承力索中心锚结线夹辅助绳外露长度不小于 50mm。3. 中心锚结绳弛度应等于或略高于该处承力索弛度，承力索中心锚结绳在其垂直投影与线路钢轨交叉处，应高于接触线 300mm 以上。4. 中心锚结绳的张力符合设计要求。（三）接触线中心锚结绳1. 中心锚结所在的跨距内接触线不得有接头和补强。2. 中心锚结绳范围内不得安装吊弦和电连接。两端距相邻的吊弦或电连接距离不得小于500mm。3. 中心锚结绳处于受力状态，不得触及弹性吊索，不得改变相邻吊弦受力和接触线高度。4. 中心锚结绳两端与承力索固定线夹的设置和间距符合设计要求。接触线侧锚结绳压接后回头外露长度不小于20mm。（四）接触线中心锚结线夹1.中心锚结线夹应安装牢固，在直线上保持铅垂状态，在曲线上与接触线的倾斜度一致。2.中心锚结线夹处接触线高度与相邻吊弦处接触线高度应相 等，允许偏差 0～20mm。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 132,
+              "end": 136
+            },
+            {
+              "start": 192,
+              "end": 197
+            },
+            {
+              "start": 295,
+              "end": 300
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-117",
+          "title": "第一百一十七条",
+          "question": "第一百一十七条",
+          "answer": "防窜中心锚结（一）防窜绳两端固定线夹的设置和间距符合设计要求。（二）接触线中心锚结绳与防断式相同。线岔",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-118",
+          "title": "第一百一十八条",
+          "question": "第一百一十八条",
+          "answer": "由正线与侧线组成的交叉线岔，正线接触线位于侧线接触线的下方；由侧线和侧线组成的交叉线岔，距中 心锚结较近的接触线位于下方。",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-119",
+          "title": "第一百一十九条",
+          "question": "第一百一十九条",
+          "answer": "单开、对称（双开）道岔的交叉线岔（一）道岔定位支柱位置应符合设计。（二）线岔交叉点两侧定位点拉出值满足设计要求，并应保 证两接触线交叉点位于规定范围内，任何情况下线岔定位拉出值 不大于 450mm。（三）交叉点位臵标准值：横向距两线路任一线路中心不大于 350mm，纵向距道岔定位大于 2.5m。标准状态：交叉点位于道岔导曲线两内轨距735～1050mm 范围的横向中间位臵。允许偏差±50mm。警示值：同标准状态。限界值：交叉点位于道岔导曲线两内轨距 630～1085mm 范围的横向中间位臵。允许偏差±50mm。（四）两接触线高差标准值：当两支接触线均为工作支时，两线相距 500mm、800mm 处，正线线岔的侧线接触线比正线接触线高20mm，侧线线岔两接触线等高；当一支为非工作支时，距线路中心 800mm 处， 非工作支接触线比工作支接触线抬高 80mm，并向下锚方向均匀抬升。标准状态：当两支接触线均为工作支时，两线相距 500mm、800mm处，正线线岔侧线接触线比正线接触线高 15～25mm，侧线线岔两接触线高差不大于 20mm；当一支为非工作支时，其距线路中心 800mm 处，非工作支接触线比工作支接触线抬高 60～90mm，并向下锚方向均匀抬升。警示值：同标准状态。限界值：当两支接触线均为工作支时，两线相距 500mm、800mm处，正线线岔侧线接触线比正线接触线高 10～30mm，侧线线岔两接触线高差不大于 30mm；当一支为非工作支时，其距线路中心 800mm 处，非工作支接触线比工作支接触线抬高 50～100mm，并向下锚方向均匀抬升。（五）限制管限制管长度符合设计要求，安装牢固，并使两接触线有一定的活动间隙，保证接触线自由伸缩。（六）始触区线岔两工作支中，任一工作支的垂直投影距另一股道线路中 心 600～1050mm 的范围内，不得安装任何线夹。（七）道岔定位器支座、软横跨定位立柱不得侵入本线及邻 线受电弓动态包络线。（八）道岔开口方向、道岔定位后的第一个悬挂点设在线间 距大于等于 1220mm处，并应保证两线接触悬挂的任一接触线分别与相邻线路中心的距离不小于1220mm。（九）当非工作支下锚偏角大于 10°时，非工作支应延长一跨并适当抬高后下锚。（十）两支承力索交叉处，垂直间距不应小于 60mm。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 93,
+              "end": 98
+            },
+            {
+              "start": 127,
+              "end": 132
+            },
+            {
+              "start": 143,
+              "end": 147
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-120",
+          "title": "第一百二十条",
+          "question": "第一百二十条",
+          "answer": "复式交分和交叉渡线道岔的交叉线岔（一）复式交分道岔两接触线相交于中轴支距中点；交叉渡 线道岔两接触线相交于两渡线中心线交点处。标准值：0 mm。标准状态：±50mm。警示值：±100mm。限界值：±150mm。（二）两接触线高差、限制管和始触区等，同单开道岔的线 岔要求。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 67,
+              "end": 71
+            },
+            {
+              "start": 78,
+              "end": 82
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-121",
+          "title": "第一百二十一条",
+          "question": "第一百二十一条",
+          "answer": "无交叉线岔（一）岔心两端的定位柱距岔心距离符合设计规定。（二）岔区腕臂顺线路偏移应符合设计要求，允许偏差±20mm。（三）两承力索垂直间距不应小于 60mm。（四）道岔柱处接触线高度应符合设计要求，两接触线之间 的距离、任一接触线距离另一线路中心的距离应符合设计要求。 任何情况下工作支拉出值不大于450mm。（五）正线接触线距侧线线路中心，侧线接触线距正线线路 中心水平投影 600～1050mm范围为始触区。始触区不得安装除吊弦线夹以外的任何线夹类金具。（六）对于 38 号及以上道岔，在正线接触线距侧线线路中心、侧线接触线距正线线路中心水平投影大于 850mm 处，各增设一根吊弦，接触线吊弦线夹螺栓从两接触线间向外穿。（七）对于带辅助悬挂的无交叉线岔，三支接触线的拉出值、定位点的抬升符合设计要求；电力机车（动车组）在不同径路运行时受电弓的动态包络线应符合要求。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 53,
+              "end": 57
+            },
+            {
+              "start": 74,
+              "end": 78
+            },
+            {
+              "start": 149,
+              "end": 154
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-122",
+          "title": "第一百二十二条",
+          "question": "第一百二十二条",
+          "answer": "交叉吊弦（一）交叉吊弦应安装在正线接触线距侧线线路中心线、侧线接触线距正线线路中心线水平投影 550～600mm 的范围内，两交叉吊弦间距一般为 2m。交叉吊弦与其他吊弦间距（始触区反侧） 不大于 6～8m。（二）交叉吊弦的安装顺序应保证在受电弓从道岔开口方向进入时，先经过侧线承力索与正线接触线间的吊弦。（三）交叉吊弦的承力索端采用滑动吊弦线夹时，绝缘垫块 应安装正确，保证滑动灵活；交叉吊弦接触线端的吊弦线夹螺栓 及载流环应朝向远离另一支接触线的方向，线夹倾斜角最大不得超过 15°。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 51,
+              "end": 56
+            },
+            {
+              "start": 73,
+              "end": 75
+            },
+            {
+              "start": 101,
+              "end": 103
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-123",
+          "title": "第一百二十三条",
+          "question": "第一百二十三条",
+          "answer": "线岔的编号应以其所在的道岔编号命名。电连接",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-124",
+          "title": "第一百二十四条",
+          "question": "第一百二十四条",
+          "answer": "在锚段关节、线岔、链形悬挂与简单悬挂的衔接处、加强线（载流承力索）的终端、车站电力机车（动车 组）经常起动处的股道之间等处所，应装设电连接。电连接位臵和数量符合设计要求， 安装位臵允许偏差±500mm 。交叉跨越线索间距不足 200mm 的处所应加装等位线。等位线及其连接线夹应与被连接线索材质匹配，截面积不小于 10mm2。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 95,
+              "end": 100
+            },
+            {
+              "start": 113,
+              "end": 118
+            },
+            {
+              "start": 157,
+              "end": 161
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-125",
+          "title": "第一百二十五条",
+          "question": "第一百二十五条",
+          "answer": "电连接线及线夹（一）电连接线1. 承力索、接触线间距≤1000mm时采用“C”型连接方式； 间距＞1000mm时采用“S”型连接。其裕度满足接触线、承力索因温度变化伸缩的要求。2. 电连接线均要用多股软铜线做成，其额定载流量不小于被连接的接触悬挂、供电线的额定载流量，且不得有接头。3. 对于压接式电连接，电连接线不应有压伤和断股现象；对于并接式电连接，电连接线端头外露 10～20mm。（二）电连接线夹1. 电连接线夹的材质和规格须与被连接线索相适应，宜采用压接型式。2. 电连接线夹与接触线、承力索、供电线之间连接牢固，线夹内无杂物。3. 接触线电连接线夹在直线处应处于铅垂状态，在曲线处应与接触线的倾斜度一致。4. 工作支接触线电连接线夹处接触线高度与最近相邻吊弦点高度相等，允许偏差 0～10mm。5. 压接式接触线电连接线夹与线槽契合的 U形螺纹卡子应平行压接于线槽内，不得跳出接触线线槽。U形螺纹卡子应保证卡子插入后，另一端露头 1～3mm。（三）电连接线夹与线索接触面均应涂导电脂。补偿装置",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 27,
+              "end": 33
+            },
+            {
+              "start": 49,
+              "end": 55
+            },
+            {
+              "start": 189,
+              "end": 193
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-126",
+          "title": "第一百二十六条",
+          "question": "第一百二十六条",
+          "answer": "滑轮、棘轮补偿装置（一）a 值、b 值标准值：设计值。标准状态：标准值±100mm。警示值：标准值±200mm。限界值：任何情况下不小于 200mm。（二）坠砣及坠砣限制架1. 坠砣宜采用铁质或高密度复合坠砣。2. 坠砣块应完整，自上而下编号且叠码整齐，其缺口相互错开180°。坠砣串的重量（包括坠砣杆的重量）符合规定，整串重量偏差小于 2%。3. 限制架的安装位置应满足坠砣升降变化要求。山谷口、高路堤（一般指高出自然地面5m）、高架桥等“风口”地段，宜采用防风型坠砣限制架。（三）补偿绳1. 补偿绳不得有散股、断股、接头现象，且不得扭绞、与其他部件、线索相摩擦。2. 棘轮装置大、小轮缠绕补偿绳符合要求。3. 优先采用柔韧性好、抗疲劳强的补偿绳。（四）滑轮补偿装置1. 滑轮补偿装置安装正确，本体无裂纹、变形，转动灵活无卡滞（人力用手托动坠砣能上下自由移动）。2. 对需要加注润滑油的补偿滑轮，应按产品规定的期限加注润滑油，没有规定者至少 3 年一次。3. 下锚角钢安装水平。定滑轮应保持铅垂状态，动滑轮偏转角度不得大于 45°。4. 同一补偿装置的两补偿滑轮的间距，任何情况下不小于500mm。5. 优先采用大直径滑轮补偿装置。（五）棘轮补偿装置1. 采用不防断式中心锚结或下锚位于桥梁上时，宜选用棘轮补偿装置。2. 棘轮补偿装置安装正确，棘轮本体无裂纹、变形，转动灵活无卡滞（人力用手托动坠砣能上下自由移动）。3. 对需要加注润滑油的棘轮补偿滑轮，应按产品规定的期限加注润滑油，没有规定者至少 3年一次。4. 制动装置作用良好，制动卡块到大轮轮齿间的距离符合设计要求。5. 平衡轮与棘轮的间距不小于500mm。6. 棘轮大小轮转动灵活，轮槽上下偏斜不得大于5mm。（六）承力索、接触线两下锚绝缘子串应对齐，允许偏差为±100mm。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 36,
+              "end": 41
+            },
+            {
+              "start": 50,
+              "end": 55
+            },
+            {
+              "start": 69,
+              "end": 74
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-127",
+          "title": "第一百二十七条",
+          "question": "第一百二十七条",
+          "answer": "弹簧补偿装置（一）弹簧补偿装置刻度牌与环境温度相对应，补偿绳伸缩 长度符合设计要求。（二）弹簧补偿器本体安装牢固，位置符合设计要求。本体 无裂纹、变形，与下锚方向在同一直线上。（三）补偿绳位于渐开线轮槽正中，不得偏磨，不得有松股、断股和接头。（四）弹簧补偿装置各零部件安装正确。",
+          "groupRef": "sec-12",
+          "clozeRanges": [
+            {
+              "start": 104,
+              "end": 106
+            },
+            {
+              "start": 109,
+              "end": 111
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-128",
+          "title": "第一百二十八条",
+          "question": "第一百二十八条",
+          "answer": "液压等其他结构形式补偿装置，其技术状态符合设计要求。",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-129",
+          "title": "第一百二十九条",
+          "question": "第一百二十九条",
+          "answer": "同一锚段两端，补偿装置型号应保持一致。",
+          "groupRef": "sec-12",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-130",
+          "title": "第一百三十条",
+          "question": "第一百三十条",
+          "answer": "软横跨（一）横向承力索、上、下部固定绳1. 横向承力索（双横承力索为其中心线）的弛度应符合规定， 和上、下部固定绳应布臵在同一个铅垂面内。双横承力索两条线的张力应相等。2. 上、下部固定绳应水平并处于拉紧状态，允许有平缓的负弛度，5股道及以下不超过 100mm，5股道以上不超过 200mm。3. 上、下部固定绳弹簧补偿器处于固定绳受力小的一侧，张力符合设计规定。4. 横向承力索和上、下部固定绳不得有接头、断股和补强，其机械强度安全系数应符合附件 6的规定。（二）吊线1. 软横跨直吊线、斜拉线应采用不锈钢等防腐性能好的材质。2. 软横跨直吊线应保持铅垂，吊线呈拉紧状态，上端永久固定， 无松弛，横向承力索与上部固定绳在最短吊线处距离为 400～600mm。3. 各吊线应留有不小于200mm的余量。（三）各部位几何尺寸1. 下部固定绳距工作支接触线的垂直距离不得小于250mm。2. 横向承力索和上、下部固定绳的电分段绝缘子串应在同一垂直面内。位于站台沿上方绝缘子带电裙边应尽量与站台对齐，股 道间横向电分段绝缘子应位于两股道中间。3. 支柱上角钢底座应水平。各杵头杆螺纹外露长度应为 20～80mm，调整螺栓的螺杆外露长度应为 50mm 至螺纹全长的 1/2。4. 非悬挂线索与固定绳间距离符合要求。（四）软横跨应垂直于正线，各部螺栓、垫片、弹簧垫圈应 齐全，螺栓紧固。（五）悬吊滑轮与承力索材质相匹配，满足线索随温度变化 伸缩要求。",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 115,
+              "end": 118
+            },
+            {
+              "start": 125,
+              "end": 130
+            },
+            {
+              "start": 131,
+              "end": 134
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-131",
+          "title": "第一百三十一条",
+          "question": "第一百三十一条",
+          "answer": "硬横跨（一）硬横梁的安装高度应符合设计要求，允许偏差 0～+100mm。（二）硬横梁应呈水平状态，允许向上微拱，铰接硬横梁的 挠度小于梁长的 1/200，刚接硬横梁的挠度小于梁长的 1/360。（三）硬横梁与支柱、硬横梁各梁段之间应结合密贴，连接 牢固可靠，螺栓紧固力矩应符合设计要求。（四）硬横梁（角钢）不得变形和开焊，锈蚀面积不得超过20%，焊接处不得锈蚀。（五）固定绳安装方式技术状态应符合第一百三十条相关要 求。吊柱安装方式技术状态应符合第一百三十七条相关要求。支撑装置",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 30,
+              "end": 35
+            },
+            {
+              "start": 153,
+              "end": 155
+            },
+            {
+              "start": 169,
+              "end": 172
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-132",
+          "title": "第一百三十二条",
+          "question": "第一百三十二条",
+          "answer": "结构高度标准值：设计值。标准状态：标准值±50mm。警示值：标准值±200mm。限界值：（以跨距中最短吊弦长度为依据界定）最短吊弦长度不小于 300mm。",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 21,
+              "end": 25
+            },
+            {
+              "start": 34,
+              "end": 39
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-133",
+          "title": "第一百三十三条",
+          "question": "第一百三十三条",
+          "answer": "腕臂支撑装置（一）腕臂支撑装置底座腕臂、拉杆、压管底座应与支柱密贴，呈水平状态，两端高差不大于 10mm。安装高度符合设计要求，允许偏差±50mm。多线路腕臂底座及连接件安装高度应满足最高轨面至横梁下缘的设计高度，允许偏差±50mm。双腕臂底座间距应满足要求，极限温度时，两支悬挂及零部件间距不得小于 60mm，腕臂底座端头应封堵。（二）腕臂1. 腕臂不得明显弯曲且无永久性变形，端部非受力部分长度为100～200mm，管口封堵良好。2. 腕臂各部件组装正确，应与腕臂在同一垂直面内，铰接处要转动灵活，各部件间距离符合设计要求。3. 腕臂的安装位置应满足承力索悬挂点（或支撑点）距轨面的距离（即导线高度加结构高度），悬挂点距线路中心的水平距离符合设计要求。4. 腕臂偏移标准值：符合安装曲线要求。标准状态：标准值±50mm。警示值：标准值±100mm。限界值：任何情况下不得超过腕臂垂直投影长度的1/3。5. 双线路腕臂应保持水平状态，其允许仰高不超过 100mm，无永久性变形。定位立柱应保持铅垂状态。6. 棒式绝缘子排水孔朝下。承力索座内的承力索臵于受力方向指向轴心的槽内。（三）拉杆（压管）1. 拉杆（压管）的安装位置要满足承力索的悬挂需要，安装偏差与腕臂相同。2. 拉杆（压管）应呈水平状态，允许悬挂点侧仰高不超过100mm。3. 拉杆（压管）须处于受拉（受压）状态。",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 48,
+              "end": 52
+            },
+            {
+              "start": 69,
+              "end": 73
+            },
+            {
+              "start": 112,
+              "end": 116
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-134",
+          "title": "第一百三十四条",
+          "question": "第一百三十四条",
+          "answer": "隧道悬挂装置（一）隧道悬挂装置应满足隧道及线路所规定的限界要求， 任何情况下不得短接绝缘部件的有效绝缘距离，绝缘间隙符合要求。（二）各零部件连接可靠，运转灵活，防腐性能满足要求。（三）承力索固定零部件与其材质相匹配，满足承力索随温 度变化伸缩要求。（四）隧道水平悬挂安装后其整体弛度不应超过 30mm。定位装置",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 38,
+              "end": 40
+            },
+            {
+              "start": 146,
+              "end": 150
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-135",
+          "title": "第一百三十五条",
+          "question": "第一百三十五条",
+          "answer": "定位装置结构及安装状态应保证接触线工作面平行于轨面连线，定位点处接触线的弹性符合规定。当电力机车（动车组）受电弓通过和温度变化时，接触线能上下、左右自由移动。（一）定位器1. 定位器应处于受拉状态（拉力≥80N），定位器静态角度（定位器与轨面连线之间的夹角）标准如下：标准值：9°。标准状态：8～11°。警示值：7～14°。限界值：6～17°。对于非限位、弓形等定位器，安装应符合设计要求。2. 定位器偏移定位器应与腕臂顺线路偏移的方向、角度相一致。标准值：平均温度时垂直于线路中心线，温度变化时沿接触线纵向偏移与接触线在该点的伸缩量相一致。标准状态：标准值±偏移量的 10%。警示值：标准值±偏移量的 20%。限界值：极限温度时，偏移值不得大于定位器（管）长度的1/3。3. 定位器限位间隙应符合设计要求，允许偏差±lmm。且应满足受电弓最大动态抬升量的限位要求，在 1.5倍最大动态抬升量时限位间隙为 0。非限位定位器根部与接触线高差符合设计要求，允许偏差±l0mm。4. 转换支柱处两定位器能分别随温度变化自由转动，不得卡滞；非工作支和工作支定位器、管之间的间隙不小于 50mm。（二）定位管1. 正、反定位管状态均应符合设计要求，应与腕臂在同一垂面内。2. 定位管端部余长为50～150mm，定位管管口封堵良好。3. 定位管吊线应顺直受力，与弹性吊索间隙大于50mm。采用“V”型吊线时，两侧吊线的长度张力应相等。固定吊线的定位环、支撑管卡子、吊线固定钩距定位器定位环应保持 100～150mm 的距离。吊线固定钩开口方向符合规定。4. 定位管支撑及两端支撑管卡子与腕臂在同一垂面内，定位管支撑与定位管之间夹角为30～60°。（三）其他1. 防风拉线固定环面向下锚侧安装，距定位器端头水平距离为600mm，允许误差+50～-l00mm。防风拉线长环在定位管端，短环在定位器端。长环端回头250mm，短环端回头 100mm，防风拉线固定环应位于长环中间位臵。2. 定位环应垂直线路方向安装。定位管上定位环的安装位臵距定位管根部不小于 40mm。3. 定位装置各部件之间应连接可靠，定位钩与定位环的铰接状态良好。4. 定位器支座处电气连接线安装符合设计要求，且不应与定位支座限位止钉相互摩擦，铜铝双面垫片安装正确。5. 定位线夹或锚支定位卡子受力面符合要求，有环夹板远离定位钩和定位支座侧，U形销向上弯折 60°。6. 软定位器的定位拉线调整端在定位器侧，固定端在腕臂侧。支柱及吊柱",
+          "groupRef": "sec-13",
+          "clozeRanges": [
+            {
+              "start": 138,
+              "end": 140
+            },
+            {
+              "start": 148,
+              "end": 151
+            },
+            {
+              "start": 158,
+              "end": 161
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-136",
+          "title": "第一百三十六条",
+          "question": "第一百三十六条",
+          "answer": "支柱（一）支柱位置1. 支柱侧面限界应符合设计规定，允许偏差＋100mm、－60mm，但最小不得小于《铁路技术管理规程（普速铁路部分）》规定的建筑限界值。跨距允许偏差+1m、－2m。接触网整体更新改造时，接触网支柱侧面限界根据需要预留大机养护和调车作业条件。2. 每组软横跨两支柱中心连线应垂直于正线，偏角不大于3°；每组硬横跨两支柱中心连线应垂直于正线，偏角不大于2°。3.支柱应尽量设在侧沟限界以外。若客观条件限制必须设在侧沟中，应留有排水通道，排水通道与排水沟应统一设计，避免对路基防排水系统的影响。支柱根部应用砂浆砌石加固。4.支柱埋设深度应符合设计要求，允许偏差±100mm。（二）支柱本体1. 横腹杆式钢筋混凝土支柱表面应光洁、平整。横腹板破损应及时修补，翼缘破损和露筋不超过两根且长度不超过 400mm应及时修补；露筋达两根以上但不超过4根且长度不超过 400mm可以修补后降级使用；露筋超过 4根或者露筋长度超过400mm应及时更换。支柱翼缘不得有横向、斜向和纵向裂纹。支柱翼缘与横腹板结合处裂纹及横腹板裂纹宽度不超过 0.3mm 时，要及时修补，大于 0.3mm 时应更换。混凝土支柱破损不露筋者，可以用水泥砂浆修补后使用。2. 环形等径预应力混凝土支柱表面应光洁平整。合缝处不得漏浆，不应有混凝土剥落、露筋等缺陷。支柱弯曲度不大于 2‰，杆顶封堵良好。支柱应具有防止安装设备扭转及滑动措施。横向裂纹宽度不超过 0.2mm 且长度不超过 1/3 圆周长的支柱要及时修补，否则应更换；纵向裂纹宽度大于0.2mm 但不超过1mm 的支柱要及时修补，纵向裂纹宽度大于 1mm 的支柱应更换。修补支柱破损部位的混凝土等级比支柱本身混凝土高一级。3. 金属支柱及硬横梁支柱本体不得弯曲、扭转、变形，各焊接部分不得有裂纹、开焊，主角钢不应有扭转现象，弯曲不得超过5‰，副角钢弯曲不得超过 2根；表面防腐层剥落面积不得超过10%。4. 整正支柱使用的垫片不得超过 3块。 每块垫片的面积不小于 50mm×100mm，厚度不大于 10mm。（三）支柱倾斜率1. 支柱在顺线路方向应保持铅垂状态，其倾斜率不超过 0.5%。锚柱应向拉线方向倾斜，其倾斜率不超过 1%。2. 支柱在垂直线路方向均应直立，允许向受力的反向倾斜，腕臂柱、隔离开关支柱、硬横跨支柱倾斜率不超过 0.5%；软横跨支柱高度 13m的倾斜率为 0.5%～1%，高度 15m及以上的倾斜率为1%～2%。3. 接触网各种支柱，均不得向受力方向倾斜。向线路侧倾斜时， 任何情况下不得侵入基本建筑限界。（四）支柱防撞1. 道口两侧、经常有机动车辆运行的场所以及装卸货物站台上等易被碰撞的支柱，均应设置强度较高的防护桩。防护高度原则上不小于 1.5m，道口两侧支柱防护桩的高度为 2m。2. 支柱防护宜采用混凝土防护墩或钢结构防护，不应采用外围砖砌、内填石渣或砂土的封闭式防护方式。采用混凝土防护墩防护时，厚度不小于 0.4m 并采用混凝土灌注基础，基础满足稳固要求，混凝土标号不小于C20 并植入钢筋网；采用钢结构防护时，埋设深度应满足稳固要求并采用混凝土 灌注基础。3. 防护桩内壁与支柱保持 0.5m的距离，且不得侵入铁路建筑限界。4. 防护桩外表面应有黄黑相间的警示标识。5. 需防护支柱装有开关操作机构时，需同时将开关操作支架纳入防护保护范围。（五）支柱护坡1. 填方地段的支柱外缘距路基边坡的距离不小于 500mm，否则应培土或砌石，其坡度应与原路基相同。高填方地段培土困难、流失严重或土质强度不够者，应采用砂浆砌石护坡加固，片石应挤压紧密、堆砌整齐，砂浆应饱满、标号符合规定。支柱护坡应延伸至地面，并做深度不小于 0.6m 护坡基础。上部宽度为支柱中心两侧各不小于1m，下部宽度为支柱中心两侧各不小于 2m，厚度不小于 300mm。距边坡坡底 1m 处应设置 100mm×100mm 的泄水孔。2. 路堑地段的基础外侧与水沟外侧的间距不小于300mm。（六）支柱容量满足受力要求，需要更新时宜采用热浸镀锌 钢支柱，更新的混凝土支柱容量不应低于60kＮ〃m。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 31,
+              "end": 36
+            },
+            {
+              "start": 38,
+              "end": 42
+            },
+            {
+              "start": 84,
+              "end": 86
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-137",
+          "title": "第一百三十七条",
+          "question": "第一百三十七条",
+          "answer": "吊柱（一）吊柱型号、规格、防腐措施符合设计要求，锈蚀面积 不超过 20%。当采用圆吊柱时，腕臂底座处应采取防扭转及滑动措施。（二）吊柱法兰盘与隧道壁应结合密贴。吊柱固定螺栓应采 用双螺母，拧紧螺帽后螺栓外露长度不得小于30mm；吊柱调整使用的镀锌闭环垫片不超过2片，垫片的面积不小于 50mm×100mm，厚度不大于 10mm。（三）吊柱不得扭曲，宜向受力反方向倾斜不大于 1°。限界符合设计要求，允许偏差0～20mm，但不得侵入邻线基本建筑限界。基础及拉线",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 33,
+              "end": 36
+            },
+            {
+              "start": 109,
+              "end": 113
+            },
+            {
+              "start": 142,
+              "end": 146
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-138",
+          "title": "第一百三十八条",
+          "question": "第一百三十八条",
+          "answer": "支柱基础（一）金属支柱基础面应高出地面（或站台面）100～200mm。基础外露 400mm 以上者应培土，每边培土宽度为 500mm，培土边坡与水平面呈 45°。金属支柱有基础帽时，基础帽应完整无破损、无裂纹。（二）支柱根部周围 5m 范围内不得取土，1m 范围内应保持清洁，不得有积水和杂物。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 29,
+              "end": 34
+            },
+            {
+              "start": 40,
+              "end": 45
+            },
+            {
+              "start": 61,
+              "end": 66
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-139",
+          "title": "第一百三十九条",
+          "question": "第一百三十九条",
+          "answer": "桥梁、隧道内埋入杆件（一）桥梁、隧道内的埋入杆件（包括立柱）应安装牢固， 无断裂、变形，其填充物不得剥落和裂纹，杆件要做好防腐处理。埋入杆件受力后，其周围灌注部分不得有裂纹、破损及脱落现象，螺栓本体不得松动和变形。（二）后植锚栓或后植滑槽应避免设置在隧道伸缩缝、不同断面接缝、石缝或明显渗水、漏水处所。后植锚栓各埋入杆件的埋深、外露、距离符合设计要求，杆件之间距离允许偏差±20mm。 滑槽 T 型螺栓距槽道端部不小于 25mm。（三）使用后植化学粘结锚栓时，其粘结材料（剂）的养护（固化）时间应达到相关要求。锚固拉拔力不应小于设计值。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 48,
+              "end": 50
+            },
+            {
+              "start": 187,
+              "end": 191
+            },
+            {
+              "start": 210,
+              "end": 214
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-140",
+          "title": "第一百四十条",
+          "question": "第一百四十条",
+          "answer": "拉线和拉线基础（一）接触悬挂、附加导线下锚拉线基础宜采用钢筋混凝土 浇筑基础，外形尺寸和位臵应符合设计要求。拉线应位于下锚支 导线的延长线上，在任何情况下不得侵入限界；与地面夹角一般为 45°，最大不得超过 60°。（二）拉线应绷紧，在同一支柱上的各拉线应受力均衡；锚 板拉杆与拉线应成一条直线。（三）拉线应采取防腐措施且不得有断股、松股、接头及严 重锈蚀。（四）UT 型楔形线夹螺纹外露长度不小于 20mm 且不大于螺纹全长的 1/2。（五）拉线及下锚零部件不得与回流线、保护线、地线间形 成环流通路。（六）基础周围 5m 范围内不得取土，1m 范围内应保持清洁， 不得有积水和杂物。（七）对道口两侧、经常有机动车辆运行的场所以及装卸货 物站台上等易被碰撞的拉线，应采取防护措施，参照第一百三十 六条支柱防撞标准执行。",
+          "groupRef": "sec-14",
+          "clozeRanges": [
+            {
+              "start": 93,
+              "end": 96
+            },
+            {
+              "start": 104,
+              "end": 107
+            },
+            {
+              "start": 200,
+              "end": 204
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-141",
+          "title": "第一百四十一条",
+          "question": "第一百四十一条",
+          "answer": "附加导线系指接触悬挂以外的架空导线。包括供电线、加强线、正馈线、回流线、保护线、架空地线、架 空避雷线等。（一）附加导线的材质和截面积应满足通过的最大电流和附件6 规定的机械强度安全系数。（二）张力和弛度标准值：符合安装曲线的要求。标准状态：标准值±6%。警示值：标准值±8%。限界值：标准值±10%。支柱同一侧悬挂为不同线径及材质的导线时，导线的弛度应以其中弛度较大的导线为准。（三）接头及损伤1. 跨越铁路，一、二级公路，重要通航河流时，附加导线不得有接头。不同金属、不同规格、不同绞制方向的导线严禁直接进 行接头。2. 一个跨距内一根导线的接头不得超过 1处。一个耐张段内附加导线接头、断股和补强线段的总数量不得超过下列规定，且接头距悬挂点的距离应大于 500mm：（1） 耐张段长度在 800m及以下者标准值：0处。标准状态：0 处。警示值：2 处。限界值：4 处。（2） 耐张段长度超过 800m者标准值：0。标准状态：0 处。警示值：4 处。限界值：8 处。3. 附加导线不得散股，损伤断股标准如下。标准值：无损伤。标准状态：无损伤。警示值：无断股。 限界值：断股。铝绞线和钢芯铝绞线的铝线断股、损伤 3股及以下时，可用预绞丝接续条或铝绑线绑扎补强，缠绕方向与被接续导线外层绞向一致，绑扎长度超出缺陷部分 30～50mm；当断股、损伤 3 股以上、7股以下时，应采用同材质导线进行补强；当断股、损伤7 股及以上时，应重新制作接头或更换。钢芯铝绞线的钢芯断股或损伤时应重新制作接头或更换。钢芯铝绞线与绝缘子或金具的固定处缠绕铝包带时，应密贴缠绕，不得重叠，绕向与导线绕向一致，绑扎长度为 200mm。4. 附加导线在接头、下锚和补强处所采用预绞丝护线条时，预绞丝护线条的型号、规格应与附加导线材质相匹配，缠绕方向与 附加导线绞向一致。接续时，其缠绕长度、机械性能符合设计要求，接续点处导电性能不低于被接续导线。（四）附加导线不得跨越屋顶为易燃材料的建筑物；对耐火 屋顶的建筑物也要尽量避免跨越，若必须跨越时，其距建筑物的 距离要符合第一百四十一条第（五）项的规定，且跨越的跨距内 不得有接头、断股和补强。（五）附加导线对地面及相互距离在任何情况下不应小于下 表的数值。附加导线对地面及相互距离的最小值（mm）序号有 关 情 况供电线、正馈线、加强线保护线、回流线、架空地线架空避雷线1导线在最大弛度时距地面的高度居民区及车站站台处70006000非居民区60005000车辆、农业机械不能到达的山坡、峭壁和岩石500040002导线距离峭壁、挡土墙和岩石无风时1000500计算最大风偏时300753导线跨越铁路时跨越非电化股道（对轨面）75007500跨越不同回路电气化股道（对承力索或无承力索时对接触线）300020004不同相或不同供电分段两导线悬挂点间距离两线水平排列2400——导线垂直排列，上方为供电线，下方为供电线或回流线2000——5与建筑物间的最小距离最大弛度时最小垂直距离40002500边导线最大风速时最小水平距离30001000（六）附加导线与接触网同杆合架时，供电线、加强线、正 馈线带电部分与支柱边沿的距离应不小于1m。附加导线与接触网分杆架设时，应符合电力部门架空输电线路有关规定。",
+          "groupRef": "sec-15",
+          "clozeRanges": [
+            {
+              "start": 125,
+              "end": 127
+            },
+            {
+              "start": 136,
+              "end": 138
+            },
+            {
+              "start": 147,
+              "end": 150
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-142",
+          "title": "第一百四十二条",
+          "question": "第一百四十二条",
+          "answer": "附加导线肩架（一）肩架安装位臵正确，允许偏差＋50mm。（二）肩架安装牢固、呈水平状态。（三）肩架采用方（槽）钢方式时，端头应封堵。",
+          "groupRef": "sec-15",
+          "clozeRanges": [
+            {
+              "start": 23,
+              "end": 27
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-143",
+          "title": "第一百四十三条",
+          "question": "第一百四十三条",
+          "answer": "隔离（负荷）开关（一）隔离（负荷）开关应动作可靠、转动灵活，转动部分 应注以适合当地气候的润滑油。分闸角度及合闸状态应符合产品技术要求，止钉间隙符合规定。（二）隔离（负荷）开关触头接触面应平整、光洁无损伤， 并涂以导电脂。触头间接触紧密，接触压力均匀，用 0.05mm×10mm 的塞尺检查，线接触为 0mm，面接触不大于 4mm。（三）引线和连接线的截面与开关额定电流及所连接接触网 当量截面相适应，引线连接良好且不得有接头。引线及连接线应连接牢固接触良好，无破损和烧伤。当接触悬挂受温度变化偏移时，引线的长度应保证有一定的活动余量并不得侵入限界，引线 摆动到极限位臵对接地体的距离不小于350mm。（四）支持绝缘子应清洁无破损和放电痕迹，瓷釉剥落面积 不超过 300mm2。（五）新安装的隔离（负荷）开关在投入运行前应按《电气 装置安装工程 电气设备交接试验标准》（GB50150）进行交接试验，试验合格后方可投入运行。（六）负荷开关的技术状态应符合产品技术要求。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 128,
+              "end": 134
+            },
+            {
+              "start": 135,
+              "end": 139
+            },
+            {
+              "start": 151,
+              "end": 154
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-144",
+          "title": "第一百四十四条",
+          "question": "第一百四十四条",
+          "answer": "隔离开关操作机构（一）隔离开关操作机构应完好无损并加锁。操作时平稳正 确无卡阻和冲击，联锁、限位器作用良好可靠。操作机构箱应密 封良好，箱体及托架等无锈蚀并可靠接地。（二）具有远动操作功能的隔离开关，应能保证当地位及远 动位的正常操作。（三）电动隔离开关操作机构的分合闸电机、接触器等部件 状态良好，接线紧固，限位开关位臵正确，操作灵活可靠。（四）驱动装置的电机转向正确，机械系统润滑良好，分、 合闸指示器与开关实际位臵相符合。驱动装置的电机和传动器的 滑动离合器应符合技术要求。分段、分相绝缘器",
+          "groupRef": "sec-16",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-145",
+          "title": "第一百四十五条",
+          "question": "第一百四十五条",
+          "answer": "分段绝缘器（一）分段绝缘器通过速度不得超过 120km/h。空气绝缘间隙不小于 300mm。（二）分段绝缘器主绝缘应完好，其表面放电痕迹应不超过 有效绝缘长度的 20%。主绝缘严重磨损应及时更换。（三）分段绝缘器应位于受电弓中心，一般情况下偏差不超过 100mm。相对于两侧吊弦点有 5～15mm的负弛度。滑道底面应平行于轨面，最大偏差不超过 10mm。（四）分段绝缘器导线接头、导流滑道端头处过渡平滑。承 力索分段绝缘子应采用重量较轻的有机复合绝缘子。（五）分段绝缘器不应长时间处于对地耐压状态。雨、雪、 雾、霾、冻雨等恶劣天气下，起电分段作用的隔离开关严禁处于 分闸状态。隔离开关应在作业开始前 30分钟内断开，在作业间歇时间大于 30 分钟时应闭合，继续作业时再断开，作业结束后应及时闭合。（六）分段绝缘器安装位臵符合规定，距离定位点不得小于2m。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 22,
+              "end": 29
+            },
+            {
+              "start": 40,
+              "end": 45
+            },
+            {
+              "start": 81,
+              "end": 84
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-146",
+          "title": "第一百四十六条",
+          "question": "第一百四十六条",
+          "answer": "分相绝缘器（一）分相绝缘器通过速度不得超过 120km/h。（二）分相绝缘器主绝缘应完好，其表面放电痕迹应不超过 有效绝缘长度的 20%。主绝缘严重磨损应及时更换。（三）分相绝缘器应位于受电弓中心，一般情况下偏差不超过 100mm。双线区段，在列车运行方向为 1‰的上升坡度；单线区段，为 50mm±10mm 的负弛度；滑道底面应平行于轨面连线。（四）分相绝缘器导线接头处过渡平滑。承力索分段绝缘子应采用重量较轻的有机复合绝缘子。（五）中性区长度符合《铁路技术管理规程》（普速铁路部分） 规定。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 22,
+              "end": 29
+            },
+            {
+              "start": 65,
+              "end": 68
+            },
+            {
+              "start": 110,
+              "end": 115
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-147",
+          "title": "第一百四十七条",
+          "question": "第一百四十七条",
+          "answer": "优先采用过渡平滑、耐弧性能好的分段、分相绝缘器。避雷器",
+          "groupRef": "sec-16",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-148",
+          "title": "第一百四十八条",
+          "question": "第一百四十八条",
+          "answer": "避雷器（一）避雷器托架安装水平，无锈蚀，各部螺栓连接紧固。（二）避雷器及支持绝缘子应呈竖直状态，倾斜角度不超过2°。表面清洁，安装牢固，无裂纹、破损及放电痕迹。（三）避雷器引线无烧伤、断股。至高压侧引线的张力应适 宜，不应使连接端子受到超出允许的外加应力。极限条件下，高 压侧引线对接地体之间的距离大于 350mm。（四）脱离器状态良好，无破损、裂纹。安装位臵应满足动 作后，引线不侵入限界并与带电体保持足够的绝缘间距。（五）动作计数器完好，一般安装在距离地面 2m 为宜，具备在线泄漏电流监测功能。（六）避雷器的试验按照国家和行业有关标准执行。27.5kV电缆",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 55,
+              "end": 57
+            },
+            {
+              "start": 152,
+              "end": 157
+            },
+            {
+              "start": 231,
+              "end": 233
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-149",
+          "title": "第一百四十九条",
+          "question": "第一百四十九条",
+          "answer": "电缆（一）电缆本体各部分无机械损伤，无过热变色、变形、开 裂、放电现象。（二）电缆及电缆终端的固定处必须采用专用的铝制或非磁性材料抱箍，并加装保护垫。（三）电缆固定支架无松动、严重锈蚀或变形，电缆悬挂钢 索和挂钩无严重锈蚀或脱落。（四）电缆铠装层、屏蔽层及电缆导体之间均应可靠绝缘。 测量电缆铠装层、屏蔽层及电缆主绝缘之间的绝缘电阻值与历次 数据比较，不应有显著变化。（五）电缆上网点宜设置隔离开关并纳入远动控制。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 50,
+              "end": 52
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-150",
+          "title": "第一百五十条",
+          "question": "第一百五十条",
+          "answer": "电缆终端（一）电缆终端表面干燥、清洁、密封良好，无渗漏水、裂 纹、老化、破损等。（二）电缆终端应保证竖直向上，不得出现偏转、扭曲变形， 伞裙不得挤压变形，最大偏移角度不得大于 30°。（三）电缆终端母排及零部件应与大地、接地钢构、固定抱 箍等保持足够的绝缘距离。顶部端子对地空气绝缘距离不小于450mm，电缆终端应力锥对地空气绝缘距离不小于35mm，多个电缆终端并联时，其间空气绝缘距离不小于35mm。（四）电缆终端应固定牢固，金属端子不得承受拉力，应力 锥无受力变形。电缆终端固定夹持部位距离冷缩地线管下端大于100mm，不得夹持在电缆终端椎体表面，并与接地线保证 50mm以上的距离。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 88,
+              "end": 91
+            },
+            {
+              "start": 146,
+              "end": 151
+            },
+            {
+              "start": 170,
+              "end": 174
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-151",
+          "title": "第一百五十一条",
+          "question": "第一百五十一条",
+          "answer": "电缆及电缆终端投运前应按照《电气化铁路 27.5kV 单相交流交联聚乙烯绝缘电缆及附件》（GB∕T28427） 有关标准进行试验，试验合格后方可投入运行。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 20,
+              "end": 26
+            },
+            {
+              "start": 70,
+              "end": 72
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-152",
+          "title": "第一百五十二条",
+          "question": "第一百五十二条",
+          "answer": "电缆接地（一）电缆长度小于 100m 时，电缆终端应一端直接接地，另一端可不接地。长度 100m 及以上时，宜隔每400m（直供方式）或 800m（AT 供电方式）划分区段且在每个区段应实施接地绝缘分隔。电缆终 端应一端铠装层、屏蔽层直接接地，另一端铠装层、屏蔽层通过 护层保护器分开接地，（二）电缆终端接地线及端子应采取绝缘包扎并固定在电缆 上，不得与金属构架直接接触。（三）电缆终端接地线无破损现象，受损股数不得超过总数 的 20%。",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 14,
+              "end": 18
+            },
+            {
+              "start": 44,
+              "end": 48
+            },
+            {
+              "start": 57,
+              "end": 61
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-153",
+          "title": "第一百五十三条",
+          "question": "第一百五十三条",
+          "answer": "电缆敷设（一）电缆采用地面敷设时须单独设置电缆沟槽，按规定设 臵地面电缆标识桩。同沟（槽）敷设 2根以上电缆时，每隔 30m 分别标识。（二）电缆应作波浪形敷设，在敷设过程中，不应出现铠装 压扁、电缆绞拧、护套折裂破损等现象，电缆弯曲半径不小于电 缆外径的 20倍。电缆终端（上支柱、上桥等）处，电缆应预留不小于 5m。（三）电缆上、下行间敷设应无交叉，供电线、正馈线电缆间无交叉（特殊区段用绝缘板做隔离），并按规定采取隔热及阻燃防护措施。（四）当电缆穿管敷设时，保护管长度、内径应符合要求；当采用磁性保护管防护时，应顺向切割开缝，防止构成闭合磁（五）当电缆直埋敷设时，电缆表面距地面不应小于0.7m，穿越农田时不应小于 1m；其径路应避开使电缆受到机械损伤、化学或地下电流腐蚀、振动、热影响、虫鼠等危害地段。困难情况 下应设置电缆槽、沟，并采取必要的防护措施。电缆过轨时应加装防护套管，埋深低于轨面不少于 1m。（六）直埋或以直埋电缆槽方式敷设的电缆，敷设后应及时 填埋电缆沟，并采取减振、阻燃、阻断鼠道措施。同路径并排展 放的多根电缆，相邻两根之间应有隔离措施。（七）电缆标桩埋设应清晰显示出路径状态，直线地段每 35～50m 设置一根电缆标桩，在出所位臵、电缆转弯处以及和其他管、线、路交叉处，可增加标桩数量。电缆标桩上字样由各铁路局自定。（八）电缆上网处应自地面下 0.8m 至地面以上 2m，砌钢筋混凝土电缆槽或砖砌防护墙进行防护。吸上线",
+          "groupRef": "sec-16",
+          "clozeRanges": [
+            {
+              "start": 59,
+              "end": 62
+            },
+            {
+              "start": 157,
+              "end": 159
+            },
+            {
+              "start": 296,
+              "end": 300
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-154",
+          "title": "第一百五十四条",
+          "question": "第一百五十四条",
+          "answer": "吸上线（一）吸上线型号及安装位臵应符合设计并满足牵引回流需 要，外露部分电缆护管应无损伤且封堵良好。（二）在有轨道电路区段，采用截面满足要求的电缆接至扼流变压器中性点连接钣（端子）。吸上线须与支柱密贴连接牢固。无轨道电路区段按设计进行安装。（三）吸上线与回流线（保护线）连接时，与悬挂点的距离应符合设计要求；与回流线（保护线）、扼流变压器（或空心线圈） 连接处应连接牢固，接触良好，并涂导电脂。（四）对吸上线进行固定、防护时，其抱箍、套管不得形成 闭合磁路。（五）吸上线电缆沿地面、支柱的敷设必须密贴、牢固。埋 入地下时，埋深不少于300mm。穿过钢轨、桥台时应采取防护措施。保安装置及标识",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 219,
+              "end": 221
+            },
+            {
+              "start": 246,
+              "end": 248
+            },
+            {
+              "start": 266,
+              "end": 271
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-155",
+          "title": "第一百五十五条",
+          "question": "第一百五十五条",
+          "answer": "在站台及未封闭线路的接触网支柱上距轨面 2.5m 高的处所，以及安全挡板、细孔网栅和跨线桥防护网栅均应设置白底、黑字、红色闪电符号的“高压危险”警示标识。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 20,
+              "end": 24
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-156",
+          "title": "第一百五十六条",
+          "question": "第一百五十六条",
+          "answer": "上跨构筑物（桥、隧道、明洞、站房等） 下方的承力索、供电线、正馈线、加强线，应在防断点处至少 5m 采取防护措施。隧道、桥梁内漏水点距离接触网带电线索小于 2m 处所，下方承力索、供电线、正馈线、加强线等在漏水点垂直投影向两侧延 伸至少 1m 采取防护措施。重点处所上跨电线路下方的承力索、供电线、正馈线、加强线，可在上跨电线路垂直投影两侧延伸至少 5m采取防护措施。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 47,
+              "end": 49
+            },
+            {
+              "start": 78,
+              "end": 80
+            },
+            {
+              "start": 119,
+              "end": 121
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-157",
+          "title": "第一百五十七条",
+          "question": "第一百五十七条",
+          "answer": "在机动车辆通过的平交道口处铁路两侧的公路上，应设置限界门。限界门应设在沿公路中心线距最近铁路线路中心不小于 12m 的地方。限界门的宽度不得小于平交道口处公路路面的宽度，限界门的下缘距地面的高度为 4.5m，限界门框柱涂以警示色标。在限界门处应按《电气化有关人员电气安全规则》的规定悬挂揭示牌。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 54,
+              "end": 57
+            },
+            {
+              "start": 68,
+              "end": 70
+            },
+            {
+              "start": 99,
+              "end": 103
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-158",
+          "title": "第一百五十八条",
+          "question": "第一百五十八条",
+          "answer": "轨面标准线接触网支柱上、隧道每个定位点下方隧道边墙上，均要涂刷红色“轨面标准线”。轨面标准线标画依据为正线股道靠近隧道边墙、站台或支柱侧的钢轨顶面的设计高程。",
+          "groupRef": "sec-17",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-159",
+          "title": "第一百五十九条",
+          "question": "第一百五十九条",
+          "answer": "标识（一）号码牌每根接触网支柱上均应安装反光号码牌。每个区间、车站、隧道均应分别单独编号，上行双号、下行单号，编号方向与线路公里标方向一致。（二）电力机车禁停标绝缘锚段关节作为接触网电分段处宜装设“电力机车禁停标”，必要时还应根据反向行车需要设置。（三）分相断合标在接触网分相处应装设“禁止双弓”、“断（T断）”、“合”、等标志。并根据反向行车需要设置断电标、合电标。在有动车组上线的线路，还应装设“动车合”标志。（四）接触网终点标在接触网终端应设置接触网终点标，“接触网终点”标应装设于接触网锚支距受电弓中心线不大于400mm处接触线的上方或线路列车运行方向的左侧地面上。上述标识均为白底黑框，黑字黑体。标志装设位臵及规格符合《铁路技术管理规程（普速铁路部分）》、《铁路电力牵引供电施工规范》等有关规定。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 143,
+              "end": 145
+            },
+            {
+              "start": 259,
+              "end": 264
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-160",
+          "title": "第一百六十条",
+          "question": "第一百六十条",
+          "answer": "供电段的抢修列车、接触网运行工区均应备有临时“准备降弓、“降”（T 降）、“升”弓标。当突然发现接触网故障或故障抢修先行送电开通时，按《铁路技术管理规程》（普速铁路部分）规定在故障地点两端设置临时升、降弓标。临时“降（T降）”、“升”弓标的规格可比照“断、“合”电标，“准备降弓”的规格可比照“禁止双弓”标。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 60,
+              "end": 62
+            },
+            {
+              "start": 147,
+              "end": 149
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-161",
+          "title": "第一百六十一条",
+          "question": "第一百六十一条",
+          "answer": "各种标识和揭示牌应完整无损、安装牢固、字迹清晰、便于瞭望，不得侵入限界，与行车有关的标识一般应设于列车运行方向的左侧。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 29,
+              "end": 31
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-162",
+          "title": "第一百六十二条",
+          "question": "第一百六十二条",
+          "answer": "各级维护机构的设备分界应以文件或协议明确，一般不在接触网设备上悬挂分界标识。自动过分相地面磁感应器",
+          "groupRef": "sec-17",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-163",
+          "title": "第一百六十三条",
+          "question": "第一百六十三条",
+          "answer": "自动过分相地面磁感应器（一）地面磁感应器设置符合设计要求，允许偏差±2m。（二）地面磁感应器应安装牢固，完整无损，表面清洁。（三）地面磁感应器的磁感应强度应大于36GS。零部件及其他",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 34,
+              "end": 36
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-164",
+          "title": "第一百六十四条",
+          "question": "第一百六十四条",
+          "answer": "接触网零件（包括附加导线的金具，下同） 应符合国家及总公司有关标准。附加导线金具还应符合电力部门架空线路金具相应标准。接触网零部件应优先采用耐腐蚀、强度高的零部件，悬挂零件轻型化。主要的受力件（如接头、下锚件等）不得使用可锻铸 铁。对早期建设的接触网设备，凡不符合标准的零件应分轻重缓急，结合维修和更新改造尽快达标。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 106,
+              "end": 108
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-165",
+          "title": "第一百六十五条",
+          "question": "第一百六十五条",
+          "answer": "接触网零件表面应光洁、无裂纹、疤痕和剥离以及其他质量缺陷，其材质、制造质量及公差、机械性能等 均应满足技术标准要求，并按规定采用镀锌、防腐漆及其他技术进行防腐处理。承载负荷的不锈钢螺栓等零部件，一旦锈蚀应立即更换。",
+          "groupRef": "sec-17",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-166",
+          "title": "第一百六十六条",
+          "question": "第一百六十六条",
+          "answer": "接触网和附加导线中用于电气连接的零件，其允许载流量不应小于被连接的导线。线索接续处两测点之 间电阻应不大于同等长度被连接线索的电阻。各种材质的电连接线夹最高允许使用温度不得超过以下规定：铜质为 95℃，铝青铜合金为125℃，铜镍硅合金为 150℃，铝质为 80℃，铝镁硅合金为125℃、其余铝合金为90℃，钢质为 125℃。（一）被测零部件与相连接导体间的温度差应符合下列规定：标准值：0℃。标准状态：10℃。警示值：20℃。限界值：25℃。（二）采用红外热成像监测时，参照附件8 执行。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 97,
+              "end": 100
+            },
+            {
+              "start": 107,
+              "end": 111
+            },
+            {
+              "start": 119,
+              "end": 123
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-167",
+          "title": "第一百六十七条",
+          "question": "第一百六十七条",
+          "answer": "接触网零件要安装牢固，紧固件在螺栓、螺母、螺纹连接或其他型式连接时应有防松措施。零件上的各个螺栓均应受力均匀，其紧固力矩符合规定。各种调整螺栓的丝扣 外露部分一般不得小于 50mm。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 81,
+              "end": 83
+            },
+            {
+              "start": 86,
+              "end": 90
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-168",
+          "title": "第一百六十八条",
+          "question": "第一百六十八条",
+          "answer": "接触网零件应按规定检验合格后方可使用。所有接触网零件均应有明确的、永久性生产厂家标识，否则 视为不合格零件严禁使用。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 14,
+              "end": 16
+            },
+            {
+              "start": 53,
+              "end": 55
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-169",
+          "title": "第一百六十九条",
+          "question": "第一百六十九条",
+          "answer": "当用楔形线夹连接或固定各种线索时，线索回头长度应为 300～500mm，并用与线索材质相匹配的绑线扎紧。一处绑扎时绑扎长度为 80～120mm，两处绑扎时每处绑扎长度不得小于 20mm。当用钢线卡子连接钢绞线时，不得少于 4个卡子，其间距为100-150mm，每边最外方钢线卡子距绞线端头 100mm，并用绑线扎紧。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 30,
+              "end": 35
+            },
+            {
+              "start": 66,
+              "end": 71
+            },
+            {
+              "start": 88,
+              "end": 92
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-170",
+          "title": "第一百七十条",
+          "question": "第一百七十条",
+          "answer": "零部件连接销钉与开口销穿向正确，双向夹角不小于 120°，开口销不得二次使用。β型开口销的圆弧要锁在销钉的圆柱面上。绝缘、防雷、接地",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 24,
+              "end": 28
+            },
+            {
+              "start": 32,
+              "end": 34
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-171",
+          "title": "第一百七十一条",
+          "question": "第一百七十一条",
+          "answer": "绝缘部件（一）绝缘部件的泄漏距离0、Ⅰ、Ⅱ级污秽等级区域，接触网绝缘泄漏距离不小于1400mm；Ⅲ、Ⅳ级污秽等级区域，接触网绝缘泄漏距离不小于1600mm。供电线、正馈线、加强线、电缆终端、接触悬挂下锚、软横跨接地侧、隔离开关绝缘子及分束供电的分段处绝缘子泄漏距离 不小于 1600mm。在海拔超过 1000m 的地区，上述泄漏距离应按规定增大。（二）Ⅲ、Ⅳ级污秽等级区域以及高路堑、跨线桥两侧、接 触网下锚、分段、分相处宜采用复合绝缘子。（三）绝缘部件不得有裂纹和破损。瓷绝缘子的瓷釉剥落面 积不大于 300mm2，连接件不松动。（四）在运输装卸和安装绝缘子时应避免发生冲撞，不得锤 击与瓷体连接的铁帽和金属件，同时也不得对其进行机械加工和 热处理，铁帽和金具无锈蚀。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 41,
+              "end": 47
+            },
+            {
+              "start": 71,
+              "end": 77
+            },
+            {
+              "start": 137,
+              "end": 143
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-172",
+          "title": "第一百七十二条",
+          "question": "第一百七十二条",
+          "answer": "接触网空气绝缘间隙符合下表要求。接触网空气绝缘间隙表序号项目正常情况下最小值 mm1接触线、承力索、供电线、加强线、正馈线等带电部分至固定接地体间隙3002接触网带电部分至机车车辆或装载货物的间隙3503接触线、承力索、供电线、加强线、正馈线等带电部分至跨线建筑物间隙5004受电弓振动至极限位置和导线被抬高的最高位置距接地体的瞬间间隙200525kV 带电绝缘子接地侧裙边距接地体间隙100643.3kV 绝缘间隙（关节式分相）400750kV 绝缘间隙（AT 区段正馈线与接触网间）540注：1.当海拔高度超过 1000m 时，上述距离应按海拔修正系数进行修正。2.回流线、保护线、架空地线、架空避雷线距固定接地体或桥梁及隧道壁的正常情况下最小距离150mm。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 168,
+              "end": 176
+            },
+            {
+              "start": 193,
+              "end": 203
+            },
+            {
+              "start": 215,
+              "end": 223
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-173",
+          "title": "第一百七十三条",
+          "question": "第一百七十三条",
+          "answer": "防雷（一）接触网防雷装置通常由避雷线或避雷器、引下线和接 地装置组成。避雷器引下线应直接从避雷线（避雷器）连续、完整、最短 距离的引下并可靠接地。引下线的材质、结构和最小截面应满足雷电流强度检算并不小于避雷线的铜当量载流截面。接地装置应状态良好，接地极、接地线的敷设和焊接应满足设计要求。（二）防雷装置接地电阻超标时，应分析原因并采取措施， 必要时进行开挖检查。雷电活动强烈的地区，应增加防雷装置的 检查次数。（三）雷害发生后，应及时调查雷害具体原因和后果损失， 总结分析，提出改进措施。（四）接触网单独设置的防雷接地体（极）在贯通地线上的 接入点与其他设备在贯通地线上的接入点间距不应小于15m。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 127,
+              "end": 130
+            },
+            {
+              "start": 295,
+              "end": 298
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-174",
+          "title": "第一百七十四条",
+          "question": "第一百七十四条",
+          "answer": "接地27.5kV 电缆、开关、避雷器、架空地线接地电阻值不应大于10Ω，零散的接触网支柱接地电阻值不应大于30Ω。",
+          "groupRef": "sec-17",
+          "clozeRanges": [
+            {
+              "start": 2,
+              "end": 8
+            },
+            {
+              "start": 32,
+              "end": 35
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-175",
+          "title": "第一百七十五条",
+          "question": "第一百七十五条",
+          "answer": "本规则由中国铁路总公司运输局负责解释。",
+          "groupRef": "ch-8",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "weigui-176",
+          "title": "第一百七十六条",
+          "question": "第一百七十六条",
+          "answer": "本规则自 2017 年 4 月 1 日起施行。原铁道部印发的《接触网运行检修规程》（铁运„2007‟69号）同时停止执行。附件1 普速铁路供电安全检测监测装置表附件2 接触网供电车间、检测车间、维修车间主要工机附件3 接触网运行工区、检测工区主要工机具配置表附件4 接触网运行维修记录附件5 普速铁路接触网动态检测评价标准附件6 接触网线索及绝缘件机械强度安全系数附件7 受电弓弓头轮廓及动态包络线示意图附件8 电流致热型设备缺陷诊断判据附件1 普速铁路供电安全检测监测装置表序号名称配置部门单位数量1弓网综合检测装置（1C）铁路局台1 台2接触网安全巡检装置（2C）供电段台运营里程每 150公里 1台。3车载接触网运行状态检测装置（3C）铁路局台覆盖全局电气化线路4接触网悬挂状态检测监测装置（4C）供电段台1 台5受电弓滑板监测装置（5C）供电段台局界口、段界口、机务段（动车段）出入库线等。6接触网及供电设备地面监测装置（6C）供电段处根据需要配备76C 综合数据处理系统铁路局、供电段套各 1 套注：本表供参考，铁路局可根据具体情况制定。序号名称规格单位数量备注1生产抢修指挥车乘座 5 人辆12电力工程车辆13汽车升降车辆14接触网专用平车辆15通信工具台86红外热像仪套17扭力扳手校验仪台18强光巡检灯个每人 19数码照相机个110望远镜个111小型绝缘部件冲洗设备台112牵引供电维护管理信息化系统（车间级）及检测数据存储、分析客户端套1附件2 接触网供电车间、检测车间、维修车间主要工机具配置表接触网供电车间主要工机具配置表注：本表供参考，铁路局可根据具体情况制定。接触网检测车间主要工机具配置表序号名称规格单位数量备注1生产抢修指挥车乘座 5 人辆12通信工具台53紫外成像仪套14强光巡检灯个每人15数码照相机个16望远镜个17牵引供电维护管理信息化系统（车间级） 及检测数据存储、分析客户端套1注：本表供参考，铁路局可根据具体情况制定。接触网维修车间主要工机具配置表序号名称规格单位数量备注一、车辆及交通工具1生产抢修指挥车乘座5人辆12电力工程车辆13接触网检修作业车列组14接触网检修作业车（多平台）台2二、工机具1牵引供电维护管理信息化系统（车间级）及检测数据存储、分析客户端套12接触线正弯器个33充电液压绞线切割工具套各 24充电液压接触线切割工具套各 25充电液压电缆切割工具套各 26充电液压压接工具套各 2吊弦、斜拉线、附加导线等线索7电连接液压工具套各 2含压接、破除功能8磁力钻套29紧线器个各 6各型号10手扳（链条）葫芦个各 2各型号11滑轮组套212弹性吊索安装工具套各 2根据需要配备13充电式螺帽粉碎器套214数显力矩扳手各规格套筒套1015力矩扳手各规格套筒套1516游标卡尺个417水平尺个218接触线平直度检测尺个219道尺把220定位器角度测量仪个521接触网几何参数测量仪套422接触线磨耗测量仪套323线索张力测试仪套224激光测距仪套225全站仪套126兆欧表500V、2500V块各 127绝缘电阻测试仪套328轻型车梯套229挂梯套230小型绝缘部件冲洗设备套531接地线套8含接地杆等32等电位线套8含等位线杆等33验电器个834绝缘手套、绝缘靴双各 535安全带、安全帽个每人 136微型防爆头灯个每人 137强光巡检灯个每人 138照明工具套各 2轻型升降泛光灯、防爆移动灯、轻便移动灯、轻便多功能强光灯含发电机39通信工具台2040数码照像机个241望远镜个242绝缘工具干燥装置套1注：1.本表包含维修工区主要工机具配置。2.本表供参考，铁路局可根据具体情况制定。序号名称规格单位数量备注一、车辆及交通工具1接触网作业车辆1优先配置多平台接触网作业车2电力工程车辆1二、工机具1牵引供电维护管理信息化系统（工区级）及检测数据存储、分析客户端套12接触线正弯器个13充电液压绞线切割工具套各 14充电液压接触线切割工具套各 15充电液压电缆切割工具套各 16充电液压压接工具套各 1吊弦、斜拉线、附加导线等线索7电连接液压工具套各 1含压接、破除功能8磁力钻套19紧线器个各 6各型号10手扳（链条）葫芦个各 2各型号11滑轮组套212弹性吊索安装工具套各 1根据需要配备13充电式螺帽粉碎器套114数显力矩扳手各规格套筒套215力矩扳手各规格套筒套416游标卡尺个217水平尺个218接触线平直度检测尺个219道尺把220定位器角度测量仪个221接触网几何参数测量仪套222接触线磨耗测量仪套123线索张力测试仪套124附盐密度检测仪台125绝缘子在线检测仪台126避雷器在线检测仪台127绝缘电阻测试仪套128激光测距仪套129兆欧表500V、2500V块各 230高斯计台2有磁感应器的工区配备31轻型车梯套232挂梯套133便携式绝缘部件冲洗设备套1附件3 接触网运行工区、检测工区主要工机具配置表接触网运行工区主要工机具配置表34打杂杆绝缘杆把2含杆头35高枝油锯台236油锯台237接地线组6含接地杆等38等电位线套4含等位线杆等39验电器个640绝缘手套、绝缘靴双各 441安全带、安全带个每人 142微型防爆头灯个每人 143强光巡检灯个每人 144照明工具套各 1轻型升降泛光灯、防爆移动灯、轻便移动灯、轻便多功能强光灯含发电机45通信工具台846数码照像机个147望远镜个148绝缘工具干燥装置套149接地电阻测试仪套1注：本表供参考，铁路局可根据具体情况制定。接触网检测工区主要工机具配置表序号名称规格单位数量备注1工具车辆12通信工具台53微型防爆头灯个每人 14强光巡检灯个每人 15数码照像机个16望远镜个17牵引供电维护管理信息化系统（工区级）及检测数据存储、分析客户端套1注：本表供参考，铁路局可根据具体情况制定。附件4 接触网运行维修记录记录名称主要内容检测工区运行工区维修工区接触网工区值班日志√√√接触网工前预备会及收工会记录√√√接触网检测监测记录1.监测图像视频√2.动静态参数（波形）√接触网检查记录1.巡视检查√2.全面检查√3.单项检查√接触网分析诊断记录1.即时分析/定期分析√√√2.缺陷通知单、反馈单√√√接触网维修记录1.一级修（临时修）√2.二级修（综合修）√√3.绝缘部件清扫√√注：本表记录名称及主要内容供参考，铁路局可根据具体情况制定。附件5 普速铁路接触网动态检测评价标准项目一级缺陷扣分标准二级缺陷扣分标准评价单位接触网几何参数接触线拉出值（a mm）a≥60040 分450≤a＜5005 分跨500≤a＜60010 分接触线高度 H（mm）1.H≥660040 分1.标准值+150≤H＜标准值+2501 分跨2.H＜该区段允许的最低值1.6500≤H＜66005 分2.标准值-150≤H＜标准值－ 1002.H≥标准值+2503.H＜标准值-150接触线平顺性参数硬点Av（m/s2）Av≥4905 分392≤Av＜4901 分跨一跨内高差 2A（mm）2A≥2005 分150≤2A＜2001 分跨弓网受流参数弓网接触力 F（N）最大接触力 FmaxFmax≥2505 分180≤Fmax＜ 2501 分跨最小接触力 FminFmin＜205 分20≤Fmin＜401 分跨燃弧最大燃弧时间Tmax（ms）Tmax≥1005 分50≤Tmax＜1001 分跨燃弧率μμ ≥5%5 分1%≤μ ＜5%1 分公里燃弧次数n（次）n≥65 分4≤n＜61 分公里接触线抬升量Δ H（mm）Δ H≥1505 分120≤Δ H＜1501 分跨网压接触网电压 U（kV）1.U＞295 分-公里2.U＜19附件6 接触网线索及绝缘件机械强度安全系数1. 铜或铜合金接触线在最大允许磨耗面积 20%的情况下，其机械强度安全系数不应小于 2.0。2. 承力索的机械强度安全系数不应小于：（1） 铜或铜合金绞线 2.0。（2） 钢绞线 3.0。（3） 钢芯铝绞线、铝包钢和铜包钢系列绞线 2.5。3. 软横跨横向承力索的机械强度安全系数不小于 4.0，固定绳的机械强度安全系数不应小于 3.0。4. 供电线、加强线、正馈线、回流线等接触网附加导线的机械强度安全系数不应小于 2.5。5. 绝缘部件的机械强度安全系数应不小于：（1） 瓷及钢化玻璃悬式绝缘子（受机电联合负载时抗拉）2.0。（2） 瓷棒式绝缘子（抗弯）2.5。（3） 针式绝缘子（抗弯）2.5。（4） 合成材料悬式绝缘子及绝缘元件（抗拉）5.0。（5） 合成材料棒式绝缘子（抗弯）2.5。6. 耐张零件的机械强度安全系数不应小于 3.0。附件7 受电弓弓头轮廓及动态包络线示意图7.1受电弓弓头外形轮廓7.2 受电弓动态包络线示意图a—设计规定的受电弓动态抬升量。b—设计规定的受电弓横向摆动量。附件8 电流致热型设备缺陷诊断判据（参照带电设备红外诊断应用规范 DL/T 664-2008）设备类别和部位热像特征故障特征缺 陷 性 质备 注二级缺陷一级缺陷电气设备与金属部件的连接接头和线夹以线夹和接头为 中 心 的 热像，热点明显接触不良温差不超过 15K， 未达到一级缺陷的要求热点温度>80℃ 或δ ≥80%δ ：相对温差金属部件与金属部件的连接接头和线夹以线夹和接头为 中 心 的 热像，热点明显接触不良温差不超过 15K， 未达到一级缺陷的要求热点温度>90℃ 或δ ≥80%金属导线以导线为中心的热像，热点明显松股、断股、老化或截面积不够温差不超过 15K， 未达到一级缺陷的要求热点温度>80℃ 或δ ≥80%输电导线的连接器（耐张线夹、接续管、修补管、并勾线夹、跳线线夹、T 型线夹、设备线夹）以线夹接头为中心的热像， 热点明显接触不良温差不超过 15K， 未达到一级缺陷的要求热点温度>90℃ 或δ ≥80%隔离开关转头以转头为中心的热像转头接触不良或断股温差不超过 15K,未达到一级缺陷的要求热点温度>90℃ 或δ ≥80%刀口以刀口压接弹簧为中心的热像弹簧压接不良温差不超过 15K,未达到一级缺陷的要求热点温度>90℃ 或δ ≥80%测量接触电阻注：温升：被测设备表面温度和环境温度参照体的温度之差。温差：不同被测设备或同一被测设备不同部分的表面温度之差。相对温差：两个对应测点之间的温差与其中较热点的温升之比的百分数。相对温差δ 1=（τ 1－τ 2）/τ 1×100%=（T1－T2）/（T1－T0）×100%；τ 1、T1—发热点的温升和温度；τ 2、T2—正常相对应点的温升和温度；T0—环境温度参照体的温度。",
+          "groupRef": "ch-8",
+          "clozeRanges": [
+            {
+              "start": 5,
+              "end": 11
+            },
+            {
+              "start": 497,
+              "end": 500
+            },
+            {
+              "start": 731,
+              "end": 734
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        }
+      ]
+    },
+    {
+      "id": "jigui",
+      "name": "技规供电部分",
+      "icon": "🚆",
+      "description": "《铁路技术管理规程》牵引供电部分要点卡片（示例摘录）",
+      "newLimit": 8,
+      "groups": [
+        {
+          "id": "ch-1",
+          "name": "牵引供电",
+          "parentId": null,
+          "order": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "jigui-139",
+          "title": "第139条",
+          "question": "第139条",
+          "answer": "牵引供电设备应包括变电设备（变电所、开闭所、分区所、自耦变压器所）、接触网、远动系统等。",
+          "groupRef": "ch-1",
+          "clozeRanges": [],
+          "masteryLevel": 2,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": 0
+        },
+        {
+          "id": "jigui-140",
+          "title": "第140条",
+          "question": "第140条",
+          "answer": "牵引供电设备应保证不间断行车的可靠供电。当一个牵引变电所不能正常供电时，相邻牵引变电所应能越区供电。运行期间平均功率因数不低于0.9。牵引变电所须具备双电源、双回路受电。牵引变压器采用固定备用方式并具备自动投切功能。供电设备应有过电压、过电流、短路及无压释放等保护装置。禁止由馈电线和区间接触网引接非牵引负荷，如确需由车站接触网引接非牵引负荷时，须经铁路局批准。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 135,
+              "end": 137
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "jigui-141",
+          "title": "第141条",
+          "question": "第141条",
+          "answer": "接触网标称电压值为25kV，最高工作电压为27.5kV，短时（5min）最高工作电压为29kV，最低工作电压为19kV。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 9,
+              "end": 13
+            },
+            {
+              "start": 21,
+              "end": 27
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "jigui-142",
+          "title": "第142条",
+          "question": "第142条",
+          "answer": "接触网一般采用链型悬挂方式，接触线一般采用铜合金材质。",
+          "groupRef": "ch-1",
+          "clozeRanges": [],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "jigui-143",
+          "title": "第143条",
+          "question": "第143条",
+          "answer": "接触线距钢轨顶面的高度不超过6500mm；在区间和中间站，不小于5700mm；在编组站、区段站和个别较大的中间站站场，不小于6200mm；双层集装箱运输的线路，不小于6330mm。接触网支柱内缘至线路中心水平距离为直线区段不小于2440mm；曲线区段应根据建筑接近限界的规定加宽。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 14,
+              "end": 20
+            },
+            {
+              "start": 32,
+              "end": 38
+            },
+            {
+              "start": 62,
+              "end": 68
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "jigui-144",
+          "title": "第144条",
+          "question": "第144条",
+          "answer": "接触网支柱侧面限界应符合规定：直线区段通行超限货物列车的正线或站线支柱侧面限界必须大于2440mm，不通行超限货物列车的站线支柱侧面限界必须大于2150mm；曲线区段按《标准轨距铁路建筑限界》的规定加宽；采用大型机械化养护的路基地段不应小于3100mm；牵出线处不应小于3500mm，困难情况下不应小于3100mm。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 43,
+              "end": 49
+            },
+            {
+              "start": 72,
+              "end": 78
+            },
+            {
+              "start": 120,
+              "end": 126
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "jigui-145",
+          "title": "第145条",
+          "question": "第145条",
+          "answer": "直线区段，接触线应按“之”字形布置，支柱处的拉出值宜采用200～300mm；曲线区段，接触线一般由受电弓中心向外侧拉出，并宜使接触线与受电弓中心点的轨迹相割。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 32,
+              "end": 37
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        },
+        {
+          "id": "jigui-146",
+          "title": "第146条",
+          "question": "第146条",
+          "answer": "受电弓交换处接触导线的衔接重叠有效长度不得小于60m。",
+          "groupRef": "ch-1",
+          "clozeRanges": [
+            {
+              "start": 23,
+              "end": 26
+            }
+          ],
+          "masteryLevel": 0,
+          "starred": false,
+          "wrong": false,
+          "note": "",
+          "dueInDays": null
+        }
+      ]
+    }
+  ]
+}
