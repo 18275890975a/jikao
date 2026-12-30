@@ -156,6 +156,7 @@ flutter build ios --release --no-codesign
 | 问题 | 处理 |
 | --- | --- |
 | Windows 上执行 `flutter build ios` 报错 | 正常现象，iOS 构建仅支持 macOS |
+| GitHub Actions 任务 1 秒内被取消、无日志、runner 为空 | 通常是 `runs-on` 指定的 macOS 镜像已退役（本项目最初用 `macos-14`，GitHub 已于 2026-11-02 退役，已改为 `macos-15`）。若 `macos-15` 仍立即取消，检查 **Settings → Billing & plans** 的付款方式/消费限额，或改用 Codemagic |
 | `pod install` 失败 | 先 `flutter pub get` 生成 `ios/Flutter/Generated.xcconfig`；再 `pod repo update`；确认 CocoaPods 已安装 |
 | 签名报错 / 没有 Team | Xcode → Runner → Signing & Capabilities 登录 Apple ID 并选择 Team；Bundle ID 不能与别人重复 |
 | 真机无法安装 | 检查设备 UDID 是否包含在描述文件里（Ad Hoc）；或用 Development 方式 / 免费 Personal Team（7 天有效） |
