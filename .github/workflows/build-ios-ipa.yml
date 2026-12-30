@@ -7,7 +7,8 @@ on:
 
 jobs:
   build-ios-unsigned:
-    runs-on: macos-14
+    # macos-14 was retired by GitHub on 2026-11-02; use macos-15 (Apple Silicon, Xcode 16).
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - name: Checkout
